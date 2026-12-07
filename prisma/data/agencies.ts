@@ -46,7 +46,7 @@ export const agencies = [
   },
   {
     abbreviation: "USSR",
-    name: "Soviet space programme",
+    name: "Soviet space program",
     country: "Soviet Union",
   },
   {

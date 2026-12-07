@@ -106,14 +106,16 @@ export default function Dashboard({ missions }: { missions: MissionFacts[] }) {
             note={
               places ? (
                 <p>
-                  A mission counts for each place it went: Cassini–Huygens
-                  for Jupiter, Saturn and Titan.
+                  Missions are counted once for each destination.
+                  Cassini–Huygens, for example, is counted under Jupiter,
+                  Saturn, and Titan.
                 </p>
               ) : (
                 <p>
-                  A mission counts once, in one group: Cassini–Huygens under
-                  Jupiter and beyond. Space telescopes also takes in the other
-                  missions that stayed in orbit around Earth or the Sun.
+                  Each mission is counted in one destination group.
+                  Cassini–Huygens, for example, is counted under Jupiter and
+                  beyond. The Space telescopes group also includes other
+                  missions that remained in orbit around Earth or the Sun.
                 </p>
               )
             }
@@ -159,8 +161,9 @@ export default function Dashboard({ missions }: { missions: MissionFacts[] }) {
             label="Agencies"
             note={
               <p>
-                A mission run by several agencies counts for each:
-                Cassini–Huygens for NASA, ESA and ASI.
+                Missions involving multiple agencies are counted once for each
+                agency. Cassini–Huygens, for example, is counted under NASA,
+                ESA, and ASI.
               </p>
             }
           >
@@ -183,8 +186,9 @@ export default function Dashboard({ missions }: { missions: MissionFacts[] }) {
           label="Destinations by decade"
           note={
             <p>
-              Each square counts the missions launched in that decade, in
-              the same groups as Destinations. Darker squares had more.
+              Each square represents the number of missions launched in a given
+              decade by destination group. Darker squares indicate a greater
+              number of missions.
             </p>
           }
         >

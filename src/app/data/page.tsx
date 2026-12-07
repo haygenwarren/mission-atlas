@@ -9,7 +9,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Data",
   description:
-    "The missions in the archive in numbers: when they launched, where they went, who flew them and how heavy they were, with filters.",
+    "Explore launch dates, destinations, operating agencies, and spacecraft launch masses for the missions in the archive.",
 };
 
 // The facts are gathered here, and the dashboard filters and charts them in
@@ -41,14 +41,12 @@ export default async function DataPage() {
   return (
     <main>
       <header className="mx-auto max-w-5xl px-6 pt-10 pb-6">
-        <h1 className="font-display text-3xl sm:text-4xl">
-          The missions in numbers
-        </h1>
+        <h1 className="font-display text-3xl sm:text-4xl">Mission data</h1>
         <p className="mt-3 max-w-3xl text-lg">
-          When the {missions.length} missions in the archive launched, where
-          they went, who flew them and how heavy they were. These are the
-          missions chosen for the archive, not every mission ever flown. Narrow
-          them with the filters, or click a bar or square to show only its
+          Explore the launch dates, destinations, operating agencies, and launch
+          masses of the {missions.length} missions in the archive. The data
+          represent only missions included in Mission Atlas. Use the filters or
+          select elements within the charts to explore specific subsets of
           missions.
         </p>
       </header>
