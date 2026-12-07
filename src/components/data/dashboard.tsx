@@ -187,8 +187,14 @@ export default function Dashboard({ missions }: { missions: MissionFacts[] }) {
           note={
             <p>
               Each square represents the number of missions launched in a given
-              decade by destination group. Darker squares indicate a greater
-              number of missions.
+              decade by destination group.{" "}
+              {/* The squares get brighter on dark, and darker on light. */}
+              <span className="light:hidden">
+                Brighter squares indicate a greater number of missions.
+              </span>
+              <span className="hidden light:inline">
+                Darker squares indicate a greater number of missions.
+              </span>
             </p>
           }
         >

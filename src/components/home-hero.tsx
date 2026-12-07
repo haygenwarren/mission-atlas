@@ -156,7 +156,7 @@ export default function HomeHero({ craft, names, missionCount }: Props) {
             className="pointer-events-auto w-full max-w-md group-data-[stage=map]:pointer-events-none sm:w-[26rem]"
           >
             <h1 className="font-display mb-4 text-4xl sm:text-5xl">
-              Explore space science missions.
+              Explore how we explore.
             </h1>
 
             <p className="text-lg text-foreground/80">
@@ -209,7 +209,7 @@ export default function HomeHero({ craft, names, missionCount }: Props) {
           className="pointer-events-none absolute left-(--edge) top-6 mr-6 max-w-sm rounded-xl bg-background/80 p-5 backdrop-blur group-data-[stage=map]:pointer-events-auto sm:-ml-5"
         >
           <h2 className="font-display text-2xl sm:text-3xl">
-            Spacecraft positions and trajectories
+            Track real-time spacecraft locations.
           </h2>
           {/* Touch screens can't hover, so they get their own wording. */}
           <p className="mt-3 text-foreground/80">

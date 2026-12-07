@@ -80,7 +80,8 @@ export const missions: MissionSeed[] = [
     image: "JWST spacecraft model 3.png",
     discipline: "ASTROPHYSICS",
     status: "ACTIVE",
-    description: "Infrared space telescope located at the Sun-Earth L2 point.",
+    description:
+      "A joint NASA, European Space Agency (ESA), and Canadian Space Agency (CSA) infrared space telescope operating in orbit around the Sun–Earth L2 Lagrange point. Using its 6.5-meter primary mirror and four scientific instruments, Webb investigates the formation and evolution of the earliest galaxies in the universe, the formation of stars and planetary systems, and the atmospheric composition of exoplanets.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2021-130A",
     agencies: ["NASA", "ESA", "CSA"],
