@@ -80,7 +80,8 @@ export const missions: MissionSeed[] = [
     image: "JWST spacecraft model 3.png",
     discipline: "ASTROPHYSICS",
     status: "ACTIVE",
-    description: "Infrared space telescope located at the Sun-Earth L2 point.",
+    description:
+      "A joint NASA, European Space Agency (ESA), and Canadian Space Agency (CSA) infrared space telescope operating in orbit around the Sun–Earth L2 Lagrange point. Using its 6.5-meter primary mirror and four scientific instruments, Webb investigates the formation and evolution of the earliest galaxies in the universe, the formation of stars and planetary systems, and the atmospheric composition of exoplanets.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2021-130A",
     agencies: ["NASA", "ESA", "CSA"],
@@ -94,7 +95,7 @@ export const missions: MissionSeed[] = [
         location: "sun-earth-l2",
         horizonsId: "-170",
         description:
-          "Infrared observatory with a 6.5 m segmented primary mirror, kept cold behind a five-layer sunshield.",
+          "An infrared observatory featuring a 6.5 m segmented primary mirror and a five-layer sunshield that keeps the telescope at low temperatures.",
         powerSource: "SOLAR",
       },
     ],
@@ -106,7 +107,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "A spacecraft that performed flybys of Jupiter, Saturn, and Saturn's moon Titan. Currently exploring interstellar space.",
+      "A NASA spacecraft currently exploring interstellar space following flybys of Jupiter, Saturn, and Saturn's moon Titan.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-084A",
     agencies: ["NASA"],
@@ -120,7 +121,7 @@ export const missions: MissionSeed[] = [
         location: "interstellar-space",
         horizonsId: "-31",
         description:
-          "Three-axis stabilised probe built around a 3.7 m high-gain antenna, powered by three radioisotope thermoelectric generators.",
+          "A three-axis stabilized spacecraft featuring a 3.7 m high-gain antenna and three radioisotope thermoelectric generators.",
         powerSource: "RADIOISOTOPE",
       },
     ],
@@ -132,7 +133,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "A spacecraft that performed flybys of Jupiter, Saturn, Uranus, and Neptune. Currently exploring interstellar space.",
+      "A NASA spacecraft currently exploring interstellar space following flybys of Jupiter, Saturn, Uranus, and Neptune.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-076A",
     agencies: ["NASA"],
@@ -152,7 +153,7 @@ export const missions: MissionSeed[] = [
         location: "interstellar-space",
         horizonsId: "-32",
         description:
-          "Three-axis stabilised probe built around a 3.7 m high-gain antenna, powered by three radioisotope thermoelectric generators.",
+          "A three-axis stabilized spacecraft featuring a 3.7 m high-gain antenna and three radioisotope thermoelectric generators.",
         powerSource: "RADIOISOTOPE",
       },
     ],
@@ -197,7 +198,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2017-09-15T11:55:46Z",
     endDeclared: "2017-09-15",
     description:
-      "A joint NASA, ESA and Italian Space Agency mission that orbited Saturn for 13 years and landed the Huygens probe on Titan. It ended with a planned dive into Saturn's atmosphere.",
+      "A joint NASA, ESA, and Italian Space Agency mission that studied Saturn and its moons from orbit for 13 years and delivered the Huygens probe to Titan. Cassini's mission ended with a controlled entry into Saturn's atmosphere.",
     sourceUrl: "https://science.nasa.gov/mission/cassini/",
     agencies: ["NASA", "ESA", "ASI"],
     destinations: ["jupiter", "saturn", "titan"],
@@ -224,7 +225,7 @@ export const missions: MissionSeed[] = [
         location: "titan",
         horizonsId: "-150",
         description:
-          "ESA's atmospheric probe, which descended by parachute through Titan's atmosphere and returned data from the surface: the first landing in the outer Solar System.",
+          "An ESA atmospheric probe that descended through Titan's atmosphere via parachute and transmitted data from the surface, marking the first landing in the outer solar system.",
         status: "COMPLETED",
         lastContact: "2005-01-14",
         // GCAT gives 211 kg for the descent module alone. This is its total
@@ -272,7 +273,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-168",
         description:
-          "Small solar-powered helicopter that made the first powered, controlled flight on another planet and went on to fly 72 times.",
+          "A small, solar-powered helicopter that performed the first powered, controlled flight on another planet. Ingenuity completed 72 flights on Mars.",
         status: "COMPLETED",
         lastContact: "2024-04-16",
         endDeclared: "2024-01-25",
@@ -316,7 +317,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "67p-churyumov-gerasimenko",
         description:
-          "Lander that made the first soft landing on a comet. It bounced into a shaded spot and ran for about two and a half days on its primary battery.",
+          "The first spacecraft to perform a soft landing on a comet. Following a series of bounces, Philae came to rest in a shaded area and operated for approximately two and a half days on its primary battery.",
         status: "COMPLETED",
         lastContact: "2015-07-09",
         endDeclared: "2016-07-27",
@@ -396,7 +397,7 @@ export const missions: MissionSeed[] = [
         kind: "ROVER",
         location: "moon",
         description:
-          "Six-wheeled, 26 kg rover that analysed the composition of the soil near the landing site.",
+          "A six-wheeled, 26 kg rover that analyzed the composition of the lunar regolith near the landing site.",
         status: "COMPLETED",
         lastContact: "2023-09-04",
         powerSource: "SOLAR",
@@ -465,7 +466,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "ryugu",
         description:
-          "Shoebox-sized lander from the German and French space agencies, which hopped across Ryugu's surface for about 17 hours on battery power.",
+          "A shoebox-sized lander developed by the German and French space agencies that traversed Ryugu's surface by hopping and operated on battery power for approximately 17 hours.",
         status: "COMPLETED",
         lastContact: "2018-10-03",
         powerSource: "BATTERY",
@@ -480,7 +481,7 @@ export const missions: MissionSeed[] = [
     status: "FAILED",
     lastContact: "1999-09-23T09:04:52Z",
     description:
-      "A NASA orbiter intended to study the Martian climate and relay data for Mars Polar Lander. It was lost on arrival when it passed too close to the planet, after thruster data was supplied in imperial units where metric was expected.",
+      "A NASA orbiter designed to study the Martian climate and relay data from Mars Polar Lander. The spacecraft was lost during its arrival at Mars after a discrepancy between imperial and metric units in thruster data caused it to pass too close to the planet.",
     sourceUrl: "https://science.nasa.gov/mission/mars-climate-orbiter/",
     agencies: ["NASA"],
     destinations: ["mars"],
@@ -494,7 +495,7 @@ export const missions: MissionSeed[] = [
         // skipped out into an orbit around the Sun.
         location: "mars",
         description:
-          "Three-axis stabilised orbiter carrying a colour imager and an atmospheric sounder.",
+          "A three-axis stabilized orbiter equipped with a color imager and an atmospheric sounder.",
         powerSource: "SOLAR",
       },
     ],
@@ -508,7 +509,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2018-11-15",
     endDeclared: "2018-10-30",
     description:
-      "A NASA space telescope that watched for the slight dimming of stars as planets crossed in front of them, discovering more than 2,600 exoplanets.",
+      "A NASA space telescope that used the transit method, measuring decreases in stellar brightness as planets passed in front of their host stars, to discover more than 2,600 exoplanets.",
     sourceUrl: "https://science.nasa.gov/mission/kepler/",
     agencies: ["NASA"],
     destinations: ["heliocentric-orbit"],
@@ -521,7 +522,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-227",
         description:
-          "Photometer with a 0.95 m aperture and a 95-megapixel camera, which stared at a single field of stars for four years before a second mission, K2.",
+          "A photometer featuring a 0.95 m aperture and 95-megapixel camera. Kepler continuously observed a single field of stars for four years before beginning its K2 mission.",
         powerSource: "SOLAR",
       },
     ],
@@ -549,7 +550,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-139479",
         description:
-          "Two telescopes feeding a billion-pixel camera, spinning slowly to scan the whole sky from the Sun–Earth L2 point.",
+          "Two telescopes feeding a billion-pixel camera. Gaia rotated slowly to survey the entire sky from the Sun–Earth L2 point.",
         powerSource: "SOLAR",
       },
     ],
@@ -562,7 +563,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1959-09-13",
     description:
-      "The first spacecraft to reach the surface of another world, striking the Moon after a flight of about a day and a half.",
+      "The first spacecraft to reach the surface of a celestial body other than Earth, impacting the Moon approximately one and a half days after launch.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1959-014A",
     agencies: ["USSR"],
@@ -607,7 +608,7 @@ export const missions: MissionSeed[] = [
         // Left in a long, looping Earth orbit, which later decayed.
         location: "high-earth-orbit",
         description:
-          "Probe that photographed the Moon on film, developed it on board and scanned the pictures for radio transmission to Earth.",
+          "A probe that photographed the lunar surface using film, developed the film onboard, and scanned the images for transmission to Earth.",
         powerSource: "SOLAR",
       },
     ],
@@ -620,7 +621,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1966-02-06",
     description:
-      "The first spacecraft to make a soft landing on the Moon and the first to send back pictures from its surface.",
+      "The first spacecraft to perform a soft landing on the Moon and transmit images from the lunar surface.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1966-006A",
     agencies: ["USSR"],
@@ -677,7 +678,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1970-09-24",
     description:
-      "The first robotic mission to bring samples back from another world, returning 101 grams of lunar soil from Mare Fecunditatis.",
+      "The first robotic mission to return samples from another celestial body, returning 101 g of lunar regolith from Mare Fecunditatis.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1970-072A",
     agencies: ["USSR"],
@@ -718,7 +719,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "moon",
         description:
-          "Descent stage with twin ramps that let the rover drive off in either direction.",
+          "A descent stage featuring two ramps, allowing the rover to egress in either direction.",
         status: "COMPLETED",
         // GCAT's 2,944 kg is far from the 5,600 kg other sources give for
         // the whole craft, so no mass is shown.
@@ -731,7 +732,7 @@ export const missions: MissionSeed[] = [
         kind: "ROVER",
         location: "moon",
         description:
-          "Eight-wheeled rover driven by radio from Earth, which travelled about 10.5 km over ten months.",
+          "An eight-wheeled rover controlled remotely from Earth that traversed approximately 10.5 km over ten months.",
         status: "COMPLETED",
         lastContact: "1971-09-14",
         endDeclared: "1971-10-04",
@@ -748,7 +749,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2006-09-03T05:42:22Z",
     endDeclared: "2006-09-03",
     description:
-      "ESA's first mission to the Moon, built to test solar-electric propulsion. It spiralled out from Earth orbit over 13 months and then mapped the lunar surface.",
+      "ESA's first lunar mission, designed to demonstrate solar-electric propulsion. SMART-1 gradually raised its Earth orbit over 13 months before entering lunar orbit and mapping the Moon's surface.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2003-043C",
     agencies: ["ESA"],
@@ -761,7 +762,7 @@ export const missions: MissionSeed[] = [
         kind: "ORBITER",
         location: "moon",
         description:
-          "Small orbiter driven by a Hall-effect ion thruster fed with xenon.",
+          "A small orbiter propelled by a xenon-fueled Hall-effect thruster.",
         powerSource: "SOLAR",
       },
     ],
@@ -801,7 +802,7 @@ export const missions: MissionSeed[] = [
         kind: "ORBITER",
         location: "moon",
         description:
-          "Relay sub-satellite that passed on signals from the main orbiter while it was behind the Moon, allowing the far side's gravity to be mapped.",
+          "A communications relay satellite that relayed signals from the main orbiter while it was behind the Moon, enabling measurements of the lunar far side's gravity field.",
         status: "COMPLETED",
         lastContact: "2009-02-12T10:46:00Z",
         powerSource: "SOLAR",
@@ -853,7 +854,7 @@ export const missions: MissionSeed[] = [
         kind: "IMPACTOR",
         location: "moon",
         description:
-          "Small probe released from the orbiter to strike the Moon near its south pole, sampling the thin atmosphere on the way down.",
+          "A small probe released from the orbiter to impact near the lunar south pole, collecting measurements of the Moon's tenuous atmosphere during its descent.",
         status: "COMPLETED",
         lastContact: "2008-11-14T15:01:00Z",
         powerSource: "BATTERY",
@@ -880,7 +881,7 @@ export const missions: MissionSeed[] = [
         location: "moon",
         horizonsId: "-85",
         description:
-          "Orbiter with seven instruments, including a camera that can resolve features half a metre across.",
+          "An orbiter featuring seven instruments, including a camera capable of resolving surface features approximately 0.5 m across.",
         powerSource: "SOLAR",
       },
     ],
@@ -916,7 +917,7 @@ export const missions: MissionSeed[] = [
         kind: "ROVER",
         location: "moon",
         description:
-          "Six-wheeled rover with ground-penetrating radar. It stopped driving after its second lunar day but kept returning data for more than two years.",
+          "A six-wheeled rover equipped with ground-penetrating radar. Although Yutu ceased traversing the surface after its second lunar day, it continued to return data for more than two years.",
         status: "COMPLETED",
         lastContact: "2016-07-31",
         endDeclared: "2016-08-03",
@@ -958,7 +959,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "moon",
         description:
-          "Lander that drilled and scooped the samples and served as the launch pad for the ascent vehicle that carried them to lunar orbit.",
+          "A lander that collected samples using a drill and scoop and served as the launch platform for the ascent vehicle, which transported the samples to lunar orbit.",
         status: "COMPLETED",
         powerSource: "SOLAR",
       },
@@ -973,7 +974,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2024-04-29",
     endDeclared: "2024-08-23",
     description:
-      "Japan's first Moon lander, which demonstrated a pinpoint landing within about 55 metres of its target near Shioli crater. It touched down tilted onto its nose but survived three lunar nights.",
+      "Japan's first lunar lander, which demonstrated precision landing technology by touching down within approximately 55 m of its target near Shioli crater. Despite landing in an unintended orientation, SLIM survived three lunar nights.",
     sourceUrl: "https://global.jaxa.jp/projects/sas/slim/",
     agencies: ["JAXA"],
     destinations: ["moon"],
@@ -986,7 +987,7 @@ export const missions: MissionSeed[] = [
         location: "moon",
         horizonsId: "-240",
         description:
-          "Lightweight lander that navigated by matching camera images of craters against onboard maps. It released two tiny rovers just before touchdown.",
+          "A lightweight lander that used images of lunar craters and onboard maps for navigation. SLIM deployed two small rovers shortly before landing.",
         powerSource: "SOLAR",
         // GCAT lists JAXA, the operator; Mitsubishi Electric built it.
         builders: ["MELCO"],
@@ -1029,7 +1030,7 @@ export const missions: MissionSeed[] = [
     lastContact: "1975-03-24T12:21:00Z",
     endDeclared: "1975-03-24",
     description:
-      "The first spacecraft to visit Mercury and the first to use one planet's gravity to reach another, swinging past Venus on the way. It flew past Mercury three times and imaged almost half its surface.",
+      "The first spacecraft to visit Mercury and the first to use a planetary gravity assist to reach another planet, performing a flyby of Venus en route. Mariner 10 performed three Mercury flybys and imaged nearly half of the planet's surface.",
     sourceUrl: "https://science.nasa.gov/mission/mariner-10/",
     agencies: ["NASA"],
     destinations: ["venus", "mercury"],
@@ -1041,7 +1042,7 @@ export const missions: MissionSeed[] = [
         kind: "FLYBY",
         location: "heliocentric-orbit",
         description:
-          "Three-axis stabilised probe with twin television cameras and a sunshade to cope with the heat near Mercury.",
+          "A three-axis stabilized spacecraft equipped with two television cameras and a sunshade to protect against solar heating near Mercury.",
         powerSource: "SOLAR",
       },
     ],
@@ -1080,7 +1081,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "A joint ESA and JAXA mission carrying two orbiters to Mercury, on a cruise of eight years with flybys of Earth, Venus and Mercury itself.",
+      "A joint ESA and JAXA mission carrying two orbiters to Mercury via an eight-year cruise that includes flybys of Earth, Venus, and Mercury.",
     sourceUrl:
       "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
     agencies: ["ESA", "JAXA"],
@@ -1108,7 +1109,7 @@ export const missions: MissionSeed[] = [
         location: "mercury",
         horizonsId: "-121",
         description:
-          "JAXA's spin-stabilised orbiter, built to study Mercury's magnetic field and its interaction with the solar wind.",
+          "JAXA's spin-stabilized orbiter, designed to study Mercury's magnetic field and its interaction with the solar wind.",
         status: "ACTIVE",
         powerSource: "SOLAR",
       },
@@ -1122,7 +1123,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1963-01-03",
     description:
-      "The first spacecraft to fly past another planet and return data. Its measurements showed that Venus has a very hot surface beneath its clouds.",
+      "The first spacecraft to perform a successful planetary flyby and return data. Measurements from its Venus flyby revealed extremely high surface temperatures beneath the planet's clouds.",
     sourceUrl: "https://science.nasa.gov/mission/mariner-2/",
     agencies: ["NASA"],
     destinations: ["venus"],
@@ -1175,7 +1176,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "venus",
         description:
-          "Lander that survived 53 minutes on the surface, sending back a black-and-white panorama of the rocks around it.",
+          "A lander that operated for 53 minutes on Venus' surface and transmitted a black-and-white panorama of the surrounding terrain.",
         status: "COMPLETED",
         lastContact: "1975-10-22",
         // GCAT's total at launch, including the entry shell.
@@ -1192,7 +1193,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1987-01-30",
     description:
-      "A Soviet-led international mission that dropped a lander and a balloon at Venus, then flew on to pass within 9,000 km of Halley's Comet.",
+      "A Soviet-led international mission that deployed a lander and an atmospheric balloon at Venus before performing a flyby of Halley's Comet at a distance of approximately 9,000 km.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1984-125A",
     agencies: ["USSR"],
@@ -1205,7 +1206,7 @@ export const missions: MissionSeed[] = [
         kind: "FLYBY",
         location: "heliocentric-orbit",
         description:
-          "Three-axis stabilised spacecraft that carried the Venus package and then imaged the nucleus of Halley's Comet.",
+          "A three-axis stabilized spacecraft that delivered the Venus lander and balloon before imaging the nucleus of Halley's Comet.",
         status: "COMPLETED",
         lastContact: "1987-01-30",
         powerSource: "SOLAR",
@@ -1217,7 +1218,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "venus",
         description:
-          "Lander that measured the atmosphere during descent. Its surface experiments switched on early and returned little.",
+          "A lander that measured Venus' atmosphere during descent. Premature activation of its surface experiments resulted in limited data from the surface.",
         status: "COMPLETED",
         lastContact: "1985-06-11",
         powerSource: "BATTERY",
@@ -1229,7 +1230,7 @@ export const missions: MissionSeed[] = [
         kind: "ATMOSPHERIC_PROBE",
         location: "venus",
         description:
-          "Helium balloon that floated about 54 km up in Venus's clouds for nearly two days, tracked by radio telescopes on Earth.",
+          "A helium-filled balloon that operated at an altitude of approximately 54 km within Venus' atmosphere for nearly two days and was tracked by radio telescopes on Earth.",
         status: "COMPLETED",
         lastContact: "1985-06-13",
         powerSource: "BATTERY",
@@ -1245,7 +1246,7 @@ export const missions: MissionSeed[] = [
     lastContact: "1994-10-13T10:05:00Z",
     endDeclared: "1994-10-13",
     description:
-      "A NASA orbiter that used radar to see through Venus's clouds, mapping 98% of the surface in detail.",
+      "A NASA orbiter that used radar to map 98% of Venus' surface in detail through the planet's dense cloud cover.",
     sourceUrl: "https://science.nasa.gov/mission/magellan/",
     agencies: ["NASA"],
     destinations: ["venus"],
@@ -1301,7 +1302,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     endDeclared: "2025-09-18",
     description:
-      "A JAXA orbiter that studied Venus's weather and fast-moving atmosphere. It missed its first attempt to enter orbit in 2010 and succeeded five years later.",
+      "A JAXA orbiter that studied Venus' weather and atmospheric circulation. Following an unsuccessful orbital insertion attempt in 2010, Akatsuki successfully entered orbit around Venus five years later.",
     sourceUrl: "https://global.jaxa.jp/projects/sas/planet_c/",
     agencies: ["JAXA"],
     destinations: ["venus"],
@@ -1345,7 +1346,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-23",
         description:
-          "Spin-stabilised probe with a 2.7 m dish antenna and four radioisotope generators, carrying a plaque for any finders.",
+          "A spin-stabilized spacecraft featuring a 2.7 m dish antenna, four radioisotope generators, and a plaque intended for potential discoverers of the spacecraft.",
         powerSource: "RADIOISOTOPE",
       },
     ],
@@ -1400,7 +1401,7 @@ export const missions: MissionSeed[] = [
         location: "jupiter",
         horizonsId: "-77",
         description:
-          "Spin-stabilised orbiter with a de-spun section for its cameras. Its main antenna failed to open, so all data came back through a small low-gain antenna.",
+          "A spin-stabilized orbiter with a despun platform for its cameras. Following a failure to deploy its high-gain antenna, Galileo transmitted data to Earth via its low-gain antenna.",
         status: "COMPLETED",
         lastContact: "2003-09-21",
         endDeclared: "2003-09-21",
@@ -1413,7 +1414,7 @@ export const missions: MissionSeed[] = [
         kind: "ATMOSPHERIC_PROBE",
         location: "jupiter",
         description:
-          "Entry probe that plunged into Jupiter's atmosphere at 47 km/s and returned data for 58 minutes on the way down.",
+          "An atmospheric entry probe that entered Jupiter's atmosphere at 47 km/s and transmitted data for 58 minutes during descent.",
         status: "COMPLETED",
         lastContact: "1995-12-07",
         // GCAT's total at launch, including the heat shield.
@@ -1430,7 +1431,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "The first spacecraft to explore Pluto, flying past it and its moon Charon in July 2015, and later the small Kuiper belt object Arrokoth, the most distant world ever visited.",
+      "The first spacecraft to explore Pluto, performing a flyby of the dwarf planet and its moon Charon in July 2015 before flying past the Kuiper Belt object Arrokoth, the most distant world ever visited by a spacecraft.",
     sourceUrl: "https://science.nasa.gov/mission/new-horizons/",
     agencies: ["NASA"],
     destinations: ["jupiter", "pluto", "arrokoth"],
@@ -1456,7 +1457,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "A NASA orbiter studying Jupiter's interior, magnetic field and polar regions from a looping polar orbit. It is the first solar-powered spacecraft to operate at Jupiter.",
+      "A NASA orbiter studying Jupiter's interior, magnetic field, and polar regions from a highly elliptical polar orbit. Juno is the first solar-powered spacecraft to operate at Jupiter.",
     sourceUrl: "https://science.nasa.gov/mission/juno/",
     agencies: ["NASA"],
     destinations: ["jupiter"],
@@ -1469,7 +1470,7 @@ export const missions: MissionSeed[] = [
         location: "jupiter",
         horizonsId: "-61",
         description:
-          "Spinning orbiter with three 9 m solar wings and its electronics shielded inside a titanium vault against Jupiter's radiation.",
+          "A spin-stabilized orbiter featuring three 9 m solar arrays and a titanium vault to shield its electronics from Jupiter's radiation environment.",
         powerSource: "SOLAR",
       },
     ],
@@ -1481,7 +1482,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "An ESA mission on its way to Jupiter to study three of its icy moons, Ganymede, Callisto and Europa. It is planned to become the first spacecraft to orbit a moon other than our own.",
+      "An ESA mission en route to Jupiter to study three of its icy moons — Ganymede, Callisto, and Europa. JUICE is expected to become the first spacecraft to orbit a moon other than Earth's.",
     sourceUrl: "https://www.esa.int/Science_Exploration/Space_Science/Juice",
     agencies: ["ESA"],
     destinations: ["jupiter", "ganymede"],
@@ -1495,7 +1496,7 @@ export const missions: MissionSeed[] = [
         location: "jupiter",
         horizonsId: "-28",
         description:
-          "Orbiter with ten instruments and 85 square metres of solar panels to gather enough power in Jupiter's dim sunlight.",
+          "An orbiter equipped with ten instruments and 85 square meters of solar arrays to generate sufficient power at Jupiter.",
         powerSource: "SOLAR",
       },
     ],
@@ -1507,7 +1508,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "A NASA mission on its way to Jupiter, where it will make dozens of close flybys of the moon Europa to judge whether its buried ocean could support life.",
+      "A NASA mission en route to Jupiter that will perform dozens of flybys of Europa to investigate whether the moon's subsurface ocean could support life.",
     sourceUrl: "https://science.nasa.gov/mission/europa-clipper/",
     agencies: ["NASA"],
     destinations: ["europa"],
@@ -1521,7 +1522,7 @@ export const missions: MissionSeed[] = [
         location: "jupiter",
         horizonsId: "-159",
         description:
-          "The largest spacecraft NASA has built for a planetary mission, more than 30 m across with its solar arrays open.",
+          "NASA's largest spacecraft built for a planetary science mission, spanning more than 30 m with its solar arrays deployed.",
         powerSource: "SOLAR",
       },
     ],
@@ -1534,7 +1535,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1967-12-21",
     description:
-      "The first spacecraft to return close-up pictures of another planet, sending back 21 images of a cratered Mars from its flyby in July 1965.",
+      "The first spacecraft to return close-up images of another planet, transmitting 21 images of Mars' cratered surface following its July 1965 flyby.",
     sourceUrl: "https://science.nasa.gov/mission/mariner-4/",
     agencies: ["NASA"],
     destinations: ["mars"],
@@ -1546,7 +1547,7 @@ export const missions: MissionSeed[] = [
         kind: "FLYBY",
         location: "heliocentric-orbit",
         description:
-          "Probe with a television camera on a scan platform and a tape recorder that played the images back over several days.",
+          "A spacecraft featuring a television camera mounted on a scan platform and a tape recorder that stored images for transmission over several days.",
         powerSource: "SOLAR",
       },
     ],
@@ -1559,7 +1560,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1972-10-27",
     description:
-      "The first spacecraft to orbit another planet. It waited out a global dust storm and then mapped the whole of Mars, revealing its volcanoes, canyons and dry riverbeds.",
+      "The first spacecraft to orbit another planet. Following a global dust storm on Mars, Mariner 9 mapped the planet's surface, revealing its volcanoes, canyons, and dry riverbeds.",
     sourceUrl: "https://science.nasa.gov/mission/mariner-9/",
     agencies: ["NASA"],
     destinations: ["mars"],
@@ -1584,7 +1585,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     endDeclared: "1972-08-22",
     description:
-      "A Soviet orbiter and lander. The lander made the first soft landing on Mars but fell silent about 20 seconds after it began transmitting; the orbiter returned data for eight months.",
+      "A Soviet mission consisting of an orbiter and lander. The lander performed the first soft landing on Mars but ceased transmitting after approximately 20 seconds, while the orbiter returned data for eight months.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-049A",
     agencies: ["USSR"],
@@ -1597,7 +1598,7 @@ export const missions: MissionSeed[] = [
         kind: "ORBITER",
         location: "mars",
         description:
-          "Orbiter that studied the Martian surface and atmosphere, though the dust storm raging at its arrival hid much of the planet.",
+          "An orbiter that studied the Martian surface and atmosphere, although a global dust storm at the time of arrival obscured much of the surface.",
         status: "COMPLETED",
         endDeclared: "1972-08-22",
         powerSource: "SOLAR",
@@ -1627,7 +1628,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1982-11-11",
     description:
-      "The first American mission to land on Mars and the first to operate there for years. Its orbiter mapped the planet while the lander searched the soil for signs of life.",
+      "The first American mission to successfully land on Mars and the first to operate there for several years. The orbiter mapped the Martian surface, while the lander investigated the soil for evidence of life.",
     sourceUrl: "https://science.nasa.gov/mission/viking-1/",
     agencies: ["NASA"],
     destinations: ["mars"],
@@ -1680,7 +1681,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-530",
         description:
-          "Lander that opened like a flower after bouncing to rest, carrying a stereo camera and weather instruments.",
+          "A lander that deployed its petal-like platforms following an airbag-assisted landing, equipped with a stereo camera and meteorological instruments.",
         status: "COMPLETED",
         lastContact: "1997-09-27T10:23:00Z",
         endDeclared: "1998-03-10",
@@ -1693,7 +1694,7 @@ export const missions: MissionSeed[] = [
         kind: "ROVER",
         location: "mars",
         description:
-          "Microwave-oven-sized, six-wheeled rover that analysed rocks near the lander for 83 Martian days, far beyond its planned seven.",
+          "A microwave-oven-sized, six-wheeled rover that analyzed rocks near the lander for 83 Martian days, well beyond its planned seven-day mission.",
         status: "COMPLETED",
         lastContact: "1997-09-27T10:23:00Z",
         endDeclared: "1998-03-10",
@@ -1772,7 +1773,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-41",
         description:
-          "Orbiter with a stereo camera and a ground-penetrating radar that probes kilometres below the surface.",
+          "An orbiter equipped with a stereo camera and ground-penetrating radar capable of probing several kilometers beneath Mars' surface.",
         status: "ACTIVE",
         powerSource: "SOLAR",
       },
@@ -1783,7 +1784,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "mars",
         description:
-          "British-built lander that reached the surface but never made contact. Images taken eleven years later showed that its solar panels had only partly opened.",
+          "A British-built lander that reached the Martian surface but failed to establish communications. Images acquired 11 years later showed that its solar panels had only partially deployed.",
         status: "FAILED",
         lastContact: "2003-12-19",
         endDeclared: "2004-02-06",
@@ -1829,7 +1830,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2018-06-10",
     endDeclared: "2019-02-13",
     description:
-      "One of NASA's twin Mars Exploration Rovers, built to last 90 days. It drove more than 45 km across Meridiani Planum over 14 years and found minerals that form in water.",
+      "One of NASA's twin Mars Exploration Rovers, designed for a 90-day mission. Opportunity traversed more than 45 km across Meridiani Planum over 14 years and discovered minerals that form in the presence of water.",
     sourceUrl: "https://science.nasa.gov/mission/mer-opportunity/",
     agencies: ["NASA"],
     destinations: ["mars"],
@@ -1842,7 +1843,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-253",
         description:
-          "Twin of Spirit. It worked until a planet-wide dust storm cut off the sunlight to its solar panels.",
+          "The twin of Spirit, Opportunity operated until a global dust storm prevented its solar arrays from receiving sufficient sunlight.",
         powerSource: "SOLAR",
       },
     ],
@@ -1867,7 +1868,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-74",
         description:
-          "Orbiter with a 3 m dish antenna and a telescopic camera that can pick out features the size of a kitchen table.",
+          "An orbiter featuring a 3 m dish antenna and a high-resolution telescopic camera capable of resolving surface features comparable in size to a kitchen table.",
         powerSource: "SOLAR",
       },
     ],
@@ -1881,7 +1882,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2008-11-02",
     endDeclared: "2008-11-10",
     description:
-      "A NASA lander that touched down in the Martian arctic, dug into the soil and confirmed water ice just below the surface.",
+      "A NASA lander that touched down in the northern polar region of Mars, excavated Martian soil, and confirmed the presence of water ice just beneath the surface.",
     sourceUrl: "https://science.nasa.gov/mission/mars-phoenix/",
     agencies: ["NASA"],
     destinations: ["mars"],
@@ -1894,7 +1895,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-84",
         description:
-          "Stationary lander with a 2.4 m robotic arm, ovens and a wet chemistry lab for analysing soil samples.",
+          "A stationary lander featuring a 2.4 m robotic arm, ovens, and a wet chemistry laboratory for analyzing soil samples.",
         powerSource: "SOLAR",
       },
     ],
@@ -1919,7 +1920,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-76",
         description:
-          "Car-sized rover with a rock-vaporising laser and an onboard chemistry lab, lowered to the surface by a rocket-powered sky crane.",
+          "A car-sized rover featuring a laser that vaporizes rock material and an onboard chemistry laboratory. Curiosity was lowered to the surface using a rocket-powered sky crane.",
         powerSource: "RADIOISOTOPE",
         // GCAT lists Lockheed Martin, which built the aeroshell.
         builders: ["JPL"],
@@ -1947,7 +1948,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-3",
         description:
-          "Compact orbiter carrying five instruments, including a colour camera and a methane sensor.",
+          "A compact orbiter carrying five instruments, including a color camera and a methane sensor.",
         powerSource: "SOLAR",
       },
     ],
@@ -1984,7 +1985,7 @@ export const missions: MissionSeed[] = [
         kind: "LANDER",
         location: "mars",
         description:
-          "Test lander that entered the atmosphere and deployed its parachute successfully, but cut its thrusters too early after a sensor fault and hit the surface at about 540 km/h.",
+          "A landing demonstrator that successfully entered the atmosphere and deployed its parachute. A sensor fault caused its thrusters to shut down prematurely, resulting in an impact at approximately 540 km/h.",
         status: "FAILED",
         lastContact: "2016-10-19",
         // GCAT's total at launch, including the heat shield and back shell.
@@ -2003,7 +2004,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2022-12-15",
     endDeclared: "2022-12-21",
     description:
-      "A NASA lander that listened to the interior of Mars, recording more than 1,300 marsquakes and measuring the size of the planet's core.",
+      "A NASA lander that studied the interior of Mars, detecting more than 1,300 marsquakes and measuring the size of the planet's core.",
     sourceUrl: "https://science.nasa.gov/mission/insight/",
     agencies: ["NASA", "CNES", "DLR"],
     destinations: ["mars"],
@@ -2016,7 +2017,7 @@ export const missions: MissionSeed[] = [
         location: "mars",
         horizonsId: "-189",
         description:
-          "Stationary lander that placed a French-built seismometer on the ground with its robotic arm. A German heat probe meant to burrow five metres down could not get past the surface soil.",
+          "A stationary lander that deployed a French-built seismometer using its robotic arm. Its German-built heat probe, designed to penetrate 5 m beneath the surface, was unable to penetrate beyond the surface soil.",
         powerSource: "SOLAR",
       },
     ],
@@ -2079,7 +2080,7 @@ export const missions: MissionSeed[] = [
         kind: "ROVER",
         location: "mars",
         description:
-          "Six-wheeled rover that explored Utopia Planitia with ground-penetrating radar for a year before going into hibernation for the winter, from which it did not wake.",
+          "A six-wheeled rover that explored Utopia Planitia using ground-penetrating radar for a year. Zhurong ceased operations after entering hibernation for the Martian winter and did not resume communications.",
         status: "COMPLETED",
         lastContact: "2022-05-18",
         powerSource: "SOLAR",
@@ -2107,7 +2108,7 @@ export const missions: MissionSeed[] = [
         kind: "FLYBY",
         location: "heliocentric-orbit",
         description:
-          "Spin-stabilised probe protected by a two-layer dust shield, which was battered but survived the encounter.",
+          "A spin-stabilized spacecraft equipped with a two-layer dust shield that sustained damage but survived its cometary encounter.",
         // GCAT's total at launch, including the solid motor that sent it
         // out of Earth orbit.
         launchMassKg: 958,
@@ -2124,7 +2125,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "2001-02-28",
     description:
-      "The first spacecraft to orbit an asteroid and the first to land on one, settling onto Eros in 2001 after a year in orbit around it. On the way it flew past the asteroid Mathilde.",
+      "The first spacecraft to orbit and land on an asteroid, landing on Eros in 2001 after a year in orbit. NEAR Shoemaker also performed a flyby of asteroid Mathilde en route.",
     sourceUrl: "https://science.nasa.gov/mission/near-shoemaker/",
     agencies: ["NASA"],
     destinations: ["mathilde", "eros"],
@@ -2137,7 +2138,7 @@ export const missions: MissionSeed[] = [
         location: "eros",
         horizonsId: "-93",
         description:
-          "Solar-powered orbiter with six instruments. It was not designed to land, yet kept working on the surface for two weeks.",
+          "A solar-powered orbiter featuring six instruments. Although not designed to land, the spacecraft continued to operate on Eros' surface for two weeks.",
         powerSource: "SOLAR",
       },
     ],
@@ -2151,7 +2152,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2011-03-24T23:33:00Z",
     endDeclared: "2011-03-24",
     description:
-      "The first mission to bring back samples from a comet, catching dust from comet Wild 2 in aerogel and returning it to Earth in 2006. The spacecraft then flew on to visit comet Tempel 1.",
+      "The first mission to return samples from a comet, collecting dust from comet Wild 2 in aerogel and returning it to Earth in 2006. Stardust later performed a flyby of comet Tempel 1.",
     sourceUrl: "https://science.nasa.gov/mission/stardust/",
     agencies: ["NASA"],
     destinations: ["wild-2", "tempel-1"],
@@ -2182,7 +2183,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2010-06-13",
     endDeclared: "2010-06-13",
     description:
-      "The first mission to return samples from an asteroid, bringing back grains from Itokawa in 2010 after a seven-year journey troubled by failed reaction wheels, fuel leaks and a lost signal.",
+      "The first mission to return samples from an asteroid, returning material from Itokawa in 2010 following a seven-year mission during which the spacecraft experienced reaction wheel failures, propellant leaks, and a loss of communications.",
     sourceUrl:
       "https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html",
     agencies: ["JAXA"],
@@ -2197,7 +2198,7 @@ export const missions: MissionSeed[] = [
         location: "low-earth-orbit",
         horizonsId: "-130",
         description:
-          "Ion-engine spacecraft that touched down briefly on Itokawa. Its small hopping rover, MINERVA, missed the asteroid when released.",
+          "An ion-propelled spacecraft that briefly touched down on Itokawa. Its MINERVA hopping rover failed to reach the asteroid's surface following deployment.",
         // GCAT's total at launch, including the return capsule and rover.
         launchMassKg: 509,
         powerSource: "SOLAR",
@@ -2215,7 +2216,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2013-08-08",
     endDeclared: "2013-09-20",
     description:
-      "A NASA mission that fired a 372 kg impactor into comet Tempel 1 to expose material from beneath its surface. The flyby spacecraft later visited a second comet, Hartley 2, as the EPOXI mission.",
+      "A NASA mission that used a 372 kg impactor to expose subsurface material on comet Tempel 1. During the extended EPOXI mission, the flyby spacecraft visited a second comet, Hartley 2.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2005-001A",
     agencies: ["NASA"],
@@ -2229,7 +2230,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-140",
         description:
-          "Spacecraft that released the impactor and watched the collision with two telescopes from 500 km away.",
+          "A spacecraft that deployed the impactor and observed the resulting collision using two telescopes at a distance of 500 km.",
         status: "COMPLETED",
         lastContact: "2013-08-08",
         endDeclared: "2013-09-20",
@@ -2243,7 +2244,7 @@ export const missions: MissionSeed[] = [
         location: "tempel-1",
         horizonsId: "-70",
         description:
-          "Copper-fronted probe that steered itself into the comet's path and was hit at 10 km/s, filming until the end.",
+          "A copper-fronted probe that autonomously targeted the comet, impacting at 10 km/s while acquiring images until the collision.",
         status: "COMPLETED",
         lastContact: "2005-07-04T05:52:00Z",
         powerSource: "BATTERY",
@@ -2260,7 +2261,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2018-10-30",
     endDeclared: "2018-11-01",
     description:
-      "The first spacecraft to orbit two different worlds beyond Earth, the giant asteroid Vesta and the dwarf planet Ceres, made possible by ion propulsion.",
+      "The first spacecraft to orbit two celestial bodies beyond Earth — the asteroid Vesta and dwarf planet Ceres — using ion propulsion.",
     sourceUrl: "https://science.nasa.gov/mission/dawn/",
     agencies: ["NASA"],
     destinations: ["vesta", "ceres"],
@@ -2300,7 +2301,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-64",
         description:
-          "Orbiter with a 3.4 m sampling arm that touched Bennu for a few seconds to grab loose material.",
+          "An orbiter featuring a 3.4 m sample collection arm that made contact with Bennu's surface for several seconds to collect loose material.",
         // GCAT's total at launch, including the sample return capsule.
         launchMassKg: 2110,
         powerSource: "SOLAR",
@@ -2315,7 +2316,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "2022-09-26T23:14:00Z",
     description:
-      "The first planetary defence test. NASA deliberately crashed the spacecraft into Dimorphos, the small moon of the asteroid Didymos, and shortened its orbit by 32 minutes.",
+      "NASA's first planetary defense test, in which the spacecraft deliberately impacted Dimorphos, a moon of asteroid Didymos, shortening its orbital period by 32 minutes.",
     sourceUrl: "https://science.nasa.gov/mission/dart/",
     agencies: ["NASA", "ASI"],
     destinations: ["didymos", "dimorphos"],
@@ -2328,7 +2329,7 @@ export const missions: MissionSeed[] = [
         location: "dimorphos",
         horizonsId: "-135",
         description:
-          "Box-shaped spacecraft that steered itself into the asteroid at about 6 km/s using an onboard camera.",
+          "A box-shaped spacecraft that used onboard camera imagery to autonomously target Dimorphos, impacting it at approximately 6 km/s.",
         status: "COMPLETED",
         lastContact: "2022-09-26T23:14:00Z",
         powerSource: "SOLAR",
@@ -2341,7 +2342,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-210",
         description:
-          "Italian cubesat that separated two weeks earlier and photographed the impact and its plume of debris.",
+          "An Italian CubeSat that separated from DART two weeks prior to impact and imaged the collision and resulting debris plume.",
         status: "COMPLETED",
         lastContact: "2022-10-24",
         endDeclared: "2022-12-23",
@@ -2356,7 +2357,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "A NASA mission on a twelve-year tour of the Trojan asteroids that share Jupiter's orbit. On the way it has flown past two main-belt asteroids, finding that the first, Dinkinesh, has a small moon.",
+      "A NASA mission designed to spend 12 years studying the Trojan asteroids that share Jupiter's orbit. During flybys of two main-belt asteroids en route, Lucy discovered a small moon around the first, Dinkinesh.",
     sourceUrl: "https://science.nasa.gov/mission/lucy/",
     agencies: ["NASA"],
     destinations: ["dinkinesh", "donaldjohanson"],
@@ -2381,7 +2382,7 @@ export const missions: MissionSeed[] = [
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
-      "A NASA mission on its way to Psyche, a metal-rich asteroid that may be the exposed core of an early planet. It is due to arrive in 2029.",
+      "A NASA mission en route to Psyche, a metal-rich asteroid that may represent the exposed core of an early planet. The spacecraft is scheduled to arrive in 2029.",
     sourceUrl: "https://science.nasa.gov/mission/psyche/",
     agencies: ["NASA"],
     destinations: ["psyche"],
@@ -2406,7 +2407,7 @@ export const missions: MissionSeed[] = [
     discipline: "ASTROPHYSICS",
     status: "COMPLETED",
     description:
-      "The first satellite built specifically for X-ray astronomy. Launched from a platform off the coast of Kenya, it produced the first full catalogue of X-ray sources in the sky.",
+      "The first satellite designed specifically for X-ray astronomy. Launched from an offshore platform near Kenya, Uhuru produced the first all-sky catalog of X-ray sources.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1970-107A",
     agencies: ["NASA"],
@@ -2434,7 +2435,7 @@ export const missions: MissionSeed[] = [
     lastContact: "1996-09-30T18:44:00Z",
     endDeclared: "1996-09-30",
     description:
-      "The International Ultraviolet Explorer, run jointly by NASA, ESA and the United Kingdom. Planned for three years, it worked for nearly nineteen and was the first space telescope astronomers could operate in real time.",
+      "The International Ultraviolet Explorer (IUE), a joint mission operated by NASA, ESA, and the United Kingdom. Designed for a three-year mission, IUE operated for nearly 19 years and was the first space telescope that astronomers could operate in real time.",
     sourceUrl: "https://science.nasa.gov/mission/iue/",
     agencies: ["NASA", "ESA", "SERC"],
     destinations: ["high-earth-orbit"],
@@ -2463,7 +2464,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1983-11-21",
     description:
-      "The Infrared Astronomical Satellite, the first telescope to survey the whole sky in infrared light, flown jointly by the United States, the Netherlands and the United Kingdom. In ten months it catalogued about 350,000 sources.",
+      "The Infrared Astronomical Satellite (IRAS), a joint mission of the United States, the Netherlands, and the United Kingdom, was the first telescope to perform an all-sky infrared survey, cataloging approximately 350,000 sources in ten months.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1983-004A",
     agencies: ["NASA", "NIVR", "SERC"],
@@ -2488,7 +2489,7 @@ export const missions: MissionSeed[] = [
     discipline: "ASTROPHYSICS",
     status: "COMPLETED",
     description:
-      "The first space mission devoted to measuring the positions, distances and motions of stars. It was stranded in the wrong orbit by a motor failure but still measured about 118,000 stars with high precision.",
+      "The first space mission dedicated to measuring stellar positions, distances, and proper motions. Despite a propulsion failure that prevented Hipparcos from reaching its planned orbit, it measured approximately 118,000 stars with high precision.",
     sourceUrl:
       "https://www.esa.int/Science_Exploration/Space_Science/Hipparcos_overview",
     agencies: ["ESA"],
@@ -2516,7 +2517,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1993-12-23",
     description:
-      "The Cosmic Background Explorer, which measured the faint glow left over from the Big Bang and showed it has an almost perfect black-body spectrum with tiny temperature variations. The work earned the 2006 Nobel Prize in Physics.",
+      "The Cosmic Background Explorer (COBE) measured the cosmic microwave background, revealing its nearly perfect blackbody spectrum and small temperature fluctuations. This work earned the 2006 Nobel Prize in Physics.",
     sourceUrl: "https://science.nasa.gov/mission/cobe/",
     agencies: ["NASA"],
     destinations: ["low-earth-orbit"],
@@ -2540,7 +2541,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "1999-02-12",
     description:
-      "A German-led X-ray observatory, built with the United States and the United Kingdom, that made the first imaging X-ray survey of the whole sky and catalogued more than 150,000 sources.",
+      "A German-led X-ray observatory developed with the United States and the United Kingdom that conducted the first all-sky X-ray imaging survey and cataloged more than 150,000 sources.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1990-049A",
     agencies: ["DLR", "NASA", "SERC"],
@@ -2567,7 +2568,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2000-06-04",
     endDeclared: "2000-06-04",
     description:
-      "The second of NASA's Great Observatories, which studied the Universe in gamma rays and showed that gamma-ray bursts come from all directions in the sky. At 17 tonnes it was the heaviest astrophysics payload flown at the time.",
+      "The second of NASA's Great Observatories, which studied the Universe in gamma rays and showed that gamma-ray bursts come from all directions in the sky. At 17 metric tons it was the heaviest astrophysics payload flown at the time.",
     sourceUrl: "https://science.nasa.gov/mission/cgro/",
     agencies: ["NASA"],
     destinations: ["low-earth-orbit"],
@@ -2579,7 +2580,7 @@ export const missions: MissionSeed[] = [
         kind: "TELESCOPE",
         location: "low-earth-orbit",
         description:
-          "Observatory with four gamma-ray instruments, deployed from Space Shuttle Atlantis and deliberately brought down after a gyroscope failed.",
+          "An observatory featuring four gamma-ray instruments, deployed from Space Shuttle Atlantis and later intentionally deorbited following a gyroscope failure.",
         powerSource: "SOLAR",
       },
     ],
@@ -2592,7 +2593,7 @@ export const missions: MissionSeed[] = [
     lastContact: "1998-05-16T12:00:00Z",
     endDeclared: "1998-05-16",
     description:
-      "ESA's Infrared Space Observatory, which made more than 26,000 observations and found water vapour in star-forming clouds, around old stars and in the atmospheres of the giant planets.",
+      "ESA's Infrared Space Observatory (ISO) conducted more than 26,000 observations, detecting water vapor in star-forming clouds, around evolved stars, and in the atmospheres of the giant planets.",
     sourceUrl:
       "https://www.esa.int/Science_Exploration/Space_Science/ISO_overview",
     agencies: ["ESA"],
@@ -2618,7 +2619,7 @@ export const missions: MissionSeed[] = [
     discipline: "ASTROPHYSICS",
     status: "ACTIVE",
     description:
-      "The third of NASA's Great Observatories, an X-ray telescope with the sharpest vision of any yet flown. It studies black holes, supernova remnants and the hot gas in galaxy clusters.",
+      "The third of NASA's Great Observatories, Chandra is an X-ray telescope with exceptionally high angular resolution used to study black holes, supernova remnants, and hot gas in galaxy clusters.",
     sourceUrl: "https://science.nasa.gov/mission/chandra/",
     agencies: ["NASA"],
     destinations: ["high-earth-orbit"],
@@ -2631,7 +2632,7 @@ export const missions: MissionSeed[] = [
         location: "high-earth-orbit",
         horizonsId: "-151",
         description:
-          "Observatory with four pairs of nested mirrors, the smoothest ever made, in an orbit that reaches a third of the way to the Moon.",
+          "An observatory featuring four pairs of nested, exceptionally smooth mirrors in a highly elliptical orbit that extends approximately one-third of the distance to the Moon.",
         powerSource: "SOLAR",
       },
     ],
@@ -2657,7 +2658,7 @@ export const missions: MissionSeed[] = [
         location: "high-earth-orbit",
         horizonsId: "-125989",
         description:
-          "Ten-metre-long satellite carrying three X-ray telescopes, each with 58 nested mirror shells, and an optical monitor.",
+          "A 10 m-long spacecraft featuring three X-ray telescopes, each consisting of 58 nested mirror shells, and an optical monitor.",
         powerSource: "SOLAR",
       },
     ],
@@ -2670,7 +2671,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     lastContact: "2010-10-20",
     description:
-      "The Wilkinson Microwave Anisotropy Probe, which mapped the cosmic microwave background from the Sun–Earth L2 point. It fixed the age of the Universe at about 13.8 billion years and measured its mix of ordinary matter, dark matter and dark energy.",
+      "The Wilkinson Microwave Anisotropy Probe (WMAP) mapped the cosmic microwave background from the Sun–Earth L2 point, constraining the age of the universe to approximately 13.8 billion years and measuring the relative abundances of ordinary matter, dark matter, and dark energy.",
     sourceUrl: "https://science.nasa.gov/mission/wmap/",
     agencies: ["NASA"],
     destinations: ["sun-earth-l2"],
@@ -2684,7 +2685,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-165",
         description:
-          "Spinning satellite with a pair of back-to-back telescopes that compared the temperature of two patches of sky at a time.",
+          "A rotating satellite featuring two oppositely oriented telescopes that measured temperature differences between two regions of the sky.",
         powerSource: "SOLAR",
       },
     ],
@@ -2697,7 +2698,7 @@ export const missions: MissionSeed[] = [
     status: "COMPLETED",
     endDeclared: "2025-02-28",
     description:
-      "ESA's gamma-ray observatory, which observed for more than 22 years. It studied black holes, neutron stars and the gamma-ray glow of the Milky Way, and helped pinpoint the 2017 neutron-star merger first detected in gravitational waves.",
+      "ESA's gamma-ray observatory operated for more than 22 years, studying black holes, neutron stars, and gamma-ray emission from the Milky Way. INTEGRAL helped localize the neutron star merger detected via gravitational waves in 2017.",
     sourceUrl:
       "https://www.esa.int/Science_Exploration/Space_Science/Integral_overview",
     agencies: ["ESA"],
@@ -2725,7 +2726,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2020-01-30",
     endDeclared: "2020-01-30",
     description:
-      "The last of NASA's Great Observatories, an infrared telescope that trailed the Earth around the Sun for 16 years. It studied young stars, distant galaxies and exoplanets, including the seven Earth-sized planets of TRAPPIST-1.",
+      "The last of NASA's Great Observatories, Spitzer was an infrared telescope that operated in an Earth-trailing heliocentric orbit for 16 years, studying young stars, distant galaxies, and exoplanets, including the seven Earth-sized planets of TRAPPIST-1.",
     sourceUrl: "https://science.nasa.gov/mission/spitzer/",
     agencies: ["NASA"],
     destinations: ["heliocentric-orbit"],
@@ -2738,7 +2739,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-79",
         description:
-          "Telescope with an 85 cm beryllium mirror, cooled at first by liquid helium and later by its shade alone.",
+          "A telescope featuring an 85 cm beryllium mirror, initially cooled using liquid helium and later passively cooled through shielding from sunlight.",
         powerSource: "SOLAR",
       },
     ],
@@ -2756,7 +2757,7 @@ export const missions: MissionSeed[] = [
     // https://science.nasa.gov/missions/swift/nasas-swift-mission-ends/
     endDeclared: "2026-10-23",
     description:
-      "A NASA observatory that caught gamma-ray bursts and turned within about a minute to observe their afterglows in X-ray, ultraviolet and visible light. Built for a two-year mission, it observed more than 2,000 bursts over nearly 22 years, until atmospheric drag pulled it too low to point steadily.",
+      "A NASA observatory designed to detect gamma-ray bursts and rapidly slew to observe their afterglows in X-ray, ultraviolet, and visible wavelengths. Designed for a two-year mission, Swift observed more than 2,000 bursts over nearly 22 years before atmospheric drag prevented stable pointing.",
     sourceUrl: "https://science.nasa.gov/mission/swift/",
     agencies: ["NASA"],
     destinations: ["low-earth-orbit"],
@@ -2783,7 +2784,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2014-06-17T10:27:00Z",
     endDeclared: "2013-06-24",
     description:
-      "A French-led mission that was the first built to find planets by the dimming of their stars, and that also studied the vibrations of stars to probe their interiors.",
+      "A French-led mission that was the first designed to detect exoplanets via the transit method. CoRoT also studied stellar interiors using asteroseismology.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2006-063A",
     agencies: ["CNES", "ESA"],
@@ -2796,7 +2797,7 @@ export const missions: MissionSeed[] = [
         kind: "TELESCOPE",
         location: "low-earth-orbit",
         description:
-          "Satellite with a 27 cm telescope that stared at one field of stars for up to five months at a time.",
+          "A satellite equipped with a 27 cm telescope that continuously observed a single field of stars for up to five months at a time.",
         powerSource: "SOLAR",
       },
     ],
@@ -2849,7 +2850,7 @@ export const missions: MissionSeed[] = [
         location: "heliocentric-orbit",
         horizonsId: "-486",
         description:
-          "Telescope with a 3.5 m mirror, its instruments cooled by more than 2,300 litres of liquid helium.",
+          "A telescope featuring a 3.5 m primary mirror and instruments cooled using more than 2,300 liters of liquid helium.",
         powerSource: "SOLAR",
       },
     ],
@@ -2864,7 +2865,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2013-10-23T12:10:27Z",
     endDeclared: "2013-10-23",
     description:
-      "An ESA mission that mapped the cosmic microwave background in greater detail than any before it, giving the most precise measurements of the age and contents of the Universe.",
+      "An ESA mission that mapped the cosmic microwave background at unprecedented precision, providing constraints on the age and composition of the universe.",
     sourceUrl:
       "https://www.esa.int/Science_Exploration/Space_Science/Planck_overview",
     agencies: ["ESA"],
@@ -2893,7 +2894,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2024-08-08",
     endDeclared: "2024-08-08",
     description:
-      "The Wide-field Infrared Survey Explorer, which surveyed the whole sky in infrared light. After its coolant ran out it was revived as NEOWISE to find and track asteroids and comets near the Earth.",
+      "The Wide-field Infrared Survey Explorer (WISE) conducted an all-sky infrared survey. Following depletion of its coolant, the spacecraft was reactivated as NEOWISE to detect and track near-Earth asteroids and comets.",
     sourceUrl: "https://science.nasa.gov/mission/neowise/",
     agencies: ["NASA"],
     destinations: ["low-earth-orbit"],
@@ -2918,7 +2919,7 @@ export const missions: MissionSeed[] = [
     discipline: "ASTROPHYSICS",
     status: "ACTIVE",
     description:
-      "The first telescope to focus high-energy X-rays, used to study black holes, exploded stars and the hottest regions around them.",
+      "The first space telescope capable of focusing high-energy X-rays, enabling observations of black holes, stellar explosions, and high-temperature regions around them.",
     sourceUrl: "https://science.nasa.gov/mission/nustar/",
     agencies: ["NASA"],
     destinations: ["low-earth-orbit"],
@@ -2931,7 +2932,7 @@ export const missions: MissionSeed[] = [
         location: "low-earth-orbit",
         horizonsId: "-138358",
         description:
-          "Small satellite whose two telescopes focus X-rays onto detectors at the end of a 10 m mast, unfolded after launch.",
+          "A small satellite featuring two telescopes that focus X-rays onto detectors located at the end of a 10 m deployable mast.",
         powerSource: "SOLAR",
       },
     ],
@@ -2969,7 +2970,7 @@ export const missions: MissionSeed[] = [
     lastContact: "2016-03-26",
     endDeclared: "2016-04-28",
     description:
-      "A JAXA X-ray observatory built with NASA. It broke apart five weeks after launch when a software error set it spinning out of control, but had already measured the motion of hot gas in the Perseus galaxy cluster.",
+      "A JAXA X-ray observatory developed with NASA. Hitomi broke apart five weeks after launch following a software error that caused an uncontrolled rotation, but had already measured the motion of hot gas in the Perseus galaxy cluster.",
     sourceUrl: "https://global.jaxa.jp/projects/sas/astro_h/",
     agencies: ["JAXA", "NASA"],
     destinations: ["low-earth-orbit"],
@@ -2995,7 +2996,7 @@ export const missions: MissionSeed[] = [
     discipline: "ASTROPHYSICS",
     status: "ACTIVE",
     description:
-      "The Transiting Exoplanet Survey Satellite, which watches the brightest nearby stars for planets crossing in front of them. It has found thousands of candidate planets across almost the whole sky.",
+      "The Transiting Exoplanet Survey Satellite (TESS) observes bright, nearby stars to detect exoplanets via the transit method, identifying thousands of candidate planets across nearly the entire sky.",
     sourceUrl: "https://science.nasa.gov/mission/tess/",
     agencies: ["NASA"],
     destinations: ["high-earth-orbit"],
@@ -3008,7 +3009,7 @@ export const missions: MissionSeed[] = [
         location: "high-earth-orbit",
         horizonsId: "-95",
         description:
-          "Small satellite with four wide-field cameras, in a stretched orbit that takes it around the Earth twice for every orbit of the Moon.",
+          "A small satellite featuring four wide-field cameras in a highly elliptical orbit with a 2:1 resonance with the Moon's orbital period.",
         powerSource: "SOLAR",
       },
     ],
@@ -3098,7 +3099,7 @@ export const missions: MissionSeed[] = [
     discipline: "ASTROPHYSICS",
     status: "ACTIVE",
     description:
-      "A Chinese Academy of Sciences mission, with ESA and German partners, that watches wide areas of the sky for sudden bursts of X-rays from events such as stars torn apart by black holes.",
+      "A Chinese Academy of Sciences mission developed with ESA and German partners to monitor large regions of the sky for transient X-ray emission from events such as tidal disruptions of stars by black holes.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2024-007A",
     agencies: ["CAS"],
@@ -3126,7 +3127,7 @@ export const missions: MissionSeed[] = [
     discipline: "ASTROPHYSICS",
     status: "ACTIVE",
     description:
-      "A NASA mission mapping the entire sky in 102 colours of near-infrared light, to study the origin of the Universe, the history of galaxies and the ices in star-forming clouds.",
+      "A NASA mission conducting an all-sky survey at 102 near-infrared wavelengths to study the origin of the universe, the evolution of galaxies, and ices in star-forming clouds.",
     sourceUrl: "https://science.nasa.gov/mission/spherex/",
     agencies: ["NASA"],
     destinations: ["low-earth-orbit"],
@@ -3139,7 +3140,7 @@ export const missions: MissionSeed[] = [
         location: "low-earth-orbit",
         horizonsId: "-163182",
         description:
-          "Small telescope behind three nested, cone-shaped shields that keep it cold without any coolant.",
+          "A small telescope featuring three nested, conical shields that enable passive cooling without a cryogenic coolant.",
         powerSource: "SOLAR",
       },
     ],

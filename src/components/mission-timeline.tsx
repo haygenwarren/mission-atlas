@@ -439,7 +439,7 @@ export default function MissionTimeline({
   return (
     <>
       <p className="mt-2 text-sm text-muted sm:hidden">
-        Swipe the timeline to see it all, and tap an event to open it.
+        Swipe to navigate the timeline and tap an event for more details.
       </p>
       {/* Phones scroll the timeline sideways; it never scrolls up and down. */}
       <div

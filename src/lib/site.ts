@@ -5,8 +5,6 @@ export const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
   : "http://localhost:3000";
 
-export const REPOSITORY = "https://github.com/haygenwarren/mission-atlas";
-
 export const AUTHOR = {
   name: "Haygen Warren",
   site: "https://haygenwarren.github.io",

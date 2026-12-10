@@ -31,35 +31,35 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on a Titan IVB/Centaur from Cape Canaveral. Too heavy to fly straight to Saturn, it set out on a path that swung past Venus, Earth and Jupiter to gain speed.",
+        "Cassini–Huygens launched atop a Titan IVB/Centaur from Cape Canaveral. Due to the spacecraft's mass, it was placed on a trajectory that included gravity assists at Venus, Earth, and Jupiter to reach Saturn.",
     },
     {
       date: "1998-04-26",
       kind: "FLYBY",
       title: "Venus flyby",
       description:
-        "The first of four gravity assists, borrowing speed from Venus for the long climb out to Saturn.",
+        "Cassini performed the first of four planetary gravity assists, using Venus' gravity to increase its velocity en route to Saturn.",
     },
     {
       date: "1999-06-24",
       kind: "FLYBY",
       title: "Second Venus flyby",
       description:
-        "A second pass of Venus added more speed and set Cassini up for a close pass of Earth less than two months later.",
+        "Cassini performed a second gravity assist at Venus, increasing its velocity and placing it on a trajectory for an Earth flyby less than two months later.",
     },
     {
       date: "1999-08-18",
       kind: "FLYBY",
       title: "Earth flyby",
       description:
-        "Swung past Earth for the speed it needed to reach Jupiter, and used the pass to calibrate its instruments.",
+        "Cassini performed a gravity assist at Earth to gain the velocity required to reach Jupiter. The spacecraft also used the flyby to calibrate its instruments.",
     },
     {
       date: "2000-12-30",
       kind: "FLYBY",
       title: "Jupiter flyby",
       description:
-        "Took the last of its extra speed from Jupiter, and spent months observing the planet alongside NASA's Galileo orbiter.",
+        "Cassini performed its final planetary gravity assist at Jupiter and spent several months observing the planet alongside NASA's Galileo orbiter.",
     },
     {
       date: "2004-07-01",
@@ -73,7 +73,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "RELEASE",
       title: "Huygens separates from Cassini",
       description:
-        "Released on Christmas Day, the Huygens probe coasted for 20 days towards Titan on its own.",
+        "The Huygens probe separated from Cassini on Dec. 25 and began a 20-day independent cruise to Titan.",
       spacecraft: "huygens",
     },
     {
@@ -87,9 +87,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2017-09-15",
       kind: "END",
-      title: "Dives into Saturn",
+      title: "Controlled atmospheric entry at Saturn",
       description:
-        "Low on fuel after 13 years at Saturn, Cassini was steered into the planet's atmosphere, sending data until it broke up. Ending this way meant it could never crash into Titan or Enceladus and contaminate them.",
+        "Following 13 years at Saturn, Cassini was running low on propellant and was intentionally directed into the planet's atmosphere, transmitting data until its destruction. The controlled entry prevented potential contamination of Titan or Enceladus by the spacecraft.",
     },
   ],
 
@@ -147,7 +147,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "RELEASE",
       title: "Ingenuity set down on the surface",
       description:
-        "Perseverance lowered Ingenuity from its belly onto the ground and drove away, leaving the helicopter to survive its first freezing Martian night on its own.",
+        "Perseverance deployed Ingenuity onto the Martian surface from beneath the rover and drove away, allowing the helicopter to begin independent operations and survive its first Martian night.",
       spacecraft: "ingenuity",
     },
     {
@@ -155,7 +155,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "Ingenuity's first flight",
       description:
-        "Ingenuity rose 3 metres, hovered and landed again: the first powered, controlled flight on another planet.",
+        "Ingenuity rose 3 meters, hovered and landed again: the first powered, controlled flight on another planet.",
       spacecraft: "ingenuity",
     },
     {
@@ -176,28 +176,28 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on an Ariane 5 from Kourou in French Guiana, on a ten-year journey to catch a comet.",
+        "Rosetta launched atop an Ariane 5 rocket from Kourou in French Guiana, beginning its ten-year cruise to a comet.",
     },
     {
       date: "2005-03-04",
       kind: "FLYBY",
       title: "Earth flyby",
       description:
-        "The first of four gravity assists that slowly stretched Rosetta's orbit out towards the comet's.",
+        "The first of four gravity assists that slowly stretched Rosetta's orbit out toward the comet's.",
     },
     {
       date: "2007-02-25",
       kind: "FLYBY",
       title: "Mars flyby",
       description:
-        "Skimmed just 250 km above Mars, briefly passing through the planet's shadow on battery power.",
+        "Rosetta passed approximately 250 km above the surface of Mars, briefly operating on battery power while traveling through the planet's shadow.",
     },
     {
       date: "2007-11-13",
       kind: "FLYBY",
       title: "Second Earth flyby",
       description:
-        "Another pass of Earth for speed. On its approach, astronomers briefly mistook Rosetta for an asteroid heading towards Earth.",
+        "Rosetta performed another gravity assist at Earth to increase its velocity. During its approach, astronomers briefly misidentified the spacecraft as an asteroid on a trajectory toward Earth.",
     },
     {
       date: "2008-09-05",
@@ -218,21 +218,21 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Asteroid Lutetia flyby",
       description:
-        "Passed about 3,200 km from Lutetia, a battered asteroid about 120 km long. A year later Rosetta went into hibernation for the coldest stretch of its journey.",
+        "Rosetta passed approximately 3,200 km from the roughly 120 km-long asteroid Lutetia. A year later, the spacecraft entered hibernation for the coldest portion of its cruise.",
     },
     {
       date: "2014-08-06",
       kind: "ARRIVAL",
       title: "Arrives at comet 67P",
       description:
-        "Woken in January 2014 after 31 months of hibernation, Rosetta caught up with the comet and began to orbit it, the first spacecraft to do so.",
+        "Following its reactivation in January 2014 after 31 months of hibernation, Rosetta rendezvoused with 67P and began orbital operations, becoming the first spacecraft to orbit a comet.",
     },
     {
       date: "2014-11-12",
       kind: "LANDING",
       title: "Philae lands on the comet",
       description:
-        "Philae's harpoons failed to fire and it bounced twice before settling in the shadow of a cliff: the first landing on a comet. It ran its experiments for about two and a half days, until its battery ran out.",
+        "Following a failure of its anchoring harpoons, Philae bounced twice before coming to rest in a shaded area near a cliff, completing the first landing on a comet. The lander performed science operations for approximately two and a half days before depleting its battery.",
       spacecraft: "philae",
     },
     {
@@ -265,7 +265,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Pluto flyby",
       description:
-        "Passed about 12,500 km above Pluto, the first spacecraft to visit it, and found a varied world of nitrogen-ice plains and mountains of water ice.",
+        "New Horizons became the first spacecraft to visit Pluto, passing approximately 12,500 km above the dwarf planet and imaging diverse surface features, including plains of nitrogen ice and mountains of water ice.",
     },
     {
       date: "2019-01-01",
@@ -293,21 +293,21 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Earth flyby",
       description:
-        "Swung past Earth a year after launch for the boost it needed to reach Ryugu.",
+        "One year after launch, Hayabusa2 performed a gravity assist at Earth to gain the velocity required to reach Ryugu.",
     },
     {
       date: "2018-06-27",
       kind: "ARRIVAL",
       title: "Arrives at asteroid Ryugu",
       description:
-        "Arrived to find a spinning-top-shaped asteroid about 900 metres across, covered in boulders.",
+        "Arrived to find a spinning-top-shaped asteroid about 900 meters across, covered in boulders.",
     },
     {
       date: "2018-10-03",
       kind: "LANDING",
       title: "MASCOT lands on Ryugu",
       description:
-        "The German–French MASCOT lander was dropped onto Ryugu and hopped across its surface, working for about 17 hours on its battery.",
+        "The German-French MASCOT lander was deployed onto Ryugu, traversing the asteroid's surface by hopping and operating for approximately 17 hours on battery power.",
       spacecraft: "mascot",
     },
     {
@@ -336,14 +336,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Asteroid Torifune flyby",
       description:
-        "Flew past the small asteroid Torifune at about 5 km/s, passing less than a kilometre from its centre.",
+        "Flew past the small asteroid Torifune at about 5 km/s, passing less than a kilometer from its center.",
     },
     {
       date: "2031-07",
       kind: "ARRIVAL",
       title: "Arrives at asteroid 1998 KY26",
       description:
-        "Due to reach 1998 KY26, an asteroid only about 11 metres across, roughly the size of the spacecraft itself, that turns in a matter of minutes.",
+        "Due to reach 1998 KY26, an asteroid only about 11 meters across, roughly the size of the spacecraft itself, that turns in a matter of minutes.",
       planned: true,
     },
   ],
@@ -356,7 +356,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on an Ariane 5 from Kourou, on an eight-year journey to Jupiter by way of Earth, the Moon and Venus.",
+        "JUICE launched atop an Ariane 5 rocket from Kourou, beginning an eight-year cruise to Jupiter that includes flybys of Earth, the Moon, and Venus.",
     },
     {
       date: "2024-08-19",
@@ -369,14 +369,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2024-08-20",
       kind: "FLYBY",
       title: "Earth flyby",
-      description: "A day later, Earth's gravity bent its path towards Venus.",
+      description: "A day later, Earth's gravity bent its path toward Venus.",
     },
     {
       date: "2025-08-31",
       kind: "FLYBY",
       title: "Venus flyby",
       description:
-        "Gained speed from Venus, sending it back towards Earth for another boost.",
+        "Gained speed from Venus, sending it back toward Earth for another boost.",
     },
     {
       date: "2026-09-28",
@@ -398,7 +398,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "ARRIVAL",
       title: "Enters orbit around Jupiter",
       description:
-        "Due to arrive at Jupiter and begin a tour of flybys of Europa, Callisto and Ganymede.",
+        "JUICE is scheduled to enter orbit around Jupiter and begin a series of flybys of the planet's icy moons Europa, Callisto, and Ganymede.",
       planned: true,
     },
     {
@@ -434,14 +434,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "ARRIVAL",
       title: "Arrives in orbit around Sun–Earth L2",
       description:
-        "After unfolding its sunshield and mirror on the way, Webb fired its thrusters for about five minutes to settle into orbit around the L2 point, about 1.5 million km from Earth.",
+        "Following deployment of its sunshield and primary mirror during its cruise, Webb performed a roughly five-minute thruster burn to enter orbit around the Sun–Earth L2 point, approximately 1.5 million km from Earth.",
     },
     {
       date: "2022-07-12",
       kind: "OPERATIONS",
       title: "Science operations begin",
       description:
-        "After months spent aligning its 18 mirror segments and testing its instruments, Webb began science observations. Its first full-colour images were released the same week.",
+        "After months spent aligning its 18 mirror segments and testing its instruments, Webb began science observations. Its first full-color images were released the same week.",
     },
   ],
 
@@ -560,7 +560,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "ARRIVAL",
       title: "Enters orbit around the Moon",
       description:
-        "After weeks of raising its orbit around Earth, it slipped into orbit around the Moon.",
+        "Following several weeks of maneuvers to raise its orbit around Earth, Chandrayaan-3 performed lunar orbit insertion.",
     },
     {
       date: "2023-08-17",
@@ -580,9 +580,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2023-09-04",
       kind: "END",
-      title: "Lander and rover go to sleep",
+      title: "Vikram and Pragyan enter sleep mode",
       description:
-        "With night falling, Pragyan, after driving about 100 metres and confirming sulphur in the soil, and then Vikram were put to sleep. Neither answered the calls to wake up.",
+        "Ahead of lunar night, Pragyan, which had traversed approximately 100 m and confirmed the presence of sulfur in the lunar regolith, and subsequently Vikram entered sleep mode. Neither spacecraft responded to attempts to reestablish communications.",
     },
   ],
 
@@ -593,7 +593,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched from Baikonur straight towards the Moon. On the way it released a cloud of sodium vapour so astronomers could follow it.",
+        "Luna 2 launched from Baikonur on a direct trajectory to the Moon. During its flight, the probe released a cloud of sodium vapor to allow astronomers to track its trajectory.",
     },
     {
       date: "1959-09-13",
@@ -618,14 +618,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Swings around the Moon",
       description:
-        "Passed about 6,200 km from the Moon near its south pole. The Moon's gravity bent its path back towards Earth: the first gravity assist.",
+        "Passed about 6,200 km from the Moon near its south pole. The Moon's gravity bent its path back toward Earth: the first gravity assist.",
     },
     {
       date: "1959-10-07",
       kind: "OPERATIONS",
       title: "Photographs the far side",
       description:
-        "Took 29 photographs covering about 70% of the far side, never seen before. The film was developed, fixed and dried on board, then scanned and radioed to Earth.",
+        "Luna 3 acquired 29 images covering approximately 70% of the previously unobserved lunar far side. The film was developed, fixed, and dried onboard before being scanned and transmitted to Earth via radio.",
     },
     {
       date: "1959-10-22",
@@ -656,7 +656,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Last contact",
       description:
-        "Fell silent after three days and nine pictures. It showed that the ground could bear a lander rather than swallowing it in dust.",
+        "Communications with Luna 9 ceased after three days, during which the spacecraft returned nine images and demonstrated that the lunar surface could support the mass of a lander rather than being covered in deep, loose dust.",
     },
   ],
 
@@ -681,7 +681,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Last contact",
       description:
-        "Solar-powered, it slept through the two-week lunar nights and woke again. By its last contact it had sent back more than 11,000 pictures.",
+        "The solar-powered lander resumed operations following periods of inactivity during the two-week lunar nights. By the time communications ceased, Surveyor 1 had transmitted more than 11,000 images.",
     },
   ],
 
@@ -756,9 +756,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "1971-09-14",
       kind: "END",
-      title: "Lunokhod 1 falls silent",
+      title: "Last contact with Lunokhod 1",
       description:
-        "Built for three lunar days, it worked for eleven, driving 10.5 km and sending back more than 20,000 pictures before contact was lost.",
+        "Designed to operate for three lunar days, Lunokhod 1 operated for eleven, traversing 10.5 km and transmitting more than 20,000 images before communications were lost.",
       spacecraft: "lunokhod-1",
     },
   ],
@@ -770,7 +770,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched as a passenger on an Ariane 5 from Kourou, to test a solar-powered ion engine on the way to the Moon.",
+        "SMART-1 launched as a secondary payload atop an Ariane 5 rocket from Kourou to demonstrate solar-electric propulsion during its cruise to the Moon.",
     },
     {
       date: "2004-11-15",
@@ -855,7 +855,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Moon Impact Probe hits the south pole",
       description:
-        "The probe dropped from the orbiter and struck near Shackleton crater 25 minutes later, sampling the Moon's thin atmosphere on the way down and finding traces of water.",
+        "The Moon Impact Probe separated from Chandrayaan-1 and impacted the lunar surface near Shackleton crater 25 minutes later. During descent, the probe sampled the Moon's tenuous atmosphere and detected traces of water.",
       spacecraft: "moon-impact-probe",
     },
     {
@@ -924,9 +924,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2016-07-31",
       kind: "END",
-      title: "Yutu falls silent",
+      title: "Last contact with Yutu",
       description:
-        "Yutu stopped driving after its second lunar day but kept sending data for more than two years before it stopped responding.",
+        "Although Yutu ceased traversing the lunar surface following its second lunar day, the rover continued transmitting data for more than two years before communications ceased.",
       spacecraft: "yutu",
     },
   ],
@@ -938,7 +938,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on an H-IIA from Tanegashima, sharing the ride with the XRISM X-ray telescope.",
+        "SLIM launched atop an H-IIA rocket from Tanegashima alongside the XRISM X-ray telescope.",
     },
     {
       date: "2023-12-25",
@@ -950,16 +950,16 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2024-01-19",
       kind: "LANDING",
-      title: "Lands within 100 metres of its target",
+      title: "Lands within 100 m of its target",
       description:
-        "Landed within 100 metres of its target, making Japan the fifth country to land on the Moon. An engine nozzle came off on the way down, and SLIM ended up on its nose with its solar panels facing away from the Sun.",
+        "SLIM landed within 100 m of its target, making Japan the fifth country to land on the Moon. Following the loss of an engine nozzle during descent, SLIM landed in an unintended orientation with its solar panels facing away from the Sun.",
     },
     {
       date: "2024-04-29",
       kind: "END",
       title: "Last contact",
       description:
-        "Against expectations it survived three freezing lunar nights, waking each time the sunlight reached its panels, until it fell silent.",
+        "Despite expectations that it would not survive lunar night, SLIM survived three lunar nights and resumed operations as sunlight reached its solar panels before communications ultimately ceased.",
     },
   ],
 
@@ -984,7 +984,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Crashes while landing",
       description:
-        "During the descent a gyroscope unit failed. Restarting it shut down the main engine, and the lander hit Mare Serenitatis at more than 500 km/h.",
+        "During descent, Beresheet experienced a gyroscope unit failure. An attempt to restart the unit caused the main engine to shut down, resulting in an impact in Mare Serenitatis at more than 500 km/h.",
     },
   ],
 
@@ -1032,7 +1032,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Transmitter switched off",
       description:
-        "Out of the nitrogen gas that kept it pointed, Mariner 10 was told to turn off its transmitter.",
+        "Following depletion of its nitrogen attitude-control propellant, Mariner 10 was commanded to deactivate its transmitter.",
     },
   ],
 
@@ -1049,7 +1049,8 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2005-08-02",
       kind: "FLYBY",
       title: "Earth flyby",
-      description: "Swung past Earth a year after launch, heading for Venus.",
+      description:
+        "One year after launch, MESSENGER performed a gravity assist at Earth en route to Venus.",
     },
     {
       date: "2006-10-24",
@@ -1062,7 +1063,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Second Venus flyby",
       description:
-        "Passed just 337 km from Venus, bending its path towards Mercury.",
+        "Passed just 337 km from Venus, bending its path toward Mercury.",
     },
     {
       date: "2008-01-14",
@@ -1098,7 +1099,8 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     },
   ],
 
-  // https://en.wikipedia.org/wiki/BepiColombo
+  // https://en.wikipedia.org/wiki/BepiColombo, and for the arrival at Mercury
+  // https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury
   bepicolombo: [
     {
       date: "2018-10-20",
@@ -1149,7 +1151,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Fourth Mercury flyby",
       description:
-        "A thruster fault that April had cut the power of its ion engines, so its route was changed, adding 11 months to the journey.",
+        "Following a thruster fault in April that reduced the power available to BepiColombo's ion engines, the spacecraft's trajectory was adjusted, extending its cruise by 11 months.",
     },
     {
       date: "2024-12-01",
@@ -1174,8 +1176,8 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2026-11-21",
       kind: "ARRIVAL",
       title: "Enters orbit around Mercury",
-      description: "Due to be captured into orbit around Mercury.",
-      planned: true,
+      description:
+        "BepiColombo entered orbit around Mercury. A software glitch ended the insertion burn early, placing the spacecraft in a 75-hour orbit instead of the planned 58-hour orbit. ESA adapted the remaining maneuvers to the new trajectory without the need for additional burns.",
     },
     {
       date: "2026-12-10",
@@ -1204,7 +1206,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lands on Venus",
       description:
-        "Its parachute failed on the way down and it hit the surface hard, but it kept transmitting: the first signals from the surface of another planet. They gave a temperature of about 475 °C.",
+        "Following a parachute failure during descent, Venera 7 performed a hard landing but continued transmitting, marking the first transmission of data from the surface of another planet. Measurements indicated a surface temperature of approximately 475 °C.",
     },
     {
       date: "1970-12-15",
@@ -1236,7 +1238,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Last contact",
       description:
-        "On the way it had confirmed that the solar wind blows continuously through space.",
+        "During its cruise, Mariner 2 confirmed that the solar wind is a continuous flow of particles through space.",
     },
   ],
 
@@ -1262,7 +1264,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lander touches down",
       description:
-        "Landed on a slope strewn with rocks and sent back the first pictures from the surface of another planet, lasting 53 minutes in the heat.",
+        "Venera 9 landed on rocky, sloped terrain and transmitted the first images acquired from the surface of another planet, operating for 53 minutes in Venus' high-temperature surface environment.",
       spacecraft: "venera-9-lander",
     },
     {
@@ -1296,7 +1298,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lander touches down",
       description:
-        "Landed north of Aphrodite Terra. Turbulence had set off some experiments 20 km up, so its soil experiment returned nothing.",
+        "The lander touched down north of Aphrodite Terra. Atmospheric turbulence prematurely activated several experiments at an altitude of 20 km, preventing the soil experiment from returning data.",
       spacecraft: "vega-1-lander",
     },
     {
@@ -1317,9 +1319,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "1987-01-30",
       kind: "END",
-      title: "Runs out of fuel",
+      title: "Attitude-control propellant depleted",
       description:
-        "Its attitude-control propellant ran out, ending the mission.",
+        "Depletion of Vega 1's attitude-control propellant marked the end of the mission.",
     },
   ],
 
@@ -1348,9 +1350,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "1994-10-13",
       kind: "END",
-      title: "Plunges into Venus",
+      title: "Atmospheric entry at Venus",
       description:
-        "Lowered into Venus's atmosphere to study it on the way down, Magellan broke up.",
+        "Magellan was directed into Venus' atmosphere to collect data during its descent before the spacecraft broke apart.",
     },
   ],
 
@@ -1375,7 +1377,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Mission ends",
       description:
-        "Out of fuel after more than eight years at Venus, during which it found a huge double vortex over the south pole, it could no longer be controlled.",
+        "Following more than eight years at Venus, during which the spacecraft discovered a large double vortex over the planet's south pole, Venus Express depleted its propellant and could no longer maintain attitude control.",
     },
   ],
 
@@ -1427,14 +1429,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Jupiter flyby",
       description:
-        "Passed about 570,000 km above Jupiter's clouds and watched the Great Red Spot turning as a vast storm.",
+        "Voyager 2 passed approximately 570,000 km above Jupiter's cloud tops, observing the rotation of the Great Red Spot, a large storm in the planet's atmosphere.",
     },
     {
       date: "1981-08-26",
       kind: "FLYBY",
       title: "Saturn flyby",
       description:
-        "Passed about 101,000 km from Saturn and saw dark 'spokes' in its rings. Saturn's gravity sent it on towards Uranus.",
+        "Voyager 2 passed approximately 101,000 km from Saturn and observed dark spoke-like features in its rings. The gravity assist at Saturn placed the spacecraft on a trajectory to Uranus.",
     },
     {
       date: "1986-01-24",
@@ -1480,7 +1482,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "ARRIVAL",
       title: "Crosses Neptune's orbit",
       description:
-        "Became the first human-made object to pass beyond the orbits of all the planets, on a path towards the star Aldebaran.",
+        "Became the first human-made object to pass beyond the orbits of all the planets, on a path toward the star Aldebaran.",
     },
     {
       date: "1997-03-31",
@@ -1511,7 +1513,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Jupiter flyby",
       description:
-        "Passed about 42,500 km above Jupiter's clouds, much closer than Pioneer 10, and Jupiter's gravity swung it across the Solar System towards Saturn.",
+        "Pioneer 11 passed approximately 42,500 km above Jupiter's cloud tops, significantly closer than Pioneer 10, using the planet's gravity to alter its trajectory toward Saturn.",
     },
     {
       date: "1979-09-01",
@@ -1577,15 +1579,15 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "RELEASE",
       title: "Probe released",
       description:
-        "Five months out from Jupiter, the atmospheric probe separated to fly the rest of the way on its own.",
+        "Five months prior to arrival at Jupiter, Galileo deployed its atmospheric entry probe, which continued to Jupiter independently of the orbiter.",
       spacecraft: "galileo-probe",
     },
     {
       date: "1995-12-07",
       kind: "END",
-      title: "Probe plunges into Jupiter",
+      title: "Probe enters Jupiter's atmosphere",
       description:
-        "The probe entered Jupiter's atmosphere and sent back measurements for about an hour as it fell, until the heat and pressure overcame it.",
+        "Galileo's atmospheric probe entered Jupiter's atmosphere and transmitted measurements for approximately one hour during descent before succumbing to the high temperatures and pressures.",
       spacecraft: "galileo-probe",
     },
     {
@@ -1618,7 +1620,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Earth flyby",
       description:
-        "Swung past Earth, 559 km up, for the speed to reach Jupiter.",
+        "Juno performed a gravity assist at Earth at an altitude of 559 km to gain the velocity required to reach Jupiter.",
     },
     {
       date: "2016-07-05",
@@ -1645,11 +1647,12 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Io flyby",
       description:
-        "The first of two passes about 1,500 km from Io, the most volcanic world in the Solar System.",
+        "Juno performed the first of two flybys at a distance of approximately 1,500 km from Io, the most volcanically active body in the solar system.",
     },
   ],
 
-  // https://en.wikipedia.org/wiki/Europa_Clipper
+  // https://en.wikipedia.org/wiki/Europa_Clipper, and for the Earth flyby
+  // https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/
   "europa-clipper": [
     {
       date: "2024-10-14",
@@ -1663,15 +1666,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Mars flyby",
       description:
-        "Passed 884 km from Mars for a gravity assist back towards Earth.",
+        "Passed 884 km from Mars for a gravity assist back toward Earth.",
     },
     {
       date: "2026-12-03",
       kind: "FLYBY",
       title: "Earth flyby",
       description:
-        "Due to swing past Earth for the speed it needs to reach Jupiter.",
-      planned: true,
+        "Europa Clipper performed a gravity assist at Earth at an altitude of 3,228 km to gain the velocity required to reach Jupiter. The team used the flyby to calibrate the spacecraft's science instruments.",
     },
     {
       date: "2030-04",
@@ -1706,7 +1708,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Mars flyby",
       description:
-        "Passed 9,846 km from Mars and took the first close-up pictures of another planet. They showed a cratered, Moon-like surface and a thin atmosphere. Each picture took about six hours to send home.",
+        "Mariner 4 passed 9,846 km from Mars and acquired the first close-up images of another planet, revealing a cratered, Moon-like surface and thin atmosphere. Each image required approximately six hours to transmit to Earth.",
     },
     {
       date: "1967-12-21",
@@ -1734,9 +1736,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "1972-10-27",
       kind: "END",
-      title: "Switched off",
+      title: "Spacecraft deactivated",
       description:
-        "Switched off when its attitude-control gas ran out, after mapping 85% of Mars and revealing Valles Marineris and the giant volcanoes.",
+        "Mariner 9 was deactivated following depletion of its attitude-control propellant, having mapped 85% of the Martian surface and revealed Valles Marineris and the planet's large volcanoes.",
     },
   ],
 
@@ -1762,7 +1764,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lander touches down",
       description:
-        "The first soft landing on Mars. The lander began transmitting 90 seconds later but fell silent after about 20 seconds, perhaps because of the planet-wide dust storm.",
+        "Mars 3 performed the first soft landing on Mars. The lander began transmitting 90 seconds after landing but ceased transmitting after approximately 20 seconds, possibly due to the ongoing global dust storm.",
       spacecraft: "mars-3-lander",
     },
     {
@@ -1804,23 +1806,23 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lander touches down in Chryse Planitia",
       description:
-        "The first successful landing on Mars. It sent its first picture 25 seconds after landing, and went on to test the soil for signs of life.",
+        "Viking 1 performed the first successful landing on Mars, transmitting its first image 25 seconds after landing and subsequently analyzing the Martian soil for evidence of life.",
       spacecraft: "viking-1-lander",
     },
     {
       date: "1980-08-17",
       kind: "END",
-      title: "Orbiter switched off",
+      title: "Orbiter deactivated",
       description:
-        "Low on attitude-control gas, the orbiter was shut down after 1,485 orbits.",
+        "Following a low supply of attitude-control propellant, the Viking 1 orbiter was deactivated after completing 1,485 orbits.",
       spacecraft: "viking-1-orbiter",
     },
     {
       date: "1982-11-11",
       kind: "END",
-      title: "Lander falls silent",
+      title: "Last contact with lander",
       description:
-        "A faulty command meant to update its battery software overwrote its antenna pointing data, and contact was never regained. Its six years on the surface stood as a record until 2010.",
+        "An erroneous command intended to update the lander's battery software overwrote its antenna pointing data, and communications were never reestablished. Viking 1's six-year surface mission remained a record until 2010.",
       spacecraft: "viking-1-lander",
     },
   ],
@@ -1839,14 +1841,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lands in Ares Vallis",
       description:
-        "Hit the ground wrapped in airbags and bounced at least 16 times, the first bounce about 15 metres high, before rolling to a stop.",
+        "Protected by airbags, Mars Pathfinder impacted the surface and bounced at least 16 times before coming to rest. Its first bounce reached an altitude of approximately 15 m.",
     },
     {
       date: "1997-07-06",
       kind: "RELEASE",
       title: "Sojourner rolls onto the surface",
       description:
-        "The first rover on Mars drove down a ramp. It explored the rocks within about 12 metres of the lander.",
+        "The first rover on Mars drove down a ramp. It explored the rocks within about 12 meters of the lander.",
       spacecraft: "sojourner",
     },
     {
@@ -1909,7 +1911,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "Mapping begins",
       description:
-        "Began mapping Mars. Within months it had found signs of water ice within a metre of the surface. In 2010 it became the longest-serving spacecraft at Mars.",
+        "Began mapping Mars. Within months it had found signs of water ice within a meter of the surface. In 2010 it became the longest-serving spacecraft at Mars.",
     },
   ],
 
@@ -1960,14 +1962,15 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2004-01-04",
       kind: "LANDING",
       title: "Lands in Gusev crater",
-      description: "Bounced to a stop on airbags inside Gusev crater.",
+      description:
+        "Spirit performed an airbag-assisted landing within Gusev crater, bouncing across the surface before coming to rest.",
     },
     {
       date: "2010-03-22",
       kind: "END",
       title: "Last contact",
       description:
-        "Built for 90 sols, it drove 7.7 km over six years. Stuck in soft sand since 2009, it could not turn its solar panels to the Sun for the winter, and fell silent.",
+        "Designed for a 90-sol mission, Spirit traversed 7.7 km over six years. After becoming stuck in soft sand in 2009, the rover was unable to orient its solar arrays toward the Sun for the Martian winter, and communications ceased.",
     },
   ],
 
@@ -1985,7 +1988,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lands in Meridiani Planum",
       description:
-        "Bounced to a stop on airbags and rolled into the small Eagle crater, beside an outcrop of layered rock.",
+        "Opportunity performed an airbag-assisted landing in Meridiani Planum, coming to rest within Eagle crater near an outcrop of layered rock.",
     },
     {
       date: "2011-08-09",
@@ -2023,7 +2026,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "Science begins",
       description:
-        "Began its main science mission. Its HiRISE camera can see objects about a metre across, and it later photographed Phoenix and Curiosity as they parachuted down. By 2010 it had sent home more data than all other planetary missions combined.",
+        "MRO began its primary science mission. Its HiRISE camera can resolve objects approximately 1 m across and later imaged both Phoenix and Curiosity during parachute descent. By 2010, MRO had returned more data than all other planetary missions combined.",
     },
   ],
 
@@ -2073,7 +2076,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "ARRIVAL",
       title: "Reaches Mount Sharp",
       description:
-        "After two years exploring the crater floor, Curiosity reached the base of Mount Sharp, the mountain in the middle of Gale crater whose layers it has been climbing ever since.",
+        "Following two years of exploration on the floor of Gale crater, Curiosity reached the base of Mount Sharp, the mountain in the center of the crater whose geological layers the rover has since been ascending and studying.",
     },
   ],
 
@@ -2151,7 +2154,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on an Atlas V from Vandenberg in California, the first interplanetary launch from the US West Coast, with two tiny MarCO satellites following it to relay its landing.",
+        "InSight launched atop an Atlas V rocket from Vandenberg in California, marking the first interplanetary launch from the U.S. West Coast. The two small MarCO satellites accompanied the spacecraft to relay data during landing.",
     },
     {
       date: "2018-11-26",
@@ -2165,7 +2168,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "RELEASE",
       title: "Seismometer set on the ground",
       description:
-        "Its robotic arm lifted the seismometer off the deck onto the ground. It went on to record hundreds of marsquakes and measure the size of Mars's core.",
+        "InSight used its robotic arm to deploy its seismometer from the lander's deck onto the Martian surface. The instrument subsequently detected hundreds of marsquakes and provided measurements of the size of Mars' core.",
     },
     {
       date: "2022-12-15",
@@ -2197,7 +2200,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Deimos flyby",
       description:
-        "Swung close to Mars's small outer moon Deimos and photographed it more closely and completely than any spacecraft before.",
+        "Hope performed a close flyby of Mars' outer moon Deimos, acquiring closer and more comprehensive images of the moon than previous spacecraft.",
     },
   ],
 
@@ -2238,7 +2241,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Zhurong goes into hibernation",
       description:
-        "Built for 90 sols, it drove 1.9 km in a year, then hibernated for the winter. Covered in dust, it never woke up.",
+        "Designed for a 90-sol mission, Zhurong traversed 1.9 km in a year before entering hibernation for the Martian winter. With dust covering its solar panels, the rover did not resume operations.",
       spacecraft: "zhurong",
     },
   ],
@@ -2259,14 +2262,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Halley's Comet flyby",
       description:
-        "Passed 596 km from Halley's nucleus and sent back the first close pictures of a comet's heart. Dust hits knocked it off balance and destroyed its camera.",
+        "Giotto passed 596 km from the nucleus of Halley's Comet, returning the first close-up images of a cometary nucleus. Impacts from dust particles disrupted the spacecraft's attitude and destroyed its camera.",
     },
     {
       date: "1990-07-02",
       kind: "FLYBY",
       title: "Earth flyby",
       description:
-        "Woken from four years of hibernation, it became the first spacecraft to use Earth for a gravity assist, setting course for a second comet.",
+        "Following its reactivation after four years in hibernation, Giotto became the first spacecraft to perform an Earth gravity assist, placing it on a trajectory to a second comet.",
     },
     {
       date: "1992-07-10",
@@ -2296,20 +2299,22 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "1997-06-27",
       kind: "FLYBY",
       title: "Asteroid Mathilde flyby",
-      description: "Flew past the dark asteroid Mathilde on the way.",
+      description:
+        "NEAR Shoemaker performed a flyby of the dark asteroid Mathilde en route to Eros.",
     },
     {
       date: "1998-01-23",
       kind: "FLYBY",
       title: "Earth flyby",
-      description: "Swung past Earth to line up with Eros.",
+      description:
+        "NEAR Shoemaker performed an Earth gravity assist to place the spacecraft on a trajectory to Eros.",
     },
     {
       date: "1998-12-23",
       kind: "FLYBY",
-      title: "Misses Eros, flies past",
+      title: "Unsuccessful orbital insertion at Eros",
       description:
-        "Its first braking burn aborted and the spacecraft tumbled, so it flew past Eros instead of stopping. It went round the Sun once more and came back a year later.",
+        "Following an aborted braking maneuver and subsequent loss of attitude control, NEAR Shoemaker flew past Eros instead of entering orbit. The spacecraft completed another orbit around the Sun before returning to Eros a year later.",
     },
     {
       date: "2000-02-14",
@@ -2323,7 +2328,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Lands on Eros",
       description:
-        "At the end of its mission it was steered down to the surface, the first soft landing on an asteroid, and to everyone's surprise it kept working.",
+        "At the end of its orbital mission, NEAR Shoemaker was directed toward Eros' surface, performing the first soft landing on an asteroid and unexpectedly continuing operations following touchdown.",
     },
     {
       date: "2001-02-28",
@@ -2346,7 +2351,8 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2001-01-15",
       kind: "FLYBY",
       title: "Earth flyby",
-      description: "Swung past Earth on the way to its comet.",
+      description:
+        "Stardust performed an Earth gravity assist en route to its cometary target.",
     },
     {
       date: "2002-11-02",
@@ -2360,7 +2366,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Comet Wild 2 flyby",
       description:
-        "Passed 237 km from the comet and caught dust from its coma in blocks of aerogel, a feather-light foam.",
+        "Stardust passed 237 km from the comet and collected dust from its coma using blocks of aerogel, a low-density material.",
     },
     {
       date: "2006-01-15",
@@ -2398,14 +2404,15 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2004-05-19",
       kind: "FLYBY",
       title: "Earth flyby",
-      description: "Swung past Earth for the speed to reach Itokawa.",
+      description:
+        "Hayabusa performed an Earth gravity assist to gain the velocity required to reach Itokawa.",
     },
     {
       date: "2005-09-12",
       kind: "ARRIVAL",
       title: "Arrives at asteroid Itokawa",
       description:
-        "Reached the small asteroid Itokawa, though one of the wheels that kept it pointed had already failed. A second failed soon after.",
+        "Hayabusa arrived at asteroid Itokawa following the failure of one of its attitude-control reaction wheels. A second reaction wheel failed shortly after arrival.",
     },
     {
       date: "2005-11-19",
@@ -2418,14 +2425,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LANDING",
       title: "Second touchdown",
       description:
-        "A second touchdown, after which a fuel leak and a loss of contact nearly ended the mission. It took more than a year to recover and start for home.",
+        "Following its second touchdown on Itokawa, Hayabusa experienced a propellant leak and a loss of communications that nearly ended the mission. More than a year was required to recover the spacecraft and begin its return to Earth.",
     },
     {
       date: "2010-06-13",
       kind: "SAMPLE_RETURN",
       title: "Capsule lands in Australia",
       description:
-        "Hayabusa released its capsule and burned up in the atmosphere. The capsule landed in South Australia with about 1,500 tiny grains: the first sample brought back from an asteroid.",
+        "Hayabusa deployed its sample return capsule before burning up in Earth's atmosphere. The capsule landed in South Australia carrying approximately 1,500 small grains of material, marking the first return of samples from an asteroid.",
     },
   ],
 
@@ -2451,7 +2458,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Impactor hits comet Tempel 1",
       description:
-        "The impactor struck the comet at 10.3 km/s while the flyby craft watched, blasting out material from beneath the surface.",
+        "The impactor collided with comet Tempel 1 at 10.3 km/s, ejecting subsurface material that was observed by the flyby spacecraft.",
       spacecraft: "deep-impact-impactor",
     },
     {
@@ -2459,7 +2466,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Earth flyby",
       description:
-        "Swung past Earth at the start of an extended mission, EPOXI.",
+        "The spacecraft performed an Earth gravity assist at the beginning of its extended EPOXI mission.",
     },
     {
       date: "2010-11-04",
@@ -2490,7 +2497,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Mars flyby",
       description:
-        "Used Mars's gravity to bend its path towards the asteroid belt.",
+        "Used Mars's gravity to bend its path toward the asteroid belt.",
     },
     {
       date: "2011-07-16",
@@ -2509,9 +2516,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2018-11-01",
       kind: "END",
-      title: "Runs out of fuel",
+      title: "Propellant depleted",
       description:
-        "Its thruster fuel ran out, and it can no longer point at Earth. It will stay in orbit around Ceres for decades.",
+        "Following depletion of its thruster propellant, Dawn lost the ability to orient its antenna toward Earth. The spacecraft will remain in orbit around Ceres for decades.",
     },
   ],
 
@@ -2528,7 +2535,8 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2017-09-22",
       kind: "FLYBY",
       title: "Earth flyby",
-      description: "Swung past Earth a year after launch.",
+      description:
+        "OSIRIS-REx performed an Earth gravity assist one year after launch.",
     },
     {
       date: "2018-12-03",
@@ -2595,13 +2603,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on an Atlas V from Cape Canaveral on a 12-year tour of Jupiter's Trojan asteroids. One of its two solar arrays never fully latched open.",
+        "Lucy launched atop an Atlas V rocket from Cape Canaveral, beginning a 12-year mission to explore Jupiter's Trojan asteroids. One of the spacecraft's two solar arrays failed to fully latch following deployment.",
     },
     {
       date: "2022-10-16",
       kind: "FLYBY",
       title: "Earth flyby",
-      description: "Swung past Earth, 300 km up, a year after launch.",
+      description:
+        "One year after launch, Lucy performed an Earth gravity assist at an altitude of 300 km.",
     },
     {
       date: "2023-11-01",
@@ -2615,7 +2624,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Second Earth flyby",
       description:
-        "A second pass of Earth sent it out towards the asteroid belt and the Trojans.",
+        "A second pass of Earth sent it out toward the asteroid belt and the Trojans.",
     },
     {
       date: "2025-04-20",
@@ -2649,14 +2658,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on a Falcon Heavy from Kennedy Space Center. On the way, it tested sending data home by laser, at up to 267 megabits per second.",
+        "Psyche launched atop a Falcon Heavy rocket from Kennedy Space Center. During its cruise, the spacecraft demonstrated optical communications with Earth at data rates of up to 267 megabits per second.",
     },
     {
       date: "2026-05-15",
       kind: "FLYBY",
       title: "Mars flyby",
       description:
-        "Used Mars's gravity to bend its path towards the asteroid belt.",
+        "Used Mars's gravity to bend its path toward the asteroid belt.",
     },
     {
       date: "2029-08",
@@ -2739,9 +2748,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "1983-11-21",
       kind: "END",
-      title: "Coolant runs out",
+      title: "Liquid helium coolant depleted",
       description:
-        "Its liquid helium ran out after ten months. It had found hundreds of thousands of sources, six comets and a disc of dust around the star Vega.",
+        "IRAS depleted its liquid helium coolant after ten months of operations, during which it detected hundreds of thousands of sources, six comets, and a disk of dust around the star Vega.",
     },
   ],
 
@@ -2759,7 +2768,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Switched off",
       description:
-        "Despite the wrong orbit, it measured the positions of stars for almost three and a half years. Its catalogues give precise positions for 118,000 stars and rough ones for more than a million.",
+        "Despite the wrong orbit, it measured the positions of stars for almost three and a half years. Its catalogs give precise positions for 118,000 stars and rough ones for more than a million.",
     },
   ],
 
@@ -2795,7 +2804,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Switched off",
       description:
-        "After a pointing failure in 1998 let sunlight damage one of its cameras, it was switched off. Its all-sky survey catalogued more than 150,000 X-ray sources.",
+        "After a pointing failure in 1998 let sunlight damage one of its cameras, it was switched off. Its all-sky survey cataloged more than 150,000 X-ray sources.",
     },
   ],
 
@@ -2830,7 +2839,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "Observing begins",
       description:
-        "Began routine observations, finding water vapour in places from star-forming clouds to dying stars.",
+        "Began routine observations, finding water vapor in places from star-forming clouds to dying stars.",
     },
     {
       date: "1998-05-16",
@@ -2899,7 +2908,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched aboard the Space Shuttle Columbia, at 22.8 tonnes with its booster the heaviest payload a Shuttle ever carried, then boosted into a long orbit reaching far beyond the satellites around Earth.",
+        "Launched aboard the Space Shuttle Columbia, at 22.8 metric tons with its booster the heaviest payload a Shuttle ever carried, then boosted into a long orbit reaching far beyond the satellites around Earth.",
     },
     {
       date: "1999-08",
@@ -2968,7 +2977,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Science observations end",
       description:
-        "ESA ended its observations after more than 22 years, during which it caught the gamma rays from the first merger of two neutron stars seen in gravitational waves. It is due to fall back into the atmosphere in 2029.",
+        "ESA concluded INTEGRAL's observations after more than 22 years of operations, during which the telescope detected gamma-ray emission from the first neutron star merger detected via gravitational waves. The spacecraft is expected to reenter Earth's atmosphere in 2029.",
     },
   ],
 
@@ -2984,9 +2993,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2009-05-15",
       kind: "OPERATIONS",
-      title: "Coolant runs out, warm mission begins",
+      title: "Coolant depletion and start of warm mission",
       description:
-        "Its liquid helium ran out, but its camera kept working at the warmer temperature, in two of its four channels, for more than ten years.",
+        "Following depletion of Spitzer's liquid helium coolant, two of its camera's four channels remained operational at higher temperatures, enabling more than ten additional years of observations.",
     },
     {
       date: "2020-01-30",
@@ -3029,7 +3038,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "Observing begins",
       description:
-        "Began watching stars for the tiny dips in light as planets pass in front of them.",
+        "CoRoT began photometric observations of stars to detect small decreases in brightness caused by planetary transits.",
     },
     {
       date: "2014-06-17",
@@ -3054,7 +3063,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "Sky survey begins",
       description:
-        "Began surveying the whole gamma-ray sky. It went on to find two giant bubbles of gamma rays above and below the Milky Way, and to catch the burst from the first neutron-star merger seen in gravitational waves.",
+        "Fermi began its all-sky gamma-ray survey, subsequently discovering two large regions of gamma-ray emission above and below the Milky Way and detecting a gamma-ray burst associated with the first neutron star merger observed via gravitational waves.",
     },
   ],
 
@@ -3077,9 +3086,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2013-06-17",
       kind: "END",
-      title: "Switched off",
+      title: "Spacecraft deactivated",
       description:
-        "Its liquid helium ran out that April, as expected, and the last command was sent in June.",
+        "Herschel depleted its liquid helium coolant in April, as expected. The spacecraft received its final command in June.",
     },
   ],
 
@@ -3108,9 +3117,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2013-10-23",
       kind: "END",
-      title: "Switched off",
+      title: "Spacecraft deactivated",
       description:
-        "Its most sensitive instrument ran out of coolant in January 2012. Its maps put the age of the universe at about 13.8 billion years.",
+        "Planck's most sensitive instrument depleted its coolant in January 2012. Maps generated using Planck observations constrained the age of the universe to approximately 13.8 billion years.",
     },
   ],
 
@@ -3132,9 +3141,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
     {
       date: "2013-12-19",
       kind: "OPERATIONS",
-      title: "Woken up as NEOWISE",
+      title: "Reactivated as NEOWISE",
       description:
-        "After almost three years in hibernation, it was woken up to hunt asteroids and comets near Earth. In 2020 it found Comet NEOWISE, the brightest in the northern sky since 1997.",
+        "Following nearly three years in hibernation, WISE was reactivated as NEOWISE to detect near-Earth asteroids and comets. In 2020, the spacecraft discovered comet NEOWISE, the brightest comet visible in the northern sky since 1997.",
     },
     {
       date: "2024-08-08",
@@ -3211,7 +3220,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "FLYBY",
       title: "Moon flyby",
       description:
-        "Swung past the Moon into a new kind of orbit that circles Earth twice for every orbit of the Moon.",
+        "TESS performed a lunar gravity assist to enter a highly elliptical Earth orbit with a 2:1 resonance with the Moon's orbital period.",
     },
     {
       date: "2018-07-25",
@@ -3244,7 +3253,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "eROSITA stops observing",
       description:
-        "After Russia invaded Ukraine, Germany switched off eROSITA, four surveys into eight. Its first survey alone had catalogued 1.1 million X-ray sources.",
+        "After Russia invaded Ukraine, Germany switched off eROSITA, four surveys into eight. Its first survey alone had cataloged 1.1 million X-ray sources.",
     },
   ],
 
@@ -3261,7 +3270,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       date: "2023-11-07",
       kind: "OPERATIONS",
       title: "First images released",
-      description: "ESA released its first full-colour images of the cosmos.",
+      description: "ESA released its first full-color images of the cosmos.",
     },
   ],
 
@@ -3272,7 +3281,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on an H-IIA from Tanegashima, sharing the ride with SLIM, to take up the work of the lost Hitomi.",
+        "XRISM launched atop an H-IIA rocket from Tanegashima alongside SLIM to continue the X-ray astronomy observations planned for Hitomi.",
     },
     {
       date: "2024-01",
@@ -3290,7 +3299,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on a Long March 2C from Xichang. Its 'lobster-eye' X-ray optics see a huge patch of sky at once, to catch sudden flares and bursts.",
+        "Einstein Probe launched atop a Long March 2C rocket from Xichang. Its wide-field lobster-eye X-ray optics enable observations of large regions of the sky to detect transient X-ray flares and bursts.",
     },
   ],
 
@@ -3301,14 +3310,14 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "LAUNCH",
       title: "Launch",
       description:
-        "Launched on a Falcon 9 from Vandenberg in California, sharing the ride with NASA's PUNCH satellites.",
+        "SPHEREx launched atop a Falcon 9 rocket from Vandenberg in California alongside NASA's PUNCH satellites.",
     },
     {
       date: "2025-05-01",
       kind: "OPERATIONS",
       title: "Sky survey begins",
       description:
-        "Began mapping the whole sky in 96 colours, planning four complete maps over about two years.",
+        "Began mapping the whole sky in 96 colors, planning four complete maps over about two years.",
     },
   ],
 
@@ -3326,21 +3335,21 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "OPERATIONS",
       title: "Planet search begins",
       description:
-        "Began staring at one patch of sky in Cygnus, Lyra and Draco, watching stars for the dips in light as planets pass in front.",
+        "Kepler began observing a single field of stars in Cygnus, Lyra, and Draco, measuring small decreases in stellar brightness caused by planetary transits.",
     },
     {
       date: "2014-05-16",
       kind: "OPERATIONS",
       title: "K2 mission begins",
       description:
-        "A second of its reaction wheels had failed in May 2013, so it could no longer hold its gaze. NASA approved a new mission, K2, looking at different fields in turn.",
+        "Following the failure of its second reaction wheel in May 2013, Kepler could no longer maintain its original pointing. NASA approved the K2 mission, during which Kepler observed different fields of stars in succession.",
     },
     {
       date: "2018-11-15",
       kind: "END",
-      title: "Switched off",
+      title: "Spacecraft deactivated",
       description:
-        "Out of fuel, it was switched off, having confirmed more than 2,600 planets beyond the Solar System.",
+        "Following depletion of its propellant, Kepler was deactivated, having confirmed the existence of more than 2,600 exoplanets.",
     },
   ],
 
@@ -3370,7 +3379,7 @@ export const milestones: Record<string, MilestoneSeed[]> = {
       kind: "END",
       title: "Retired",
       description:
-        "Its observations ended in January 2025 and it was switched off in March. Its final catalogue is expected around the end of 2030.",
+        "Gaia concluded science observations in January 2025 and was deactivated in March. The mission's final catalog is expected around the end of 2030.",
     },
   ],
 };

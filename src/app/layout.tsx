@@ -5,7 +5,7 @@ import Link from "next/link";
 import "./globals.css";
 import Navbar from "@/components/navbar";
 import Wordmark from "@/components/wordmark";
-import { AUTHOR, REPOSITORY, siteUrl } from "@/lib/site";
+import { AUTHOR, siteUrl } from "@/lib/site";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -76,12 +76,7 @@ export default function RootLayout({
                 />
                 <Wordmark />
               </Link>
-              <p>
-                © 2026 {AUTHOR.name} ·{" "}
-                <a href={REPOSITORY} className="text-accent underline">
-                  Code on GitHub
-                </a>
-              </p>
+              <p>© 2026 {AUTHOR.name}</p>
             </div>
 
             <div className="space-y-1 lg:text-right">

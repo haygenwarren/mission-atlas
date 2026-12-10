@@ -160,10 +160,9 @@ export default function HomeHero({ craft, names, missionCount }: Props) {
             </h1>
 
             <p className="text-lg text-foreground/80">
-              Where the spacecraft exploring the solar system, and the
-              telescopes looking beyond it, are right now, and the story of
-              each: {missionCount} missions from space agencies around the
-              world.
+              Track the trajectories and explore the histories of{" "}
+              {missionCount} planetary science and astrophysics missions
+              launched by space agencies around the world.
             </p>
 
             <button
@@ -210,13 +209,13 @@ export default function HomeHero({ craft, names, missionCount }: Props) {
           className="pointer-events-none absolute left-(--edge) top-6 mr-6 max-w-sm rounded-xl bg-background/80 p-5 backdrop-blur group-data-[stage=map]:pointer-events-auto sm:-ml-5"
         >
           <h2 className="font-display text-2xl sm:text-3xl">
-            Where every mission is now, and where it has been.
+            Track real-time spacecraft locations.
           </h2>
           {/* Touch screens can't hover, so they get their own wording. */}
           <p className="mt-3 text-foreground/80">
             <span className="pointer-coarse:hidden">
-              Hover over a spacecraft to trace its path. Click anything to
-              open it on the live map.
+              Hover over a spacecraft to view its trajectory. Select a
+              spacecraft or planet to open it on the live map.
             </span>
             <span className="hidden pointer-coarse:inline">
               Tap a spacecraft or planet to open it on the live map.

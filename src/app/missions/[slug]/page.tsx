@@ -227,7 +227,7 @@ export default async function MissionDetailPage({ params }: PageProps) {
                 >
                   <path d="M7 4.5v15L19.5 12z" />
                 </svg>
-                Replay its journey
+                Replay mission trajectory
               </Link>
             )}
             <Link

@@ -62,7 +62,7 @@ export default function MissionsPerYear({
       label="Launches"
       controls={
         <Switch
-          label="Colour by"
+          label="Color by"
           options={COLOUR_OPTIONS}
           value={mode}
           onChange={setMode}

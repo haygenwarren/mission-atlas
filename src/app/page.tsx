@@ -129,7 +129,7 @@ export default async function Home() {
             href="/data"
             className="mt-3 inline-block text-sm font-medium text-accent hover:underline"
           >
-            More numbers on the data page →
+            Explore mission data →
           </Link>
         </section>
 

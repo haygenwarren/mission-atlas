@@ -1912,7 +1912,7 @@ function InfoCard({
             <svg viewBox="0 0 24 24" className="size-3.5" fill="currentColor" aria-hidden>
               <path d="M7 4.5v15L19.5 12z" />
             </svg>
-            Replay its journey
+            Replay mission trajectory
           </button>
         )}
         <ul className="mt-4 space-y-4">

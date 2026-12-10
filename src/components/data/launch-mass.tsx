@@ -102,13 +102,14 @@ export default function LaunchMass({
             </p>
           )}
           <p>
-            The scale grows by powers of ten: from 100 kg to 1,000 kg takes as
-            much room as from 1,000 kg to 10,000 kg.
+            Launch masses are plotted on a logarithmic scale: each tenfold
+            increase in mass occupies the same distance on the axis.
           </p>
           <p>
-            A mission&rsquo;s mass is its spacecraft&rsquo;s launch masses
-            added up, as the catalogue records them, so a rover catalogued on
-            its own, such as Spirit, appears without its cruise stage.
+            The total launch mass of a mission is calculated by summing the
+            recorded launch masses of its spacecraft. For rovers listed
+            individually in the catalog, such as Spirit, this excludes the mass
+            of the cruise stage.
             {unweighed > 0 &&
               ` ${unweighed} mission${unweighed === 1 ? " has" : "s have"} no recorded mass.`}
           </p>
@@ -116,7 +117,7 @@ export default function LaunchMass({
       }
       controls={
         <Switch
-          label="Colour by"
+          label="Color by"
           options={COLOUR_OPTIONS}
           value={mode}
           onChange={setMode}
