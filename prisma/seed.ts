@@ -162,6 +162,14 @@ async function main() {
       // Each mission's launch day (UTC), to check its milestones against.
       const launchDays = new Map<string, string>();
       const craftIds = new Map<string, { id: number; mission: string }>();
+      // Every mission's agencies, in the order listed, written in one go
+      // after the missions.
+      const missionAgencyRows: {
+        missionId: number;
+        agencyId: number;
+        role: string | null;
+        position: number;
+      }[] = [];
 
       for (const destination of destinations) {
         const saved = await tx.destination.upsert({
@@ -238,16 +246,14 @@ async function main() {
           },
         });
 
-        // The mission's agencies are replaced whole, in the order listed.
-        await tx.missionAgency.deleteMany({ where: { missionId: saved.id } });
-        await tx.missionAgency.createMany({
-          data: agencyLinks.map(({ abbreviation, role }, position) => ({
+        missionAgencyRows.push(
+          ...agencyLinks.map(({ abbreviation, role }, position) => ({
             missionId: saved.id,
             agencyId: agencyIds.get(abbreviation)!,
             role,
             position,
           })),
-        });
+        );
 
         missionIds.set(mission.slug, saved.id);
         launchDays.set(
@@ -311,6 +317,11 @@ async function main() {
           });
         }
       }
+
+      // Each mission's agencies are replaced whole: two queries in all,
+      // instead of two for every mission.
+      await tx.missionAgency.deleteMany();
+      await tx.missionAgency.createMany({ data: missionAgencyRows });
 
       // Milestones have nothing to match them by, so they are replaced
       // wholesale.
@@ -401,7 +412,10 @@ async function main() {
         `Seeded ${missions.length} missions, ${craftSlugs.length} spacecraft, ${milestoneRows.length} milestones, ${agencies.length} agencies, ${destinations.length} destinations, ${builders.length} builders.`,
       );
     },
-    { maxWait: 15_000, timeout: 120_000 },
+    // Every query is a trip to the database and back, and the seed makes
+    // about 2,000 of them. Close to the database that takes seconds; from
+    // farther away it can take minutes, so allow five.
+    { maxWait: 15_000, timeout: 300_000 },
   );
 }
 
