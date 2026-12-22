@@ -1100,7 +1100,9 @@ export const milestones: Record<string, MilestoneSeed[]> = {
   ],
 
   // https://en.wikipedia.org/wiki/BepiColombo, and for the arrival at Mercury
-  // https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury
+  // https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury,
+  // and for Mio's separation
+  // https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury
   bepicolombo: [
     {
       date: "2018-10-20",
@@ -1180,13 +1182,12 @@ export const milestones: Record<string, MilestoneSeed[]> = {
         "BepiColombo entered orbit around Mercury. A software glitch ended the insertion burn early, placing the spacecraft in a 75-hour orbit instead of the planned 58-hour orbit. ESA adapted the remaining maneuvers to the new trajectory without the need for additional burns.",
     },
     {
-      date: "2026-12-10",
+      date: "2026-12-09",
       kind: "RELEASE",
       title: "Mio separates",
       description:
-        "JAXA's Mio is due to separate from ESA's MPO, and the two to go to their own orbits around Mercury.",
+        "JAXA's Mio separated from ESA's Mercury Planetary Orbiter approximately 11,640 km above Mercury's surface and began drawing power from its own solar cells. Mio separated directly into its science orbit, while the Mercury Planetary Orbiter is scheduled to lower its orbit and reach its own science orbit in March 2027.",
       spacecraft: "mio",
-      planned: true,
     },
   ],
 
