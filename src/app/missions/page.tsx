@@ -84,7 +84,7 @@ export default async function MissionsPage({ searchParams }: PageProps) {
   }
 
   if (agency) {
-    where.agencies = { some: { abbreviation: agency } };
+    where.agencies = { some: { agency: { abbreviation: agency } } };
   }
 
   if (destination) {
@@ -117,7 +117,9 @@ export default async function MissionsPage({ searchParams }: PageProps) {
       { spacecraft: { some: { name: contains } } },
       {
         agencies: {
-          some: { OR: [{ abbreviation: contains }, { name: contains }] },
+          some: {
+            agency: { OR: [{ abbreviation: contains }, { name: contains }] },
+          },
         },
       },
       { destinations: { some: { name: contains } } },

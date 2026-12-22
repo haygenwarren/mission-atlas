@@ -50,6 +50,14 @@ export type SpacecraftSeed = {
   imageCredit?: string;
 };
 
+// An agency behind a mission: its abbreviation alone for the agency that flew
+// the mission, or with a role for any other, shown in parentheses after its
+// name, e.g. { agency: "ESA", role: "partner" }. They appear in the order
+// listed, so the agency that flew the mission comes first.
+export type MissionAgencySeed =
+  | AgencyAbbreviation
+  | { agency: AgencyAbbreviation; role: string };
+
 // launchDate defaults to the catalogue launch time of the first spacecraft.
 //
 // image is the name of a picture of the spacecraft on Wikimedia Commons, under
@@ -68,7 +76,7 @@ export type MissionSeed = {
   endDeclared?: string;
   description: string;
   sourceUrl?: string;
-  agencies: AgencyAbbreviation[];
+  agencies: MissionAgencySeed[];
   destinations: DestinationSlug[];
   spacecraft: SpacecraftSeed[];
 };
@@ -84,7 +92,7 @@ export const missions: MissionSeed[] = [
       "A joint NASA, European Space Agency (ESA), and Canadian Space Agency (CSA) infrared space telescope operating in orbit around the Sun–Earth L2 Lagrange point. Using its 6.5-meter primary mirror and four scientific instruments, Webb investigates the formation and evolution of the earliest galaxies in the universe, the formation of stars and planetary systems, and the atmospheric composition of exoplanets.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2021-130A",
-    agencies: ["NASA", "ESA", "CSA"],
+    agencies: ["NASA", { agency: "ESA", role: "partner" }, { agency: "CSA", role: "partner" }],
     destinations: ["sun-earth-l2"],
     spacecraft: [
       {
@@ -168,7 +176,7 @@ export const missions: MissionSeed[] = [
       "Space telescope capable of observing the universe in ultraviolet, visible, and infrared light.",
     sourceUrl:
       "https://science.nasa.gov/mission/hubble/overview/hubble-by-the-numbers/",
-    agencies: ["NASA", "ESA"],
+    agencies: ["NASA", { agency: "ESA", role: "partner" }],
     destinations: ["low-earth-orbit"],
     spacecraft: [
       {
@@ -200,7 +208,7 @@ export const missions: MissionSeed[] = [
     description:
       "A joint NASA, ESA, and Italian Space Agency mission that studied Saturn and its moons from orbit for 13 years and delivered the Huygens probe to Titan. Cassini's mission ended with a controlled entry into Saturn's atmosphere.",
     sourceUrl: "https://science.nasa.gov/mission/cassini/",
-    agencies: ["NASA", "ESA", "ASI"],
+    agencies: ["NASA", { agency: "ESA", role: "partner" }, { agency: "ASI", role: "partner" }],
     destinations: ["jupiter", "saturn", "titan"],
     spacecraft: [
       {
@@ -441,7 +449,7 @@ export const missions: MissionSeed[] = [
     description:
       "A JAXA mission that collected samples from the asteroid Ryugu and returned them to Earth in December 2020. The spacecraft is now on an extended mission to other asteroids.",
     sourceUrl: "https://www.hayabusa2.jaxa.jp/en/",
-    agencies: ["JAXA", "DLR", "CNES"],
+    agencies: ["JAXA", { agency: "DLR", role: "partner" }, { agency: "CNES", role: "partner" }],
     destinations: ["ryugu"],
     spacecraft: [
       {
@@ -1084,7 +1092,7 @@ export const missions: MissionSeed[] = [
       "A joint ESA and JAXA mission carrying two orbiters to Mercury via an eight-year cruise that includes flybys of Earth, Venus, and Mercury.",
     sourceUrl:
       "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
-    agencies: ["ESA", "JAXA"],
+    agencies: ["ESA", { agency: "JAXA", role: "partner" }],
     destinations: ["mercury"],
     spacecraft: [
       {
@@ -1963,7 +1971,7 @@ export const missions: MissionSeed[] = [
       "A joint ESA and Roscosmos mission to map trace gases such as methane in the Martian atmosphere. It also carried the Schiaparelli landing demonstrator, which crashed on arrival.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2016-017A",
-    agencies: ["ESA", "Roscosmos"],
+    agencies: ["ESA", { agency: "Roscosmos", role: "partner" }],
     destinations: ["mars"],
     spacecraft: [
       {
@@ -2006,7 +2014,7 @@ export const missions: MissionSeed[] = [
     description:
       "A NASA lander that studied the interior of Mars, detecting more than 1,300 marsquakes and measuring the size of the planet's core.",
     sourceUrl: "https://science.nasa.gov/mission/insight/",
-    agencies: ["NASA", "CNES", "DLR"],
+    agencies: ["NASA", { agency: "CNES", role: "partner" }, { agency: "DLR", role: "partner" }],
     destinations: ["mars"],
     spacecraft: [
       {
@@ -2186,7 +2194,7 @@ export const missions: MissionSeed[] = [
       "The first mission to return samples from an asteroid, returning material from Itokawa in 2010 following a seven-year mission during which the spacecraft experienced reaction wheel failures, propellant leaks, and a loss of communications.",
     sourceUrl:
       "https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html",
-    agencies: ["JAXA"],
+    agencies: ["ISAS"],
     destinations: ["itokawa"],
     spacecraft: [
       {
@@ -2318,7 +2326,7 @@ export const missions: MissionSeed[] = [
     description:
       "NASA's first planetary defense test, in which the spacecraft deliberately impacted Dimorphos, a moon of asteroid Didymos, shortening its orbital period by 32 minutes.",
     sourceUrl: "https://science.nasa.gov/mission/dart/",
-    agencies: ["NASA", "ASI"],
+    agencies: ["NASA", { agency: "ASI", role: "partner" }],
     destinations: ["didymos", "dimorphos"],
     spacecraft: [
       {
@@ -2437,7 +2445,7 @@ export const missions: MissionSeed[] = [
     description:
       "The International Ultraviolet Explorer (IUE), a joint mission operated by NASA, ESA, and the United Kingdom. Designed for a three-year mission, IUE operated for nearly 19 years and was the first space telescope that astronomers could operate in real time.",
     sourceUrl: "https://science.nasa.gov/mission/iue/",
-    agencies: ["NASA", "ESA", "SERC"],
+    agencies: ["NASA", { agency: "ESA", role: "partner" }, { agency: "SERC", role: "partner" }],
     destinations: ["high-earth-orbit"],
     spacecraft: [
       {
@@ -2467,7 +2475,7 @@ export const missions: MissionSeed[] = [
       "The Infrared Astronomical Satellite (IRAS), a joint mission of the United States, the Netherlands, and the United Kingdom, was the first telescope to perform an all-sky infrared survey, cataloging approximately 350,000 sources in ten months.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1983-004A",
-    agencies: ["NASA", "NIVR", "SERC"],
+    agencies: ["NASA", { agency: "NIVR", role: "partner" }, { agency: "SERC", role: "partner" }],
     destinations: ["low-earth-orbit"],
     spacecraft: [
       {
@@ -2544,7 +2552,7 @@ export const missions: MissionSeed[] = [
       "A German-led X-ray observatory developed with the United States and the United Kingdom that conducted the first all-sky X-ray imaging survey and cataloged more than 150,000 sources.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1990-049A",
-    agencies: ["DLR", "NASA", "SERC"],
+    agencies: ["DLR", { agency: "NASA", role: "partner" }, { agency: "SERC", role: "partner" }],
     destinations: ["low-earth-orbit"],
     spacecraft: [
       {
@@ -2787,7 +2795,7 @@ export const missions: MissionSeed[] = [
       "A French-led mission that was the first designed to detect exoplanets via the transit method. CoRoT also studied stellar interiors using asteroseismology.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2006-063A",
-    agencies: ["CNES", "ESA"],
+    agencies: ["CNES", { agency: "ESA", role: "partner" }],
     destinations: ["low-earth-orbit"],
     spacecraft: [
       {
@@ -2972,7 +2980,7 @@ export const missions: MissionSeed[] = [
     description:
       "A JAXA X-ray observatory developed with NASA. Hitomi broke apart five weeks after launch following a software error that caused an uncontrolled rotation, but had already measured the motion of hot gas in the Perseus galaxy cluster.",
     sourceUrl: "https://global.jaxa.jp/projects/sas/astro_h/",
-    agencies: ["JAXA", "NASA"],
+    agencies: ["JAXA", { agency: "NASA", role: "partner" }],
     destinations: ["low-earth-orbit"],
     spacecraft: [
       {
@@ -3024,7 +3032,7 @@ export const missions: MissionSeed[] = [
       "A Russian-German X-ray observatory at the Sun–Earth L2 point, built to survey the whole sky. The German eROSITA telescope was switched to safe mode in February 2022; the Russian ART-XC telescope continues to observe.",
     sourceUrl:
       "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2019-040A",
-    agencies: ["Roscosmos", "DLR"],
+    agencies: ["Roscosmos", { agency: "DLR", role: "partner" }],
     destinations: ["sun-earth-l2"],
     spacecraft: [
       {
@@ -3074,7 +3082,7 @@ export const missions: MissionSeed[] = [
     description:
       "A JAXA and NASA X-ray observatory that measures the energy of X-rays with great precision, revealing the temperature, composition and motion of hot gas around black holes and in galaxy clusters.",
     sourceUrl: "https://global.jaxa.jp/projects/sas/xrism/",
-    agencies: ["JAXA", "NASA"],
+    agencies: ["JAXA", { agency: "NASA", role: "partner" }],
     destinations: ["low-earth-orbit"],
     spacecraft: [
       {

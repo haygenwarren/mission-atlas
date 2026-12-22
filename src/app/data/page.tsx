@@ -25,8 +25,8 @@ export default async function DataPage() {
       discipline: true,
       launchDate: true,
       agencies: {
-        select: { abbreviation: true, name: true },
-        orderBy: { id: "asc" },
+        select: { agency: { select: { abbreviation: true, name: true } } },
+        orderBy: { position: "asc" },
       },
       destinations: {
         select: { slug: true, name: true, kind: true },

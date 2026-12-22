@@ -24,6 +24,13 @@ export const agencies = [
     name: "Japan Aerospace Exploration Agency",
     country: "Japan",
   },
+  // Japan's space science institute until it merged into JAXA in October
+  // 2003, as the USSR is listed apart from Roscosmos.
+  {
+    abbreviation: "ISAS",
+    name: "Institute of Space and Astronautical Science",
+    country: "Japan",
+  },
   {
     abbreviation: "DLR",
     name: "German Aerospace Center",

@@ -70,15 +70,15 @@ enum DatePrecision {
 }
 
 model Mission {
-  id                   Int           @id @default(autoincrement())
+  id                   Int             @id @default(autoincrement())
   name                 String
-  slug                 String        @unique
+  slug                 String          @unique
   discipline           Discipline
   status               Status
   launchDate           DateTime
   lastContact          DateTime?
-  lastContactTimeKnown Boolean       @default(false)
-  endDeclared          DateTime?     @db.Date
+  lastContactTimeKnown Boolean         @default(false)
+  endDeclared          DateTime?       @db.Date
   description          String
   // A picture of the spacecraft, credited as its licence asks.
   imageUrl             String?
@@ -89,12 +89,15 @@ model Mission {
   imageLicenseUrl      String?
   imageSourceUrl       String?
   sourceUrl            String?
-  agencies             Agency[]
+  agencies             MissionAgency[]
+  // The old hidden link table, kept for one release so the version still
+  // live keeps working while the next one builds. Remove it in a follow-up.
+  legacyAgencies       Agency[]        @relation("AgencyToMission")
   destinations         Destination[]
   spacecraft           Spacecraft[]
   milestones           Milestone[]
-  createdAt            DateTime      @default(now())
-  updatedAt            DateTime      @updatedAt
+  createdAt            DateTime        @default(now())
+  updatedAt            DateTime        @updatedAt
 }
 
 model Spacecraft {
@@ -165,11 +168,29 @@ model Builder {
 }
 
 model Agency {
-  id           Int       @id @default(autoincrement())
-  name         String    @unique
-  abbreviation String    @unique
-  country      String?
-  missions     Mission[]
+  id             Int             @id @default(autoincrement())
+  name           String          @unique
+  abbreviation   String          @unique
+  country        String?
+  missions       MissionAgency[]
+  legacyMissions Mission[]       @relation("AgencyToMission")
+}
+
+// An agency's part in a mission. The agency that flew the mission has no
+// role; any other agency gets one, shown in parentheses after its name:
+// "NASA (CLPS customer)", "ESA (partner)".
+model MissionAgency {
+  mission   Mission @relation(fields: [missionId], references: [id], onDelete: Cascade)
+  missionId Int
+  agency    Agency  @relation(fields: [agencyId], references: [id], onDelete: Cascade)
+  agencyId  Int
+  role      String?
+  // Where the agency appears in the mission's list, from 0, as the data file
+  // lists them: the agency that flew it first.
+  position  Int
+
+  @@id([missionId, agencyId])
+  @@index([agencyId])
 }
 
 model Destination {
