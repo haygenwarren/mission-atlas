@@ -46,10 +46,11 @@ export const destinationKindLabels: Record<DestinationKind, string> = {
   INTERSTELLAR_SPACE: "Beyond the Solar System",
 };
 
-// Ordered by id so a mission's agencies and destinations always list in the
-// same order.
+// A mission's agencies in the order its data lists them, the agency that flew
+// it first, each with its role; its destinations by id, so they always list
+// in the same order.
 export const missionLinks = {
-  agencies: { orderBy: { id: "asc" } },
+  agencies: { include: { agency: true }, orderBy: { position: "asc" } },
   destinations: { orderBy: { id: "asc" } },
 } satisfies Prisma.MissionInclude;
 
@@ -62,7 +63,10 @@ export const missionTileSelect = {
   launchDate: true,
   description: true,
   imageUrl: true,
-  agencies: { select: { abbreviation: true }, orderBy: { id: "asc" } },
+  agencies: {
+    select: { agency: { select: { abbreviation: true } } },
+    orderBy: { position: "asc" },
+  },
   destinations: { select: { name: true }, orderBy: { id: "asc" } },
 } satisfies Prisma.MissionSelect;
 
@@ -70,8 +74,10 @@ export type MissionTileData = Prisma.MissionGetPayload<{
   select: typeof missionTileSelect;
 }>;
 
-export function agencyList(mission: { agencies: { abbreviation: string }[] }) {
-  return mission.agencies.map((agency) => agency.abbreviation).join("/");
+export function agencyList(mission: {
+  agencies: { agency: { abbreviation: string } }[];
+}) {
+  return mission.agencies.map(({ agency }) => agency.abbreviation).join("/");
 }
 
 export function destinationList(mission: {

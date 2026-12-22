@@ -25,7 +25,7 @@ type Props = {
     imageLicense: string | null;
     imageLicenseUrl: string | null;
     imageSourceUrl: string | null;
-    agencies: { abbreviation: string }[];
+    agencies: { agency: { abbreviation: string } }[];
     destinations: { name: string }[];
   };
 };

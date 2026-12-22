@@ -7,7 +7,11 @@ import { catalogue } from "./data/catalogue";
 import { destinations } from "./data/destinations";
 import { images } from "./data/images";
 import { milestones, type MilestoneSeed } from "./data/milestones";
-import { missions, type SpacecraftSeed } from "./data/missions";
+import {
+  missions,
+  type MissionSeed,
+  type SpacecraftSeed,
+} from "./data/missions";
 
 const adapter = new PrismaPg({
   connectionString: process.env.DATABASE_URL!,
@@ -16,6 +20,48 @@ const adapter = new PrismaPg({
 const prisma = new PrismaClient({ adapter });
 
 const builderCodes = new Set<string>(builders.map(({ code }) => code));
+
+// The roles in use, so a misspelling ("Partner", "CLPS Customer") is caught.
+// A new kind of role is added here first.
+const agencyRoles = new Set(["partner", "CLPS customer"]);
+
+// A mission's agencies as { abbreviation, role }, checked: the agency that
+// flew the mission comes first and has no role, every other has a known
+// role, and none is listed twice.
+function agencyLinksOf(mission: MissionSeed) {
+  const links = mission.agencies.map((entry) =>
+    typeof entry === "string"
+      ? { abbreviation: entry, role: null }
+      : { abbreviation: entry.agency, role: entry.role },
+  );
+
+  if (links.length === 0) {
+    throw new Error(`${mission.slug}: no agencies.`);
+  }
+
+  if (links[0].role !== null) {
+    throw new Error(
+      `${mission.slug}: ${links[0].abbreviation} is listed first, so it flew the mission and takes no role.`,
+    );
+  }
+
+  const seen = new Set<string>();
+
+  for (const { abbreviation, role } of links) {
+    if (seen.has(abbreviation)) {
+      throw new Error(`${mission.slug}: ${abbreviation} is listed twice.`);
+    }
+    seen.add(abbreviation);
+
+    if (role !== null && !agencyRoles.has(role)) {
+      throw new Error(
+        `${mission.slug}: "${role}" is not a known role for ${abbreviation}. Known roles: ${[...agencyRoles].join(", ")}.`,
+      );
+    }
+  }
+
+  return links;
+}
 
 function catalogueRecord(craft: SpacecraftSeed) {
   if (!craft.catalogueId) return undefined;
@@ -100,12 +146,15 @@ function craftBuilders(craft: SpacecraftSeed) {
 async function main() {
   await prisma.$transaction(
     async (tx) => {
+      const agencyIds = new Map<string, number>();
+
       for (const agency of agencies) {
-        await tx.agency.upsert({
+        const saved = await tx.agency.upsert({
           where: { abbreviation: agency.abbreviation },
           update: agency,
           create: agency,
         });
+        agencyIds.set(saved.abbreviation, saved.id);
       }
 
       const destinationIds = new Map<string, number>();
@@ -113,6 +162,14 @@ async function main() {
       // Each mission's launch day (UTC), to check its milestones against.
       const launchDays = new Map<string, string>();
       const craftIds = new Map<string, { id: number; mission: string }>();
+      // Every mission's agencies, in the order listed, written in one go
+      // after the missions.
+      const missionAgencyRows: {
+        missionId: number;
+        agencyId: number;
+        role: string | null;
+        position: number;
+      }[] = [];
 
       for (const destination of destinations) {
         const saved = await tx.destination.upsert({
@@ -168,7 +225,9 @@ async function main() {
           imageSourceUrl: image?.source ?? null,
           sourceUrl: mission.sourceUrl ?? null,
         };
-        const agencyLinks = mission.agencies.map((abbreviation) => ({
+        const agencyLinks = agencyLinksOf(mission);
+        // For the old hidden link table, kept for one release.
+        const legacyAgencyLinks = agencyLinks.map(({ abbreviation }) => ({
           abbreviation,
         }));
         const destinationLinks = mission.destinations.map((slug) => ({ slug }));
@@ -177,15 +236,24 @@ async function main() {
           where: { slug: mission.slug },
           update: {
             ...fields,
-            agencies: { set: agencyLinks },
+            legacyAgencies: { set: legacyAgencyLinks },
             destinations: { set: destinationLinks },
           },
           create: {
             ...fields,
-            agencies: { connect: agencyLinks },
+            legacyAgencies: { connect: legacyAgencyLinks },
             destinations: { connect: destinationLinks },
           },
         });
+
+        missionAgencyRows.push(
+          ...agencyLinks.map(({ abbreviation, role }, position) => ({
+            missionId: saved.id,
+            agencyId: agencyIds.get(abbreviation)!,
+            role,
+            position,
+          })),
+        );
 
         missionIds.set(mission.slug, saved.id);
         launchDays.set(
@@ -249,6 +317,11 @@ async function main() {
           });
         }
       }
+
+      // Each mission's agencies are replaced whole: two queries in all,
+      // instead of two for every mission.
+      await tx.missionAgency.deleteMany();
+      await tx.missionAgency.createMany({ data: missionAgencyRows });
 
       // Milestones have nothing to match them by, so they are replaced
       // wholesale.
@@ -339,7 +412,10 @@ async function main() {
         `Seeded ${missions.length} missions, ${craftSlugs.length} spacecraft, ${milestoneRows.length} milestones, ${agencies.length} agencies, ${destinations.length} destinations, ${builders.length} builders.`,
       );
     },
-    { maxWait: 15_000, timeout: 120_000 },
+    // Every query is a trip to the database and back, and the seed makes
+    // about 2,000 of them. Close to the database that takes seconds; from
+    // farther away it can take minutes, so allow five.
+    { maxWait: 15_000, timeout: 300_000 },
   );
 }
 

@@ -198,7 +198,7 @@ export default async function MissionDetailPage({ params }: PageProps) {
             </div>
 
             <p className="mt-3 text-picture-text">
-              {mission.agencies.map((agency, i) => (
+              {mission.agencies.map(({ agency, role }, i) => (
                 <Fragment key={agency.id}>
                   {i > 0 && <span className="opacity-60"> · </span>}
                   <Link
@@ -208,6 +208,7 @@ export default async function MissionDetailPage({ params }: PageProps) {
                   >
                     {agency.abbreviation}
                   </Link>
+                  {role && ` (${role})`}
                 </Fragment>
               ))}
             </p>

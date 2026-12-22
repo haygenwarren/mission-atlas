@@ -26,12 +26,12 @@ export type Group = (typeof GROUPS)[number]["key"];
 export const STATUSES: Status[] = ["ACTIVE", "COMPLETED", "FAILED"];
 
 // The agencies the charts colour on their own when colouring by agency. A
-// mission run by several is coloured by the first it lists.
+// mission run by several is coloured by the one that flew it, listed first.
 export const AGENCY_GROUPS = [
   { key: "nasa", label: "NASA", agencies: ["NASA"] },
   { key: "esa", label: "ESA", agencies: ["ESA"] },
   { key: "russia", label: "USSR and Russia", agencies: ["USSR", "Roscosmos"] },
-  { key: "jaxa", label: "JAXA", agencies: ["JAXA"] },
+  { key: "jaxa", label: "ISAS and JAXA", agencies: ["ISAS", "JAXA"] },
   { key: "cnsa", label: "CNSA", agencies: ["CNSA"] },
   { key: "isro", label: "ISRO", agencies: ["ISRO"] },
   { key: "others", label: "Others", agencies: [] },
@@ -59,7 +59,7 @@ type MissionRow = {
   status: Status;
   discipline: Discipline;
   launchDate: Date;
-  agencies: { abbreviation: string; name: string }[];
+  agencies: { agency: { abbreviation: string; name: string } }[];
   destinations: { slug: string; name: string; kind: DestinationKind }[];
   spacecraft: { launchMassKg: number | null }[];
 };
@@ -99,7 +99,7 @@ export function missionFacts(row: MissionRow): MissionFacts {
     group: groupOf(row),
     launchDate: row.launchDate.toISOString(),
     launchYear: row.launchDate.getUTCFullYear(),
-    agencies: row.agencies,
+    agencies: row.agencies.map(({ agency }) => agency),
     destinations: row.destinations,
     massKg:
       masses.length > 0 ? masses.reduce((sum, mass) => sum + mass, 0) : null,

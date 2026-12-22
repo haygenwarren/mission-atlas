@@ -163,7 +163,7 @@ export default async function Image({
   }
 
   const facts = [
-    mission.agencies.map(({ abbreviation }) => abbreviation).join(" · "),
+    mission.agencies.map(({ agency }) => agency.abbreviation).join(" · "),
     `Launched ${mission.launchDate.getUTCFullYear()}`,
     places(mission.destinations.map(({ name }) => name)),
   ].filter(Boolean);

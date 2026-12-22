@@ -28,8 +28,10 @@ export async function getMapData() {
             imageLicenseUrl: true,
             imageSourceUrl: true,
             agencies: {
-              select: { abbreviation: true, name: true },
-              orderBy: { abbreviation: "asc" },
+              select: {
+                agency: { select: { abbreviation: true, name: true } },
+              },
+              orderBy: { position: "asc" },
             },
           },
         },
@@ -48,7 +50,10 @@ export async function getMapData() {
     horizonsId: row.horizonsId,
     location: row.location.slug as MapCraft["location"],
     lastContact: row.lastContact?.toISOString() ?? null,
-    mission: row.mission,
+    mission: {
+      ...row.mission,
+      agencies: row.mission.agencies.map(({ agency }) => agency),
+    },
   }));
 
   const names = {
