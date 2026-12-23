@@ -40,6 +40,10 @@ export const builders = [
   { code: "IMICAS", name: "Innovation Academy for Microsatellites (CAS)" },
   { code: "MMST", name: "Matra Marconi Space" },
   { code: "OATKD", name: "Orbital ATK" },
+  { code: "INTMA", name: "Intuitive Machines" },
+  { code: "ISASM", name: "Institute of Space and Astronautical Science (ISAS)" },
+  { code: "OHB", name: "OHB System" },
+  { code: "AVIO", name: "Avio" },
 ] as const;
 
 export type BuilderCode = (typeof builders)[number]["code"];
