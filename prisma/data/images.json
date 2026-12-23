@@ -749,6 +749,16 @@
     "licenseUrl": null,
     "source": "https://commons.wikimedia.org/wiki/File:Artist%27s_illustration_of_NASA%27s_Double_Asteroid_Redirection_Test_Mission.jpg"
   },
+  "hera": {
+    "file": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2019/08/hera_scans_dart_s_impact_crater/19660351-7-eng-GB/Hera_scans_DART_s_impact_crater.png?dl",
+    "url": "/images/missions/hera.97f2a073.webp",
+    "width": 1200,
+    "height": 675,
+    "author": "ESA – Science Office",
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2019/08/Hera_scans_DART_s_impact_crater"
+  },
   "lucy": {
     "file": "Lucy-PatroclusMenoetius-art.png",
     "url": "/images/missions/lucy.301909e3.webp",

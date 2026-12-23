@@ -1,18 +1,22 @@
 import Image from "next/image";
+import { pictureSource } from "@/lib/missions";
 
 // A mission's picture filling a frame of the given shape, cropped to fit.
 // `first` marks a picture at the top of the page, fetched straight away
-// rather than when scrolled near.
+// rather than when scrolled near. `credit` is printed in a corner of the
+// picture, for one whose licence asks for the credit with every use.
 export default function MissionImage({
   src,
   sizes,
   className = "",
   first = false,
+  credit,
 }: {
   src: string;
   sizes: string;
   className?: string;
   first?: boolean;
+  credit?: string;
 }) {
   return (
     <div className={`relative overflow-hidden bg-picture ${className}`}>
@@ -25,6 +29,11 @@ export default function MissionImage({
         fetchPriority={first ? "high" : undefined}
         className="object-cover"
       />
+      {credit && (
+        <span className="absolute right-1.5 bottom-1.5 rounded bg-black/60 px-1.5 py-0.5 text-[10px] leading-tight text-white">
+          {credit}
+        </span>
+      )}
     </div>
   );
 }
@@ -60,7 +69,7 @@ export function ImageCredit({
       )}{" "}
       ·{" "}
       <a href={imageSourceUrl} className="hover:underline">
-        Wikimedia Commons
+        {pictureSource(imageSourceUrl)}
       </a>
     </p>
   );

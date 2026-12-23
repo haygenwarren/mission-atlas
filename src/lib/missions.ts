@@ -13,6 +13,35 @@ export const statusLabels: Record<Status, string> = {
   FAILED: "Failed",
 };
 
+// Where pictures come from, as their credit line names them.
+const pictureSources: Record<string, string> = {
+  "commons.wikimedia.org": "Wikimedia Commons",
+  "www.esa.int": "ESA",
+};
+
+export function pictureSource(url: string) {
+  const host = new URL(url).hostname;
+
+  return pictureSources[host] ?? host;
+}
+
+// The credit to print on a picture shown without a credit line beside it,
+// such as on a tile or a link preview. Commons pictures are free to reuse and
+// credited on the mission's page; a picture from elsewhere is under a licence
+// that asks for the credit with every use, so it carries it.
+export function creditOnPicture(mission: {
+  imageCredit: string | null;
+  imageSourceUrl: string | null;
+}) {
+  const { imageCredit, imageSourceUrl } = mission;
+
+  if (!imageCredit || !imageSourceUrl) return undefined;
+
+  return pictureSource(imageSourceUrl) === "Wikimedia Commons"
+    ? undefined
+    : `© ${imageCredit}`;
+}
+
 export const disciplineLabels: Record<Discipline, string> = {
   PLANETARY_SCIENCE: "Planetary science",
   ASTROPHYSICS: "Astrophysics",
@@ -63,6 +92,8 @@ export const missionTileSelect = {
   launchDate: true,
   description: true,
   imageUrl: true,
+  imageCredit: true,
+  imageSourceUrl: true,
   agencies: {
     select: { agency: { select: { abbreviation: true } } },
     orderBy: { position: "asc" },

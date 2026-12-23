@@ -58,17 +58,35 @@ export type MissionAgencySeed =
   | AgencyAbbreviation
   | { agency: AgencyAbbreviation; role: string };
 
+// A picture from outside Wikimedia Commons, for a mission Commons has nothing
+// usable for. Mission Atlas is non-commercial and educational, so a licence
+// for that use, such as the ESA Standard Licence, is allowed here. Its
+// credit and licence are entered by hand, and since such licences ask for the
+// credit with every use, the site shows it on the picture wherever no credit
+// line sits beside it.
+export type ImageElsewhere = {
+  // The file to download.
+  url: string;
+  // The page it is published on.
+  page: string;
+  credit: string;
+  license: string;
+  licenseUrl: string;
+};
+
 // launchDate defaults to the catalogue launch time of the first spacecraft.
 //
 // image is the name of a picture of the spacecraft on Wikimedia Commons, under
 // a licence that lets anyone reuse it. `npm run import:images` downloads it
 // and records its credit, taken from Commons unless imageCredit says who to
-// credit instead (for when Commons gives no author, or not plainly).
+// credit instead (for when Commons gives no author, or not plainly). A
+// mission with no usable picture on Commons can set imageElsewhere instead.
 export type MissionSeed = {
   slug: string;
   name: string;
   image?: string;
   imageCredit?: string;
+  imageElsewhere?: ImageElsewhere;
   discipline: Discipline;
   status: Status;
   launchDate?: string;
@@ -2591,6 +2609,16 @@ export const missions: MissionSeed[] = [
   {
     slug: "hera",
     name: "Hera",
+    // Commons has only a labeled diagram and a render with Hera as a speck.
+    // This render shows an earlier version of the design.
+    imageElsewhere: {
+      url: "https://media.esa.int/legacy/web/images/esa_multimedia/images/2019/08/hera_scans_dart_s_impact_crater/19660351-7-eng-GB/Hera_scans_DART_s_impact_crater.png?dl",
+      page: "https://www.esa.int/ESA_Multimedia/Images/2019/08/Hera_scans_DART_s_impact_crater",
+      credit: "ESA – Science Office",
+      license: "ESA Standard Licence",
+      licenseUrl:
+        "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
+    },
     discipline: "PLANETARY_SCIENCE",
     status: "ACTIVE",
     description:
