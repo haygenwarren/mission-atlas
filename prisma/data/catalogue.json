@@ -1,6 +1,6 @@
 {
   "source": "GCAT (J. McDowell, planet4589.org/space/gcat)",
-  "fetched": "2026-10-12",
+  "fetched": "2026-12-23",
   "objects": {
     "A01885": {
       "name": "Lunokhod-1",
@@ -238,6 +238,19 @@
         "ISAC"
       ]
     },
+    "A11201": {
+      "name": "Chang'e-6 Zhuolu Qi",
+      "designator": null,
+      "launchDate": "2024-05-03T09:27:29Z",
+      "launchMassKg": 3700,
+      "dryMassKg": 1000,
+      "lengthM": 2.2,
+      "diameterM": 1.7,
+      "spanM": null,
+      "builders": [
+        "CAST"
+      ]
+    },
     "S00021": {
       "name": "AMS Luna-3",
       "designator": "1959 THE 1",
@@ -472,6 +485,19 @@
         "JPL"
       ]
     },
+    "S08199": {
+      "name": "Viking Orbiter 2",
+      "designator": "1975-083A",
+      "launchDate": "1975-09-09T18:39:00Z",
+      "launchMassKg": 2328,
+      "dryMassKg": 883,
+      "lengthM": 3.3,
+      "diameterM": 2,
+      "spanM": 9.8,
+      "builders": [
+        "JPL"
+      ]
+    },
     "S08411": {
       "name": "SA Veneri-9",
       "designator": "1975-050D",
@@ -489,6 +515,19 @@
       "name": "Viking Lander 1",
       "designator": "1975-075C",
       "launchDate": "1975-08-20T21:22:00Z",
+      "launchMassKg": 685,
+      "dryMassKg": 590,
+      "lengthM": 1,
+      "diameterM": 2.8,
+      "spanM": 2.8,
+      "builders": [
+        "MMD"
+      ]
+    },
+    "S09408": {
+      "name": "Viking Lander 2",
+      "designator": "1975-083C",
+      "launchDate": "1975-09-09T18:39:00Z",
       "launchMassKg": 685,
       "dryMassKg": 590,
       "lengthM": 1,
@@ -537,6 +576,32 @@
         "GSFC"
       ]
     },
+    "S11101": {
+      "name": "Einstein Observatory",
+      "designator": "1978-103A",
+      "launchDate": "1978-11-13T05:24:00Z",
+      "launchMassKg": 3130,
+      "dryMassKg": 3130,
+      "lengthM": 5.8,
+      "diameterM": 2.4,
+      "spanM": null,
+      "builders": [
+        "TRW"
+      ]
+    },
+    "S12927": {
+      "name": "Venera-13",
+      "designator": "1981-106A",
+      "launchDate": "1981-10-30T06:04:22Z",
+      "launchMassKg": 2718,
+      "dryMassKg": null,
+      "lengthM": null,
+      "diameterM": null,
+      "spanM": null,
+      "builders": [
+        "NPOL"
+      ]
+    },
     "S13777": {
       "name": "IRAS",
       "designator": "1983-004A",
@@ -556,6 +621,19 @@
       "designator": "1984-125A",
       "launchDate": "1984-12-15T09:16:24Z",
       "launchMassKg": 3203,
+      "dryMassKg": null,
+      "lengthM": null,
+      "diameterM": null,
+      "spanM": null,
+      "builders": [
+        "NPOL"
+      ]
+    },
+    "S15599": {
+      "name": "SA Veneri-13",
+      "designator": "1981-106D",
+      "launchDate": "1981-10-30T06:04:22Z",
+      "launchMassKg": null,
       "dryMassKg": null,
       "lengthM": null,
       "diameterM": null,
@@ -601,6 +679,19 @@
       "spanM": 2.9,
       "builders": [
         "BAES"
+      ]
+    },
+    "S15967": {
+      "name": "Suisei",
+      "designator": "1985-073A",
+      "launchDate": "1985-08-18T23:33:00Z",
+      "launchMassKg": 135,
+      "dryMassKg": 125,
+      "lengthM": 0.7,
+      "diameterM": 1.4,
+      "spanM": 1.7,
+      "builders": [
+        "ISASM"
       ]
     },
     "S19969": {
@@ -757,6 +848,19 @@
       "spanM": null,
       "builders": [
         "JPL"
+      ]
+    },
+    "S25131": {
+      "name": "Lunar Prospector",
+      "designator": "1998-001A",
+      "launchDate": "1998-01-07T02:28:44Z",
+      "launchMassKg": 296,
+      "dryMassKg": 158,
+      "lengthM": 1.2,
+      "diameterM": 1.4,
+      "spanM": null,
+      "builders": [
+        "LMMS"
       ]
     },
     "S25571": {
@@ -1258,6 +1362,19 @@
         "ISAC"
       ]
     },
+    "S39378": {
+      "name": "MAVEN",
+      "designator": "2013-063A",
+      "launchDate": "2013-11-18T18:28:00Z",
+      "launchMassKg": 2454,
+      "dryMassKg": 809,
+      "lengthM": 2.3,
+      "diameterM": 2,
+      "spanM": 11.4,
+      "builders": [
+        "LMSSD"
+      ]
+    },
     "S39458": {
       "name": "Chang'e-3",
       "designator": "2013-070A",
@@ -1612,6 +1729,46 @@
       "spanM": null,
       "builders": [
         "CAST"
+      ]
+    },
+    "S58963": {
+      "name": "IM-1 Odysseus",
+      "designator": "2024-030A",
+      "launchDate": "2024-02-15T06:05:37Z",
+      "launchMassKg": 1908,
+      "dryMassKg": 624,
+      "lengthM": 4.3,
+      "diameterM": 1.6,
+      "spanM": 4.6,
+      "builders": [
+        "INTMA"
+      ]
+    },
+    "S59627": {
+      "name": "Chang'e-6 Guidao Qi",
+      "designator": "2024-083A",
+      "launchDate": "2024-05-03T09:27:29Z",
+      "launchMassKg": 3406,
+      "dryMassKg": 950,
+      "lengthM": 2,
+      "diameterM": 4,
+      "spanM": null,
+      "builders": [
+        "SAST"
+      ]
+    },
+    "S61449": {
+      "name": "HERA",
+      "designator": "2024-180A",
+      "launchDate": "2024-10-07T14:52:00Z",
+      "launchMassKg": 1081,
+      "dryMassKg": 696,
+      "lengthM": 2.2,
+      "diameterM": 2.2,
+      "spanM": 11.5,
+      "builders": [
+        "OHB",
+        "AVIO"
       ]
     },
     "S61507": {

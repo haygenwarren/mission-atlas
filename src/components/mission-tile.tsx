@@ -4,12 +4,15 @@ import MissionImage from "@/components/mission-image";
 import StatusBadge from "@/components/status-badge";
 import {
   agencyList,
+  creditOnPicture,
   destinationList,
   type MissionTileData,
 } from "@/lib/missions";
 
-// The picture's credit is on the mission page the tile links to. `first`
-// marks a tile in the archive's first row, whose picture loads at once.
+// The picture's credit is on the mission page the tile links to, except for
+// a picture whose licence asks for it with every use, which carries it.
+// `first` marks a tile in the archive's first row, whose picture loads at
+// once.
 export default function MissionTile({
   mission,
   first = false,
@@ -28,6 +31,7 @@ export default function MissionTile({
           sizes="(min-width: 1024px) 320px, (min-width: 640px) 50vw, 100vw"
           className="aspect-[3/2]"
           first={first}
+          credit={creditOnPicture(mission)}
         />
       ) : (
         <div className="flex aspect-[3/2] items-center justify-center bg-picture">

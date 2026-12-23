@@ -62,6 +62,11 @@ export const agencies = [
     country: "Israel",
   },
   {
+    abbreviation: "Intuitive Machines",
+    name: "Intuitive Machines",
+    country: "United States",
+  },
+  {
     abbreviation: "Roscosmos",
     name: "Roscosmos",
     country: "Russia",

@@ -198,11 +198,13 @@ async function main() {
           throw new Error(`${mission.slug}: no launch date.`);
         }
 
-        const image = mission.image ? images[mission.slug] : undefined;
+        // The picture from Commons, or from elsewhere when Commons has none.
+        const wanted = mission.image ?? mission.imageElsewhere?.url;
+        const image = wanted ? images[mission.slug] : undefined;
 
-        if (mission.image && image?.file !== mission.image) {
+        if (wanted && image?.file !== wanted) {
           throw new Error(
-            `${mission.slug}: ${mission.image} is not in images.json. Run "npm run import:images".`,
+            `${mission.slug}: ${wanted} is not in images.json. Run "npm run import:images".`,
           );
         }
 

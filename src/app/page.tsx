@@ -214,6 +214,13 @@ export default async function Home() {
                   className={linkClasses}
                 >
                   Wikimedia Commons
+                </a>{" "}
+                and{" "}
+                <a
+                  href="https://www.esa.int/news-media/multimedia/images"
+                  className={linkClasses}
+                >
+                  ESA
                 </a>
                 .
               </p>

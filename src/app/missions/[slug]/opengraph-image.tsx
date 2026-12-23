@@ -2,13 +2,19 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
-import { disciplineLabels, missionLinks, statusLabels } from "@/lib/missions";
+import {
+  creditOnPicture,
+  disciplineLabels,
+  missionLinks,
+  statusLabels,
+} from "@/lib/missions";
 import { prisma } from "@/lib/prisma";
 
 // The picture shown when a mission page is shared: the mission's picture
 // with its name, status, agencies, launch year and destinations at its foot,
-// laid out like the banner on its page. Built once per mission at deploy,
-// since the missions only change then.
+// laid out like the banner on its page. A picture whose licence asks for its
+// credit with every use carries it in the corner. Built once per mission at
+// deploy, since the missions only change then.
 
 const size = { width: 1200, height: 630 };
 
@@ -46,6 +52,8 @@ const getMission = (slug: string) =>
       discipline: true,
       launchDate: true,
       imageUrl: true,
+      imageCredit: true,
+      imageSourceUrl: true,
       ...missionLinks,
     },
   });
@@ -169,6 +177,7 @@ export default async function Image({
   ].filter(Boolean);
   const factsLength = facts.join("").length;
   const photo = mission.imageUrl ? await picture(mission.imageUrl) : null;
+  const credit = photo ? creditOnPicture(mission) : undefined;
   // Long names drop a size so they fit on one or two lines.
   const nameSize =
     mission.name.length <= 18 ? 76 : mission.name.length <= 26 ? 62 : 52;
@@ -285,6 +294,21 @@ export default async function Image({
             ))}
           </div>
         </div>
+
+        {credit && (
+          <div
+            style={{
+              position: "absolute",
+              right: 24,
+              bottom: 16,
+              fontSize: 15,
+              color: colours.foreground,
+              opacity: 0.7,
+            }}
+          >
+            {credit}
+          </div>
+        )}
       </div>
     ),
     { ...size, fonts },

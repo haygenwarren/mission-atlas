@@ -3383,4 +3383,340 @@ export const milestones: Record<string, MilestoneSeed[]> = {
         "Gaia concluded science observations in January 2025 and was deactivated in March. The mission's final catalog is expected around the end of 2030.",
     },
   ],
+
+  // https://en.wikipedia.org/wiki/Lunar_Prospector, and for the impact time
+  // https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-001A
+  "lunar-prospector": [
+    {
+      date: "1998-01-07",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Lunar Prospector launched on an Athena II rocket from Cape Canaveral, reaching the Moon after a 105-hour cruise.",
+    },
+    {
+      date: "1998-01-11",
+      kind: "ARRIVAL",
+      title: "Enters orbit around the Moon",
+      description:
+        "Lunar Prospector entered an 11.6-hour capture orbit. By January 16, the spacecraft had lowered itself into a 100 km polar mapping orbit with a period of 118 minutes.",
+    },
+    {
+      date: "1999-07-31",
+      kind: "END",
+      title: "Crashes into the Moon on purpose",
+      description:
+        "At the end of its extended mission, Lunar Prospector was steered into Shoemaker crater near the south pole to test whether the impact would release water vapor. Telescopes on Earth detected no plume. The spacecraft carried a portion of the ashes of planetary scientist Eugene Shoemaker.",
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/IM-1, and for the day it entered lunar
+  // orbit https://www.space.com/intuitive-machines-odysseus-moon-lander-lunar-orbit
+  "im-1": [
+    {
+      date: "2024-02-15",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Odysseus launched on a SpaceX Falcon 9 rocket from Kennedy Space Center.",
+    },
+    {
+      date: "2024-02-21",
+      kind: "ARRIVAL",
+      title: "Enters orbit around the Moon",
+      description:
+        "A 408-second burn of its methane-fueled engine placed Odysseus in an orbit approximately 92 km above the lunar surface.",
+    },
+    {
+      date: "2024-02-22",
+      kind: "LANDING",
+      title: "Lands near Malapert A crater",
+      description:
+        "Odysseus touched down approximately 300 km from the lunar south pole, navigating with NASA's Navigation Doppler Lidar after its own laser rangefinders could not be used. The lander broke a leg on touchdown and came to rest tilted approximately 30°.",
+    },
+    {
+      date: "2024-02-29",
+      kind: "END",
+      title: "Last contact",
+      description:
+        "After approximately one week on the surface, Odysseus fell silent as the lunar night began, and it did not wake up after sunrise.",
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/Chang%27e_6, and for the orbiter at L2
+  // https://spacenews.com/change-6-orbiter-turns-up-at-sun-earth-lagrange-point-after-moon-sampling-mission/
+  "change-6": [
+    {
+      date: "2024-05-03",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Chang'e 6 launched on a Long March 5 rocket from the Wenchang Space Launch Site.",
+    },
+    {
+      date: "2024-05-08",
+      kind: "ARRIVAL",
+      title: "Enters orbit around the Moon",
+      description:
+        "Chang'e 6 entered orbit around the Moon with its lander still attached to the orbiter.",
+    },
+    {
+      date: "2024-06-01",
+      kind: "LANDING",
+      title: "Lands in the Apollo basin",
+      description:
+        "The lander touched down in the Apollo basin, within the South Pole–Aitken basin on the far side of the Moon. Because the far side never faces Earth, the lander communicated through the Queqiao-2 relay satellite.",
+      spacecraft: "change-6-lander",
+    },
+    {
+      date: "2024-06-03",
+      kind: "LAUNCH",
+      title: "Samples launched from the Moon",
+      description:
+        "The lander's ascent vehicle lifted off carrying 1,935.3 g of material collected with its scoop and drill. On June 6, the ascent vehicle docked with the orbiter and transferred the samples to the return capsule.",
+    },
+    {
+      date: "2024-06-25",
+      kind: "SAMPLE_RETURN",
+      title: "Return capsule lands in Inner Mongolia",
+      description:
+        "The return capsule landed at Siziwang Banner, delivering the first samples ever collected from the far side of the Moon.",
+    },
+    {
+      date: "2024-09-09",
+      kind: "ARRIVAL",
+      title: "Orbiter reaches Sun–Earth L2",
+      description:
+        "After releasing the return capsule, the orbiter continued on to the Sun–Earth L2 Lagrange point, where amateur radio trackers detected it.",
+      spacecraft: "change-6-orbiter",
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/Venera_13
+  "venera-13": [
+    {
+      date: "1981-10-30",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Venera 13 launched on a Proton-K rocket from Baikonur.",
+    },
+    {
+      date: "1982-03-01",
+      kind: "LANDING",
+      title: "Lander touches down east of Phoebe Regio",
+      description:
+        "The lander touched down at a temperature of 457 °C and a pressure of 9.0 MPa, approximately 89 times that at sea level on Earth. Designed to operate for 32 minutes, it transmitted for at least 127, returning the first color images and sound recordings from the surface of Venus.",
+      spacecraft: "venera-13-lander",
+    },
+    {
+      date: "1982-03-01",
+      kind: "FLYBY",
+      title: "Venus flyby",
+      description:
+        "The flyby bus passed approximately 36,000 km from Venus, relaying the lander's images and measurements to Earth.",
+      spacecraft: "venera-13-bus",
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/Viking_2, and for the end dates
+  // https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-083A
+  // and https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-083C
+  "viking-2": [
+    {
+      date: "1975-09-09",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Viking 2 launched on a Titan IIIE/Centaur rocket from Cape Canaveral, beginning a 333-day cruise to Mars.",
+    },
+    {
+      date: "1976-08-07",
+      kind: "ARRIVAL",
+      title: "Enters orbit around Mars",
+      description:
+        "Viking 2 entered orbit around Mars with the lander still attached, in an orbit ranging from 1,500 to 33,000 km above the surface with a period of 24.6 hours.",
+    },
+    {
+      date: "1976-09-03",
+      kind: "LANDING",
+      title: "Lander touches down in Utopia Planitia",
+      description:
+        "The lander separated from the orbiter and touched down in Utopia Planitia, approximately 200 km west of Mie crater. One of its legs came to rest on a rock, leaving the lander tilted 8.2°.",
+      spacecraft: "viking-2-lander",
+    },
+    {
+      date: "1978-07-25",
+      kind: "END",
+      title: "Orbiter deactivated",
+      description:
+        "The orbiter was shut down after a leak in its attitude control system, having returned approximately 16,000 images during roughly 700 orbits of Mars.",
+      spacecraft: "viking-2-orbiter",
+    },
+    {
+      date: "1980-04-11",
+      kind: "END",
+      title: "Last contact with lander",
+      description:
+        "Communications with the lander ended when its batteries failed, after 1,281 sols on the surface of Mars.",
+      spacecraft: "viking-2-lander",
+    },
+  ],
+
+  // https://www.nasa.gov/news-release/nasa-says-farewell-to-maven-mars-mission-hosts-media-call-today/,
+  // https://science.nasa.gov/mission/maven/ and
+  // https://en.wikipedia.org/wiki/MAVEN
+  maven: [
+    {
+      date: "2013-11-18",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "MAVEN launched on an Atlas V 401 rocket from Cape Canaveral.",
+    },
+    {
+      date: "2014-09-22",
+      kind: "ARRIVAL",
+      title: "Enters orbit around Mars",
+      description:
+        "MAVEN entered an elliptical orbit ranging from approximately 150 to 6,200 km above the surface of Mars.",
+    },
+    {
+      date: "2014-11-16",
+      kind: "OPERATIONS",
+      title: "Science begins",
+      description:
+        "Following commissioning, MAVEN began its one-year primary mission to measure the escape of gases from the upper atmosphere of Mars. NASA extended the mission several times.",
+    },
+    {
+      date: "2025-12-06",
+      kind: "END",
+      title: "Last contact",
+      description:
+        "NASA lost contact with MAVEN after more than eleven years in orbit around Mars, and efforts to restore communications were unsuccessful. NASA declared the mission over on June 3, 2026.",
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/Suisei_(spacecraft)
+  suisei: [
+    {
+      date: "1985-08-18",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Suisei launched on an M-3SII rocket from the Kagoshima Space Center, seven months after Sakigake.",
+    },
+    {
+      date: "1986-03-08",
+      kind: "FLYBY",
+      title: "Halley's Comet flyby",
+      description:
+        "Suisei passed 151,000 km from the nucleus of Halley's Comet on its sunward side. Two dust particles struck the spacecraft during the encounter.",
+    },
+    {
+      date: "1991-02-22",
+      kind: "END",
+      title: "Switched off",
+      description:
+        "Suisei was switched off after exhausting its hydrazine propellant.",
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/Hera_(space_mission),
+  // https://www.esa.int/Space_Safety/Hera/ESA_s_Hera_targets_early_arrival_at_Didymos_asteroids
+  // and https://www.dlr.de/en/latest/news/2026/asteroid-defence-hera-spacecraft-reaches-its-destination
+  hera: [
+    {
+      date: "2024-10-07",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Hera launched on a SpaceX Falcon 9 rocket from Cape Canaveral.",
+    },
+    {
+      date: "2025-03-12",
+      kind: "FLYBY",
+      title: "Mars flyby",
+      description:
+        "Hera used the gravity of Mars to adjust its course toward Didymos, passing approximately 5,000 km from the planet and imaging its smaller moon, Deimos.",
+    },
+    {
+      // ESA hasn't published the day.
+      date: "2026-11",
+      kind: "ARRIVAL",
+      title: "Arrives at asteroid Didymos",
+      description:
+        "Hera arrived at the Didymos binary asteroid system, where NASA's DART spacecraft struck the moonlet Dimorphos in 2022. Its first images of the asteroids, taken from approximately 30 km away, were released on November 3 and 7.",
+    },
+    {
+      date: "2027-01",
+      kind: "RELEASE",
+      title: "Milani and Juventas released",
+      description:
+        "Hera is scheduled to release its two CubeSats, Milani and Juventas, to study both asteroids at close range.",
+      planned: true,
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/Einstein_Observatory and
+  // https://heasarc.gsfc.nasa.gov/docs/einstein/heao2.html. HEASARC gives
+  // April 17, 1981 as the end of one instrument's useful data.
+  "einstein-observatory": [
+    {
+      date: "1978-11-13",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "The Einstein Observatory, known as HEAO-2 before launch, lifted off on an Atlas-Centaur rocket from Cape Canaveral into an orbit approximately 470 km above Earth.",
+    },
+    {
+      date: "1981-04-26",
+      kind: "END",
+      title: "Operations end",
+      description:
+        "The observatory ceased operations after exhausting the propellant its thrusters used to control its orientation.",
+    },
+    {
+      date: "1982-03-25",
+      kind: "END",
+      title: "Reenters Earth's atmosphere",
+      description:
+        "Less than a year after its operations ended, the Einstein Observatory reentered Earth's atmosphere.",
+    },
+  ],
+
+  // https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope,
+  // https://science.nasa.gov/mission/roman-space-telescope/roman-launch/ and
+  // https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/
+  roman: [
+    {
+      date: "2026-08-30",
+      kind: "LAUNCH",
+      title: "Launch",
+      description:
+        "Roman launched on a SpaceX Falcon Heavy rocket from Kennedy Space Center.",
+    },
+    {
+      date: "2026-12-07",
+      kind: "OPERATIONS",
+      title: "First images released",
+      description:
+        "NASA released the first images taken by Roman during commissioning.",
+    },
+    {
+      date: "2026-12-11",
+      kind: "ARRIVAL",
+      title: "Arrives at Sun–Earth L2",
+      description:
+        "Roman completed its orbit insertion burn, placing the telescope in orbit around the Sun–Earth L2 Lagrange point.",
+    },
+    {
+      date: "2027-01",
+      kind: "OPERATIONS",
+      title: "Science begins",
+      description:
+        "Roman is scheduled to begin science operations by early 2027, starting its wide-field surveys of dark energy, dark matter, and exoplanets.",
+      planned: true,
+    },
+  ],
 };

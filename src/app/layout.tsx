@@ -97,6 +97,13 @@ export default function RootLayout({
                   className="text-accent underline"
                 >
                   Wikimedia Commons
+                </a>{" "}
+                and{" "}
+                <a
+                  href="https://www.esa.int/news-media/multimedia/images"
+                  className="text-accent underline"
+                >
+                  ESA
                 </a>
                 , credited on each mission&apos;s page.
               </p>

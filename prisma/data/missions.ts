@@ -58,17 +58,35 @@ export type MissionAgencySeed =
   | AgencyAbbreviation
   | { agency: AgencyAbbreviation; role: string };
 
+// A picture from outside Wikimedia Commons, for a mission Commons has nothing
+// usable for. Mission Atlas is non-commercial and educational, so a licence
+// for that use, such as the ESA Standard Licence, is allowed here. Its
+// credit and licence are entered by hand, and since such licences ask for the
+// credit with every use, the site shows it on the picture wherever no credit
+// line sits beside it.
+export type ImageElsewhere = {
+  // The file to download.
+  url: string;
+  // The page it is published on.
+  page: string;
+  credit: string;
+  license: string;
+  licenseUrl: string;
+};
+
 // launchDate defaults to the catalogue launch time of the first spacecraft.
 //
 // image is the name of a picture of the spacecraft on Wikimedia Commons, under
 // a licence that lets anyone reuse it. `npm run import:images` downloads it
 // and records its credit, taken from Commons unless imageCredit says who to
-// credit instead (for when Commons gives no author, or not plainly).
+// credit instead (for when Commons gives no author, or not plainly). A
+// mission with no usable picture on Commons can set imageElsewhere instead.
 export type MissionSeed = {
   slug: string;
   name: string;
   image?: string;
   imageCredit?: string;
+  imageElsewhere?: ImageElsewhere;
   discipline: Discipline;
   status: Status;
   launchDate?: string;
@@ -749,6 +767,33 @@ export const missions: MissionSeed[] = [
     ],
   },
   {
+    slug: "lunar-prospector",
+    name: "Lunar Prospector",
+    image: "Lunar Prospector transparent.png",
+    discipline: "PLANETARY_SCIENCE",
+    status: "COMPLETED",
+    lastContact: "1999-07-31T09:52:02Z",
+    description:
+      "A NASA orbiter that mapped the Moon's surface composition and detected increased concentrations of hydrogen near both poles, suggesting the presence of water ice in permanently shadowed craters.",
+    sourceUrl: "https://science.nasa.gov/mission/lunar-prospector/",
+    agencies: ["NASA"],
+    destinations: ["moon"],
+    spacecraft: [
+      {
+        slug: "lunar-prospector",
+        name: "Lunar Prospector",
+        catalogueId: "S25131",
+        kind: "ORBITER",
+        location: "moon",
+        horizonsId: "-25",
+        description:
+          "A spin-stabilized orbiter featuring three instrument booms and a neutron spectrometer sensitive to hydrogen beneath the lunar surface.",
+        powerSource: "SOLAR",
+      },
+    ],
+  },
+
+  {
     slug: "smart-1",
     name: "SMART-1",
     image: "Artist's impression of the SMART-1 mission ESA199399.jpg",
@@ -1029,6 +1074,71 @@ export const missions: MissionSeed[] = [
       },
     ],
   },
+
+  {
+    slug: "im-1",
+    name: "IM-1",
+    image: "Intuitive Machines’ Nova-C lunar lander (IM 00309).jpg",
+    discipline: "PLANETARY_SCIENCE",
+    status: "COMPLETED",
+    lastContact: "2024-02-29",
+    description:
+      "The first commercial mission to soft-land on the Moon and the first American lunar landing since Apollo 17 in 1972. Odysseus tipped over during touchdown but transmitted data for nearly a week.",
+    agencies: [
+      "Intuitive Machines",
+      { agency: "NASA", role: "CLPS customer" },
+    ],
+    destinations: ["moon"],
+    spacecraft: [
+      {
+        slug: "odysseus",
+        name: "Odysseus",
+        catalogueId: "S58963",
+        kind: "LANDER",
+        location: "moon",
+        description:
+          "Intuitive Machines' first Nova-C lander, featuring a main engine that used liquid methane and liquid oxygen as propellants.",
+        powerSource: "SOLAR",
+      },
+    ],
+  },
+
+  {
+    slug: "change-6",
+    name: "Chang'e 6",
+    discipline: "PLANETARY_SCIENCE",
+    status: "ACTIVE",
+    description:
+      "A CNSA mission that returned the first samples from the far side of the Moon, collecting approximately 1,935 g of material from the South Pole–Aitken basin in June 2024.",
+    agencies: ["CNSA"],
+    destinations: ["moon"],
+    spacecraft: [
+      {
+        slug: "change-6-orbiter",
+        name: "Chang'e 6 orbiter",
+        catalogueId: "S59627",
+        kind: "ORBITER",
+        // Went on to the Sun–Earth L2 point after releasing the return
+        // capsule. CNSA hasn't said what it has done since.
+        location: "sun-earth-l2",
+        description:
+          "Orbiter that docked with the ascent vehicle in lunar orbit and carried the sample return capsule back to Earth.",
+        status: "ACTIVE",
+        powerSource: "SOLAR",
+      },
+      {
+        slug: "change-6-lander",
+        name: "Chang'e 6 lander",
+        catalogueId: "A11201",
+        kind: "LANDER",
+        location: "moon",
+        description:
+          "A lander that used a scoop and drill to collect samples in the Apollo basin before launching them into lunar orbit.",
+        status: "COMPLETED",
+        powerSource: "SOLAR",
+      },
+    ],
+  },
   {
     slug: "mariner-10",
     name: "Mariner 10",
@@ -1189,6 +1299,47 @@ export const missions: MissionSeed[] = [
         lastContact: "1975-10-22",
         // GCAT's total at launch, including the entry shell.
         launchMassKg: 1560,
+        powerSource: "BATTERY",
+      },
+    ],
+  },
+
+  {
+    slug: "venera-13",
+    name: "Venera 13",
+    discipline: "PLANETARY_SCIENCE",
+    status: "COMPLETED",
+    description:
+      "A Soviet mission whose lander returned the first color panoramas and sound recordings from the surface of Venus and analyzed the composition of a rock sample.",
+    sourceUrl:
+      "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D",
+    agencies: ["USSR"],
+    destinations: ["venus"],
+    spacecraft: [
+      {
+        slug: "venera-13-bus",
+        name: "Venera 13 flyby bus",
+        catalogueId: "S12927",
+        kind: "FLYBY",
+        location: "heliocentric-orbit",
+        description:
+          "Flyby spacecraft that relayed the lander's images and science data to Earth before continuing on in orbit around the Sun.",
+        status: "COMPLETED",
+        // Its last data came in April 1983; sources disagree on the day.
+        powerSource: "SOLAR",
+      },
+      {
+        slug: "venera-13-lander",
+        name: "Venera 13 lander",
+        catalogueId: "S15599",
+        kind: "LANDER",
+        location: "venus",
+        description:
+          "A lander equipped with two panoramic cameras, a microphone, and a drill. Designed to operate for 32 minutes, Venera 13 transmitted data for 127 minutes.",
+        status: "COMPLETED",
+        lastContact: "1982-03-01",
+        // GCAT's total at launch, including the entry shell.
+        launchMassKg: 1645,
         powerSource: "BATTERY",
       },
     ],
@@ -1667,6 +1818,47 @@ export const missions: MissionSeed[] = [
       },
     ],
   },
+
+  {
+    slug: "viking-2",
+    name: "Viking 2",
+    image: "KSC-75p-110 (101-KSC-75P-110).jpg",
+    imageCredit: "NASA",
+    discipline: "PLANETARY_SCIENCE",
+    status: "COMPLETED",
+    lastContact: "1980-04-11",
+    description:
+      "The second of NASA's two Viking missions, which landed in Utopia Planitia approximately 6,500 km from Viking 1. Both landers conducted identical experiments to search for evidence of life in the Martian soil.",
+    sourceUrl: "https://science.nasa.gov/mission/viking-2/",
+    agencies: ["NASA"],
+    destinations: ["mars"],
+    spacecraft: [
+      {
+        slug: "viking-2-orbiter",
+        name: "Viking 2 orbiter",
+        catalogueId: "S08199",
+        kind: "ORBITER",
+        location: "mars",
+        description:
+          "Orbiter that surveyed potential landing sites, relayed data from the lander, and returned close-up images of Mars' smaller moon, Deimos.",
+        status: "COMPLETED",
+        lastContact: "1978-07-25",
+        powerSource: "SOLAR",
+      },
+      {
+        slug: "viking-2-lander",
+        name: "Viking 2 lander",
+        catalogueId: "S09408",
+        kind: "LANDER",
+        location: "mars",
+        description:
+          "A nuclear-powered lander equipped with two cameras and a robotic arm. Viking 2 photographed seasonal frost at its landing site.",
+        status: "COMPLETED",
+        lastContact: "1980-04-11",
+        powerSource: "RADIOISOTOPE",
+      },
+    ],
+  },
   {
     slug: "mars-pathfinder",
     name: "Mars Pathfinder",
@@ -1961,6 +2153,34 @@ export const missions: MissionSeed[] = [
       },
     ],
   },
+
+  {
+    slug: "maven",
+    name: "MAVEN",
+    image: "MAVEN spacecraft model.png",
+    discipline: "PLANETARY_SCIENCE",
+    status: "COMPLETED",
+    lastContact: "2025-12-06",
+    endDeclared: "2026-06-03",
+    description:
+      "NASA's Mars Atmosphere and Volatile Evolution (MAVEN) mission studied how Mars lost much of its atmosphere, finding that solar storms significantly increased the rate at which gases escaped to space.",
+    sourceUrl: "https://science.nasa.gov/mission/maven/",
+    agencies: ["NASA"],
+    destinations: ["mars"],
+    spacecraft: [
+      {
+        slug: "maven",
+        name: "MAVEN",
+        catalogueId: "S39378",
+        kind: "ORBITER",
+        location: "mars",
+        horizonsId: "-202",
+        description:
+          "An orbiter carrying eight science instruments and a relay radio for spacecraft on Mars. Contact was lost after more than eleven years in Martian orbit.",
+        powerSource: "SOLAR",
+      },
+    ],
+  },
   {
     slug: "exomars-trace-gas-orbiter",
     name: "ExoMars Trace Gas Orbiter",
@@ -2120,6 +2340,33 @@ export const missions: MissionSeed[] = [
         // GCAT's total at launch, including the solid motor that sent it
         // out of Earth orbit.
         launchMassKg: 958,
+        powerSource: "SOLAR",
+      },
+    ],
+  },
+
+  {
+    slug: "suisei",
+    name: "Suisei",
+    image: "Suisei.gif",
+    imageCredit: "NASA",
+    discipline: "PLANETARY_SCIENCE",
+    status: "COMPLETED",
+    lastContact: "1991-02-22",
+    description:
+      "The second of two Japanese spacecraft launched to Halley's Comet, imaging the cloud of hydrogen surrounding the nucleus at ultraviolet wavelengths to study the comet's rotation.",
+    sourceUrl: "https://www.isas.jaxa.jp/en/missions/spacecraft/past/suisei.html",
+    agencies: ["ISAS"],
+    destinations: ["halley"],
+    spacecraft: [
+      {
+        slug: "suisei",
+        name: "Suisei",
+        catalogueId: "S15967",
+        kind: "FLYBY",
+        location: "heliocentric-orbit",
+        description:
+          "Probe equipped with an ultraviolet camera and a solar wind instrument, which passed approximately 151,000 km from Halley's nucleus.",
         powerSource: "SOLAR",
       },
     ],
@@ -2358,6 +2605,41 @@ export const missions: MissionSeed[] = [
       },
     ],
   },
+
+  {
+    slug: "hera",
+    name: "Hera",
+    // Commons has only a labeled diagram and a render with Hera as a speck.
+    // This render shows an earlier version of the design.
+    imageElsewhere: {
+      url: "https://media.esa.int/legacy/web/images/esa_multimedia/images/2019/08/hera_scans_dart_s_impact_crater/19660351-7-eng-GB/Hera_scans_DART_s_impact_crater.png?dl",
+      page: "https://www.esa.int/ESA_Multimedia/Images/2019/08/Hera_scans_DART_s_impact_crater",
+      credit: "ESA – Science Office",
+      license: "ESA Standard Licence",
+      licenseUrl:
+        "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
+    },
+    discipline: "PLANETARY_SCIENCE",
+    status: "ACTIVE",
+    description:
+      "An ESA mission studying the binary asteroid system Didymos following NASA's DART impact in 2022. Hera is measuring the mass and structure of Dimorphos to determine how efficiently the impact changed its orbit.",
+    sourceUrl: "https://www.esa.int/Space_Safety/Hera/Hera",
+    agencies: ["ESA"],
+    destinations: ["didymos", "dimorphos"],
+    spacecraft: [
+      {
+        slug: "hera",
+        name: "Hera",
+        catalogueId: "S61449",
+        kind: "ORBITER",
+        location: "didymos",
+        horizonsId: "-91",
+        description:
+          "An orbiter carrying two asteroid framing cameras, a thermal infrared imager, a laser altimeter, and two CubeSats.",
+        powerSource: "SOLAR",
+      },
+    ],
+  },
   {
     slug: "lucy",
     name: "Lucy",
@@ -2460,6 +2742,32 @@ export const missions: MissionSeed[] = [
         // GCAT's total at launch, including the motor that raised it to
         // geosynchronous orbit.
         launchMassKg: 671,
+        powerSource: "SOLAR",
+      },
+    ],
+  },
+
+  {
+    slug: "einstein-observatory",
+    name: "Einstein Observatory",
+    image: "HEAO-2 High Energy Astronomy Observatory 0102090.jpg",
+    discipline: "ASTROPHYSICS",
+    status: "COMPLETED",
+    lastContact: "1981-04-26",
+    description:
+      "The first space observatory equipped with a fully imaging X-ray telescope, resolving individual X-ray sources in nearby galaxies and revealing the structure of supernova remnants.",
+    sourceUrl: "https://heasarc.gsfc.nasa.gov/docs/einstein/heao2_about.html",
+    agencies: ["NASA"],
+    destinations: ["low-earth-orbit"],
+    spacecraft: [
+      {
+        slug: "einstein-observatory",
+        name: "Einstein Observatory",
+        catalogueId: "S11101",
+        kind: "TELESCOPE",
+        location: "low-earth-orbit",
+        description:
+          "Launched as HEAO-2, Einstein featured four nested pairs of mirrors that focused X-rays onto one of four interchangeable instruments.",
         powerSource: "SOLAR",
       },
     ],
@@ -3150,6 +3458,37 @@ export const missions: MissionSeed[] = [
         description:
           "A small telescope featuring three nested, conical shields that enable passive cooling without a cryogenic coolant.",
         powerSource: "SOLAR",
+      },
+    ],
+  },
+
+  {
+    slug: "roman",
+    name: "Nancy Grace Roman Space Telescope",
+    image: "2026 Roman Space Telescope 360 Animation (SVS14971).jpg",
+    imageCredit: "NASA's Scientific Visualization Studio",
+    discipline: "ASTROPHYSICS",
+    status: "ACTIVE",
+    // Not yet in GCAT, so its launch time, designator and builder are set
+    // here. Horizons gives the designator.
+    launchDate: "2026-08-30T11:25:49Z",
+    description:
+      "A NASA infrared observatory operating in orbit around the Sun–Earth L2 Lagrange point. Roman will conduct wide-field surveys to study dark energy, map the distribution of dark matter, and detect exoplanets via gravitational microlensing.",
+    sourceUrl: "https://science.nasa.gov/mission/roman-space-telescope/",
+    agencies: ["NASA"],
+    destinations: ["sun-earth-l2"],
+    spacecraft: [
+      {
+        slug: "roman",
+        name: "Nancy Grace Roman Space Telescope",
+        designator: "2026-199A",
+        kind: "TELESCOPE",
+        location: "sun-earth-l2",
+        horizonsId: "-211",
+        description:
+          "A telescope featuring a 2.4 m primary mirror, a 288-megapixel Wide Field Instrument, and a coronagraph for directly imaging exoplanets.",
+        powerSource: "SOLAR",
+        builders: ["GSFC"],
       },
     ],
   },

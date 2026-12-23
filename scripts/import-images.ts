@@ -10,13 +10,15 @@ import {
 import path from "node:path";
 import sharp from "sharp";
 import type { ImageRecord } from "../prisma/data/images";
-import { missions } from "../prisma/data/missions";
+import { missions, type ImageElsewhere } from "../prisma/data/missions";
 
 // Downloads each mission's `image` from Wikimedia Commons into
 // public/images/missions, and records its author, licence and source in
-// prisma/data/images.json for the credit line. Run it after adding or
-// changing a mission's image. Pictures already downloaded are kept unless the
-// file changed; pass --all to download every one again.
+// prisma/data/images.json for the credit line. A mission's `imageElsewhere`
+// is downloaded from its own address, with the credit and licence the data
+// file gives. Run it after adding or changing a mission's image. Pictures
+// already downloaded are kept unless the file changed; pass --all to
+// download every one again.
 const API = "https://commons.wikimedia.org/w/api.php";
 const USER_AGENT =
   "MissionAtlas/1.0 (https://github.com/haygenwarren/mission-atlas)";
@@ -142,51 +144,105 @@ async function exists(file: string) {
   );
 }
 
+// What to download for a picture and how to credit it.
+type Picture = {
+  file: string;
+  download: string;
+  author: string;
+  license: string;
+  licenseUrl: string | null;
+  source: string;
+};
+
+// A Commons picture, checked to be free to reuse.
+function fromCommons(
+  slug: string,
+  file: string,
+  imageCredit: string | undefined,
+  info: ImageInfo,
+): Picture {
+  const meta = (key: string) =>
+    plainText(info.extmetadata?.[key]?.value ?? "");
+  const license = meta("LicenseShortName");
+
+  if (!FREE_LICENSE.test(license) || meta("NonFree") === "true") {
+    throw new Error(`${slug}: ${file} is "${license}", not free to reuse`);
+  }
+
+  const credit = imageCredit ?? author(meta);
+
+  // Creative Commons BY and GODL licences require a credit.
+  if (!credit && /^(CC BY|GODL)/.test(license)) {
+    throw new Error(`${slug}: ${file} has no author; set imageCredit`);
+  }
+
+  return {
+    file,
+    download: info.thumburl ?? info.url,
+    author: credit || "Unknown",
+    license,
+    licenseUrl: info.extmetadata?.LicenseUrl?.value ?? null,
+    source: info.descriptionurl,
+  };
+}
+
+// A picture from elsewhere, credited as the data file says.
+function elsewhere(image: ImageElsewhere): Picture {
+  return {
+    file: image.url,
+    download: image.url,
+    author: image.credit,
+    license: image.license,
+    licenseUrl: image.licenseUrl,
+    source: image.page,
+  };
+}
+
 async function main() {
   const all = process.argv.includes("--all");
   const previous: Record<string, ImageRecord> = JSON.parse(
     await readFile(OUTPUT, "utf8").catch(() => "{}"),
   );
-  const wanted = missions.filter((mission) => mission.image);
-  const infos = await lookUp(wanted.map((mission) => mission.image!));
+
+  for (const mission of missions) {
+    if (mission.image && mission.imageElsewhere) {
+      throw new Error(
+        `${mission.slug}: set image or imageElsewhere, not both`,
+      );
+    }
+  }
+
+  const wanted = missions.filter(
+    (mission) => mission.image || mission.imageElsewhere,
+  );
+  const infos = await lookUp(
+    wanted.flatMap((mission) => mission.image ?? []),
+  );
   const records: Record<string, ImageRecord> = {};
   let downloaded = 0;
 
   await mkdir(FOLDER, { recursive: true });
 
   for (const mission of wanted) {
-    const file = mission.image!;
-    const info = infos.get(file)!;
-    const meta = (key: string) =>
-      plainText(info.extmetadata?.[key]?.value ?? "");
-    const license = meta("LicenseShortName");
-
-    if (!FREE_LICENSE.test(license) || meta("NonFree") === "true") {
-      throw new Error(
-        `${mission.slug}: ${file} is "${license}", not free to reuse`,
-      );
-    }
-
-    const credit = mission.imageCredit ?? author(meta);
-
-    // Creative Commons BY and GODL licences require a credit.
-    if (!credit && /^(CC BY|GODL)/.test(license)) {
-      throw new Error(
-        `${mission.slug}: ${file} has no author; set imageCredit`,
-      );
-    }
-
+    const picture = mission.imageElsewhere
+      ? elsewhere(mission.imageElsewhere)
+      : fromCommons(
+          mission.slug,
+          mission.image!,
+          mission.imageCredit,
+          infos.get(mission.image!)!,
+        );
     const kept = previous[mission.slug];
     let url = kept?.url;
 
     if (
       all ||
-      kept?.file !== file ||
+      kept?.file !== picture.file ||
       !url ||
       !(await exists(path.join(PUBLIC, url)))
     ) {
-      const original = await get(info.thumburl ?? info.url);
-      const picture = await sharp(Buffer.from(await original.arrayBuffer()))
+      const original = await get(picture.download);
+      const resized = await sharp(Buffer.from(await original.arrayBuffer()))
         .rotate()
         .resize(MAX_WIDTH, MAX_HEIGHT, {
           fit: "inside",
@@ -197,26 +253,26 @@ async function main() {
       // Named after its contents, so a changed picture gets a new address
       // and nothing keeps serving the old one from a cache.
       const hash = createHash("sha256")
-        .update(picture)
+        .update(resized)
         .digest("hex")
         .slice(0, 8);
 
       url = `/images/missions/${mission.slug}.${hash}.webp`;
-      await writeFile(path.join(PUBLIC, url), picture);
+      await writeFile(path.join(PUBLIC, url), resized);
       downloaded++;
     }
 
     const { width, height } = await sharp(path.join(PUBLIC, url!)).metadata();
 
     records[mission.slug] = {
-      file,
+      file: picture.file,
       url: url!,
       width,
       height,
-      author: credit || "Unknown",
-      license,
-      licenseUrl: info.extmetadata?.LicenseUrl?.value ?? null,
-      source: info.descriptionurl,
+      author: picture.author,
+      license: picture.license,
+      licenseUrl: picture.licenseUrl,
+      source: picture.source,
     };
   }
 

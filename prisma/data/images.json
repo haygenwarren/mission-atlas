@@ -199,6 +199,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Soviet_moonrover.JPG"
   },
+  "lunar-prospector": {
+    "file": "Lunar Prospector transparent.png",
+    "url": "/images/missions/lunar-prospector.874274ce.webp",
+    "width": 1200,
+    "height": 556,
+    "author": "NASA Ames/Donald Grahame",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Lunar_Prospector_transparent.png"
+  },
   "smart-1": {
     "file": "Artist's impression of the SMART-1 mission ESA199399.jpg",
     "url": "/images/missions/smart-1.e451d833.webp",
@@ -279,6 +289,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_01.jpg"
   },
+  "im-1": {
+    "file": "Intuitive Machines’ Nova-C lunar lander (IM 00309).jpg",
+    "url": "/images/missions/im-1.fdc016e0.webp",
+    "width": 1200,
+    "height": 717,
+    "author": "NASA Marshall Space Flight Center / Intuitive Machines",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Intuitive_Machines%E2%80%99_Nova-C_lunar_lander_(IM_00309).jpg"
+  },
   "mariner-10": {
     "file": "NASM-A19830006000-NASM2019-01579.jpg",
     "url": "/images/missions/mariner-10.589cb460.webp",
@@ -304,7 +324,7 @@
     "url": "/images/missions/bepicolombo.7c09e04b.webp",
     "width": 670,
     "height": 900,
-    "author": "ESA–C. Carreau",
+    "author": "cc-by-sa-3.0-igo ESA–C. Carreau",
     "license": "CC BY-SA 3.0 igo",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:BepiColombo_stack_cropped.jpg"
@@ -479,6 +499,16 @@
     "licenseUrl": null,
     "source": "https://commons.wikimedia.org/wiki/File:Viking_spacecraft.jpg"
   },
+  "viking-2": {
+    "file": "KSC-75p-110 (101-KSC-75P-110).jpg",
+    "url": "/images/missions/viking-2.81e8c0a0.webp",
+    "width": 1124,
+    "height": 900,
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "source": "https://commons.wikimedia.org/wiki/File:KSC-75p-110_(101-KSC-75P-110).jpg"
+  },
   "mars-pathfinder": {
     "file": "Mars Pathfinder Lander preparations.jpg",
     "url": "/images/missions/mars-pathfinder.6365ed36.webp",
@@ -579,6 +609,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Mars_Orbiter_Mission_Over_Mars_(15237158879).jpg"
   },
+  "maven": {
+    "file": "MAVEN spacecraft model.png",
+    "url": "/images/missions/maven.c6b7464c.webp",
+    "width": 1200,
+    "height": 551,
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "source": "https://commons.wikimedia.org/wiki/File:MAVEN_spacecraft_model.png"
+  },
   "exomars-trace-gas-orbiter": {
     "file": "Maquette Exomars Orbiter Salon du Bourget 2015 DSC 0045.jpg",
     "url": "/images/missions/exomars-trace-gas-orbiter.c3f2683d.webp",
@@ -628,6 +668,16 @@
     "license": "CC BY-SA 3.0 igo",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Giotto_Whipple_shield_ESA239195.jpg"
+  },
+  "suisei": {
+    "file": "Suisei.gif",
+    "url": "/images/missions/suisei.35ad16c3.webp",
+    "width": 472,
+    "height": 339,
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Suisei.gif"
   },
   "near-shoemaker": {
     "file": "NEAR at launch preparations.jpg",
@@ -699,6 +749,16 @@
     "licenseUrl": null,
     "source": "https://commons.wikimedia.org/wiki/File:Artist%27s_illustration_of_NASA%27s_Double_Asteroid_Redirection_Test_Mission.jpg"
   },
+  "hera": {
+    "file": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2019/08/hera_scans_dart_s_impact_crater/19660351-7-eng-GB/Hera_scans_DART_s_impact_crater.png?dl",
+    "url": "/images/missions/hera.97f2a073.webp",
+    "width": 1200,
+    "height": 675,
+    "author": "ESA – Science Office",
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2019/08/Hera_scans_DART_s_impact_crater"
+  },
   "lucy": {
     "file": "Lucy-PatroclusMenoetius-art.png",
     "url": "/images/missions/lucy.301909e3.webp",
@@ -738,6 +798,16 @@
     "license": "Public domain",
     "licenseUrl": null,
     "source": "https://commons.wikimedia.org/wiki/File:NASA%27s_International_Ultraviolet_Explorer_(1993-04-93).jpg"
+  },
+  "einstein-observatory": {
+    "file": "HEAO-2 High Energy Astronomy Observatory 0102090.jpg",
+    "url": "/images/missions/einstein-observatory.9199361b.webp",
+    "width": 1150,
+    "height": 900,
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "source": "https://commons.wikimedia.org/wiki/File:HEAO-2_High_Energy_Astronomy_Observatory_0102090.jpg"
   },
   "iras": {
     "file": "IRAS testing.jpg",
@@ -978,5 +1048,15 @@
     "license": "Public domain",
     "licenseUrl": null,
     "source": "https://commons.wikimedia.org/wiki/File:SPHEREx_Spacecraft_on_Work_Stand_in_Astrotech_(KSC-20250116-PH-BMF01_0002).jpg"
+  },
+  "roman": {
+    "file": "2026 Roman Space Telescope 360 Animation (SVS14971).jpg",
+    "url": "/images/missions/roman.baeb3d44.webp",
+    "width": 1200,
+    "height": 675,
+    "author": "NASA's Scientific Visualization Studio",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "source": "https://commons.wikimedia.org/wiki/File:2026_Roman_Space_Telescope_360_Animation_(SVS14971).jpg"
   }
 }
