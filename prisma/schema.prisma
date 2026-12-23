@@ -90,9 +90,6 @@ model Mission {
   imageSourceUrl       String?
   sourceUrl            String?
   agencies             MissionAgency[]
-  // The old hidden link table, kept for one release so the version still
-  // live keeps working while the next one builds. Remove it in a follow-up.
-  legacyAgencies       Agency[]        @relation("AgencyToMission")
   destinations         Destination[]
   spacecraft           Spacecraft[]
   milestones           Milestone[]
@@ -168,12 +165,11 @@ model Builder {
 }
 
 model Agency {
-  id             Int             @id @default(autoincrement())
-  name           String          @unique
-  abbreviation   String          @unique
-  country        String?
-  missions       MissionAgency[]
-  legacyMissions Mission[]       @relation("AgencyToMission")
+  id           Int             @id @default(autoincrement())
+  name         String          @unique
+  abbreviation String          @unique
+  country      String?
+  missions     MissionAgency[]
 }
 
 // An agency's part in a mission. The agency that flew the mission has no
