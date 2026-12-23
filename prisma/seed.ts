@@ -226,22 +226,16 @@ async function main() {
           sourceUrl: mission.sourceUrl ?? null,
         };
         const agencyLinks = agencyLinksOf(mission);
-        // For the old hidden link table, kept for one release.
-        const legacyAgencyLinks = agencyLinks.map(({ abbreviation }) => ({
-          abbreviation,
-        }));
         const destinationLinks = mission.destinations.map((slug) => ({ slug }));
 
         const saved = await tx.mission.upsert({
           where: { slug: mission.slug },
           update: {
             ...fields,
-            legacyAgencies: { set: legacyAgencyLinks },
             destinations: { set: destinationLinks },
           },
           create: {
             ...fields,
-            legacyAgencies: { connect: legacyAgencyLinks },
             destinations: { connect: destinationLinks },
           },
         });
