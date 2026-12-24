@@ -1,6 +1,6 @@
 {
   "source": "JPL Horizons (ssd.jpl.nasa.gov/horizons)",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "craft": {
     "301": {"body":"earth","from":-724.34236,"until":10560.16319,"reach":0.0027},
     "-170": {"body":"earth","from":8029.04375,"until":10560.04375,"reach":0.011576645,"frame":"sun-earth"},
