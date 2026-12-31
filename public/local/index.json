@@ -1,9 +1,9 @@
 {
   "source": "JPL Horizons (ssd.jpl.nasa.gov/horizons)",
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "craft": {
     "301": {"body":"earth","from":-724.34236,"until":10560.16319,"reach":0.0027},
-    "-170": {"body":"earth","from":8029.04375,"until":10560.04375,"reach":0.011576645,"frame":"sun-earth"},
+    "-170": {"body":"earth","from":8029.04375,"until":10560.04375,"reach":0.011576918,"frame":"sun-earth"},
     "-82": {"body":"saturn","from":1504.89514,"until":6466.89514,"reach":0.022113184},
     "-150": {"body":"saturn","from":1819.58542,"until":1839.58542,"reach":0.023937869},
     "-168": {"body":"mars","from":7715.0375,"until":7720.0375,"reach":0.006560962},
@@ -33,16 +33,16 @@
     "-62": {"body":"mars","from":7706.46389,"until":9965.46389,"reach":0.000309357},
     "-9901491": {"body":"mars","from":7706.75139,"until":7710.75139,"reach":0.006301831},
     "-130": {"body":"earth","from":3809.68194,"until":3815.68194,"reach":0.018432075},
-    "-110637": {"body":"earth","from":-8008.74653,"until":9948.25347,"reach":0.000324811},
+    "-110637": {"body":"earth","from":-8008.74653,"until":9949.25347,"reach":0.000324811},
     "-640": {"body":"earth","from":-1506.44444,"until":-534.44444,"reach":0.000506826},
     "-151": {"body":"earth","from":-147.18542,"until":10013.81458,"reach":0.000957379},
-    "-125989": {"body":"earth","from":-21.89444,"until":9890.10556,"reach":0.000767031},
+    "-125989": {"body":"earth","from":-21.89444,"until":9892.10556,"reach":0.000767031},
     "-165": {"body":"earth","from":546.38681,"until":3383.38681,"reach":0.010321725,"frame":"sun-earth"},
-    "-198": {"body":"earth","from":1020.17569,"until":9889.17569,"reach":0.00104168},
+    "-198": {"body":"earth","from":1020.17569,"until":9890.17569,"reach":0.00104165},
     "-486": {"body":"earth","from":3421.07014,"until":4948.07014,"reach":0.011598595,"frame":"sun-earth"},
     "-489": {"body":"earth","from":3421.07153,"until":5113.07153,"reach":0.010748842,"frame":"sun-earth"},
     "-95": {"body":"earth","from":6682.48472,"until":10398.48472,"reach":0.002533223},
     "-680": {"body":"earth","from":8582.16319,"until":10560.16319,"reach":0.011549255,"frame":"sun-earth"},
-    "-211": {"body":"earth","from":9738.00069,"until":10560.00069,"reach":0.011440133,"frame":"sun-earth"}
+    "-211": {"body":"earth","from":9738.00069,"until":10560.00069,"reach":0.011440136,"frame":"sun-earth"}
   }
 }
