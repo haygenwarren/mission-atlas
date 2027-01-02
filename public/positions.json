@@ -1,6 +1,6 @@
 {
   "source": "JPL Horizons (ssd.jpl.nasa.gov/horizons)",
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "from": -14975.5,
   "until": 13514.5,
   "accuracy": {"from":9771.5,"until":10591.5,"nearKm":1000,"farKm":75000},
